@@ -83,14 +83,14 @@ The OCaml manual, the tutorials on ocaml.org and the CS3110 book cover almost ev
 
 Adapted text will contain claims that are not true of OCaml.
 
-- Rewrite every snippet in idiomatic OCaml, and check it as below.
+- Rewrite every snippet in idiomatic OCaml with `Base` (see **`Base`** in `CLAUDE.md`), and check it as below.
 - Keep to OCaml 5.5 and the libraries listed under **OCaml** in `CLAUDE.md`.
 - Drop sections about features OCaml does not have, rather than forcing an analogy.
 - Watch for differences that look small but change results:
   - integers and floating-point numbers have separate operators (`+` and `+.`), with no implicit conversion;
-  - `/` on integers truncates towards zero, `mod` takes the sign of the dividend, and dividing by zero raises `Division_by_zero`;
+  - `/` on integers truncates towards zero, `%` never returns a negative result for a positive divisor (`Int.rem` takes the sign of the dividend), and dividing by zero raises `Division_by_zero`;
   - `int` is 63 bits on 64-bit platforms, and overflow wraps round silently;
-  - `=` is structural equality and `==` is physical equality;
+  - under `open Base`, `=` compares only integers (other types use `String.equal` and the like), and `phys_equal` is physical equality;
   - `String.length` counts bytes, and a `char` is one byte;
   - `;` separates expressions, `;` also separates list elements, and `,` makes a tuple, so `[1, 2]` is a list of one pair;
   - the order in which function arguments are evaluated is not specified;
@@ -100,16 +100,14 @@ Adapted text will contain claims that are not true of OCaml.
 
 There is no script for this, so do it by hand, for every example in `about.md` and `introduction.md`:
 
-1. Copy the example into a `.ml` file in the scratchpad, adding a `Printf.printf` for each value the docs show, and any definitions it needs.
-2. Run it with warnings shown:
+1. Copy the example into a `.ml` file in the scratchpad, adding `open Base` at the top, a `Stdlib.Printf.printf` for each value the docs show, and any definitions it needs.
+2. Compile it with warnings shown, and run it:
 
    ```sh
-   ocaml -w +a-4-42-44-70 example.ml
+   ocamlfind ocamlopt -w +a-4-42-44-70 -package base -linkpkg example.ml -o example && ./example
    ```
-
-   For `Base`, compile with `ocamlfind ocamlopt -package base -linkpkg example.ml -o example`.
 3. Compare the output with the `(* => *)` comments.
-   Where the docs show an inferred type, check it with `ocamlfind ocamlopt -i example.ml`.
+   Where the docs show an inferred type, check it with `ocamlfind ocamlopt -package base -i example.ml`.
    Where they say that something is a type error, a warning or an exception, check that it is, and quote the message as the compiler gives it.
 4. The local compiler is 5.4.0 and the runner's is 5.5: say so in the report if an example depends on anything that may differ.
 
@@ -122,7 +120,7 @@ Reviews of the concepts on the Free Pascal, Fortran, Scheme and Ballerina tracks
    Check every example, and the exercise's data, against the chain; where a value cannot be avoided, say in one sentence what it is.
 2. **Comparisons with other languages.**
    Name the languages, such as "Python and JavaScript", rather than "most languages", and check each claim for each language named.
-   Check each language separately: OCaml's `/` truncates towards zero, so `-7 / 2` is `-3`, but Python's `//` rounds down, to `-4`; and `-7 mod 2` is `-1`, but Python's `-7 % 2` is `1`.
+   Check each language separately: OCaml's `/` truncates towards zero, so `-7 / 2` is `-3`, but Python's `//` rounds down, to `-4`; and `Base`'s `Int.rem (-7) 2` is `-1`, but Python's `-7 % 2` is `1` (as is `Base`'s `(-7) % 2`).
 3. **"Later", "comes later" or "a later concept".**
    Name the concept and link it, and check that its docs really cover the thing promised.
    If no concept covers it, say so (for example, "which this syllabus does not cover").

@@ -77,7 +77,7 @@ Earlier reviews, on the Free Pascal, Fortran, Scheme and Ballerina tracks, found
    Check every example, and the exercise's data, against the chain; where a value cannot be avoided, say in one sentence what it is.
 2. **Comparisons with other languages.**
    Name the languages, such as "Python and JavaScript", rather than "most languages", and check each claim for each language named.
-   Check each language separately: OCaml's `/` truncates towards zero, so `-7 / 2` is `-3`, but Python's `//` rounds down, to `-4`; and `-7 mod 2` is `-1`, but Python's `-7 % 2` is `1`.
+   Check each language separately: OCaml's `/` truncates towards zero, so `-7 / 2` is `-3`, but Python's `//` rounds down, to `-4`; and `Base`'s `Int.rem (-7) 2` is `-1`, but Python's `-7 % 2` is `1` (as is `Base`'s `(-7) % 2`).
 3. **"Later", "comes later" or "a later concept".**
    Name the concept and link it, and check that its docs really cover the thing promised.
    If no concept covers it, say so (for example, "which this syllabus does not cover").

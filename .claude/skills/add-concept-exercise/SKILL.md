@@ -53,6 +53,8 @@ In `exercises/concept/<slug>/`, where `<snake>` is the slug with hyphens replace
 - `<snake>.ml`: the stub, which defines everything in the `.mli`:
 
   ```ocaml
+  open Base
+
   (* Task 1: replace 0 with the expected number of minutes. *)
   let expected_minutes_in_oven = 0
 
@@ -62,7 +64,7 @@ In `exercises/concept/<slug>/`, where `<snake>` is the slug with hyphens replace
 
   A function's body is only the `failwith`, with `_` or `_name` parameters.
   A constant gets a wrong placeholder, never `failwith`, which would stop the whole test program.
-- `.meta/exemplar.ml`: the reference solution, idiomatic, without warnings, using only the concept and its prerequisites.
+- `.meta/exemplar.ml`: the reference solution, idiomatic, without warnings, using only the concept and its prerequisites, starting with `open Base`.
 - `test.ml`, written by hand, in task order:
 
   ```ocaml

@@ -10,6 +10,11 @@ It was started on 2026-12-21.
 - There is no roadmap, concept or concept exercise yet.
   The next step is the `syllabus-design` skill.
 
+## Decisions
+
+- **`Base`, not the standard library** (2026-12-21): the syllabus teaches Jane Street's `Base`, as the upstream docs recommend.
+  What this changes is under **`Base`** in `CLAUDE.md`.
+
 ## Provisional decisions
 
 Revisit these once `lasagna` has been written and tried.
@@ -18,6 +23,7 @@ Revisit these once `lasagna` has been written and tried.
 - **Stubs**: every value in the `.mli` is defined.
   A function is `let name _ = failwith "'name' is missing"`, as in the practice exercises.
   A constant cannot be `failwith`, which would stop the whole test program, so it gets a wrong placeholder value and a comment.
+- **`open Base`**: the stub and exemplar of every concept exercise start with it; `test.ml` does not need it.
 - **Tests**: hand-written, one case per `test` wrapper call (see **The test runner** in `CLAUDE.md`), with names ending in ` @ task N`.
 
 ## The test runner
@@ -35,8 +41,6 @@ Checked on 2026-12-21 against the `exercism/ocaml-test-runner` image (OCaml 5.5.
 
 For the user, when designing the syllabus:
 
-- **Standard library or `Base`?** The user posted this design choice on the Exercism forum on 2026-12-21, and is waiting for replies.
-  `Base` is what the upstream docs recommend; the standard library is what most learning material uses, and what `=` and `List.map f list` behave like in the manual.
 - **How far into the language**: modules and functors, objects and classes, effects and domains (OCaml 5), GADTs.
 
 ## Deferred work

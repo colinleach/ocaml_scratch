@@ -54,10 +54,10 @@ You are given:
 5. Now read `.meta/exemplar.ml` and `.meta/config.json`, and compare them with your attempt.
 6. Read `about.md`, as a learner who has just finished the exercise, then the concept's `links.json` and `.meta/config.json`.
 7. Compile and run every code example in `introduction.md`, `about.md` and `instructions.md`, in your directory.
-   Add a `Printf.printf` for each value, and compare the output with the `(* => *)` comments:
+   Add a `Stdlib.Printf.printf` for each value, and compare the output with the `(* => *)` comments:
 
    ```sh
-   ocaml -w +a-4-42-44-70 example.ml
+   ocamlfind ocamlopt -w +a-4-42-44-70 -package base -linkpkg example.ml -o example && ./example
    ```
 
    For a claim about what OCaml does, such as a type error, a warning or an exception, test that claim rather than trusting it.

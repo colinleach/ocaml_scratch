@@ -64,8 +64,16 @@ The test runner's Docker image has OCaml 5.5.1 and `dune`; the local switch is 5
 The runner has no network. The only libraries a solution or test may use are the standard library and `base`, `ounit2`, `qcheck`, `react`, `calendar`, `ppx_deriving` and `ppx_sexp_conv`.
 `calendar` and `ppx_deriving` were not installed locally on 2026-12-21, so `meetup` and `palindrome-products` pass only in Docker.
 
-Whether the syllabus teaches the standard library or Jane Street's `Base` is not yet decided (see `docs/learning-path-development/STATUS.md`).
-Upstream's `docs/LEARNING.md` recommends `Base`, and many practice solutions use `open Base`, which hides the standard library's `List`, `String` and so on, and changes `=` to compare only integers.
+### `Base`
+
+The syllabus teaches Jane Street's `Base`, not the standard library (decided 2026-12-21).
+Concept docs, exemplars, stubs and examples are written with `open Base`, which changes what students see:
+
+- `List`, `String` and so on are `Base`'s modules, with labelled arguments, such as `List.map xs ~f`.
+- `=`, `<`, `compare` and friends work only on `int`; other types use their module's, such as `String.equal` or `Float.( = )`.
+- `mod` and `==` raise deprecation alerts: use `%` or `Int.rem`, and `phys_equal`.
+  `%` and `Int.rem` differ for negative numbers: `(-7) % 2` is `1`, and `Int.rem (-7) 2` is `-1`.
+- `Printf.printf` does not exist in `Base`; in a scratch program, use `Stdlib.Printf.printf`.
 
 The track's `dune` file sets `-warn-error -A`, so **warnings never fail a build**, including non-exhaustive matches and unused variables.
 Exemplars, stubs and examples should still compile without warnings, apart from unused arguments in a stub, which `_` names avoid.
