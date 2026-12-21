@@ -7,7 +7,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 A private hard fork of the Exercism OCaml track, used for experimentation, mainly to develop a concept syllabus: the track has practice exercises only, and upstream has no concepts or concept exercises.
 Work goes directly on `main`; there is no PR workflow here, and no `.github/` (so no CI runs on push).
 The user reviews and commits: leave changes uncommitted unless asked, and push only when asked.
-On 2026-12-21 the repository had no commits yet and no remote.
 
 Related directories:
 
@@ -55,7 +54,7 @@ python3 .claude/skills/flowchart/generate_flowchart.py [--check] [--verbose]
 Run `make` or `dune` in a copy of an exercise in the scratchpad, not in the repository: it leaves a `_build/` directory, and testing a reference solution means putting it in place of the stub.
 `bin/test-exercise` and `bin/verify-exercises-in-docker` are safe: they work on a copy in a temporary directory, with the reference solution (`.files.example[0]` or `.files.exemplar[0]`) copied over the solution file.
 
-The upstream `Makefile` at the root (`make test`, `make generate_exercises`) lists exercises with `git ls-tree HEAD`, so it finds none until there is a commit.
+The upstream `Makefile` at the root (`make test`, `make generate_exercises`) lists exercises with `git ls-tree HEAD`, so it finds only committed exercises.
 The test generator, `test-generator/` with `templates/`, needs the `problem-specifications` submodule, which is not checked out.
 
 ## OCaml
