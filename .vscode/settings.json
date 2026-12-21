@@ -1,0 +1,6 @@
+{
+    "workbench.colorCustomizations": {},
+    "files.associations": {
+        "*.tpl": "mustache"
+    }
+}

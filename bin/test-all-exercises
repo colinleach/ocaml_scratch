@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Run bin/test-exercise on every concept and practice exercise.
+# Usage: bin/test-all-exercises [-j N]
+
+cd "$(dirname "$0")/.." || exit 1
+
+jobs=1
+if [[ "${1:-}" == "-j" ]]; then
+  jobs=${2:?usage: $0 [-j N]}
+fi
+
+shopt -s nullglob
+printf '%s\n' exercises/{concept,practice}/* |
+  xargs -P "$jobs" -I{} bash -c '
+    if output=$(bin/test-exercise "$1" 2>&1); then
+      echo "ok   $1"
+    else
+      printf "FAIL %s\n%s\n" "$1" "$output"
+      exit 1
+    fi' _ {}

@@ -1,0 +1,9 @@
+(library
+ (name generator)
+ (libraries core core_unix ezjsonm mustache fpath yojson ocp-indent.lib)
+ (preprocess
+  (pps ppx_jane)))
+
+(env
+  (dev
+    (flags (:standard -warn-error -A))))

@@ -1,0 +1,9 @@
+(executable
+ (name canonical_data_checker)
+ (libraries core core_unix.command_unix generator)
+ (preprocess
+  (pps ppx_jane)))
+
+(env
+  (dev
+    (flags (:standard -warn-error -A))))

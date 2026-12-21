@@ -1,0 +1,9 @@
+(executable
+ (name debug)
+ (libraries core generator)
+ (preprocess
+  (pps ppx_jane)))
+
+(env
+  (dev
+    (flags (:standard -warn-error -A))))

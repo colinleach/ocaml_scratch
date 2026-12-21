@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Run an exercise's tests against its example (practice) or exemplar (concept)
+# solution, in a temporary directory.
+
+if (( $# != 1 )) || [[ ! -d "$1" ]]; then
+  cat <<END_HELP >&2
+usage: $0 exercise_path
+
+example: $0 ./exercises/practice/leap
+END_HELP
+  exit 1
+fi
+
+cd "$1" || exit 1
+
+src=$(jq -r '.files.solution[0]' .meta/config.json)
+# A practice exercise has an example solution, a concept exercise an exemplar.
+example=$(jq -r '(.files.example // .files.exemplar)[0]' .meta/config.json)
+
+testdir=$(mktemp -d)
+trap 'rm -rf "$testdir"' EXIT
+
+cp -r ./. "$testdir"
+rm -rf "$testdir/_build"
+cp "$example" "$testdir/$src"
+
+make -C "$testdir" --no-print-directory
+status=$?
+
+((status == 0))  || echo "$1 test has failed" >&2
+exit $status
