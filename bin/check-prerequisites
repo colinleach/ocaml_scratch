@@ -84,6 +84,7 @@ FEATURES = {
     "maps": r"\bMap\.",
     "sets": r"\bSet\.",
     "hash-tables": r"\bHashtbl\.",
+    "sequences": r"\bSequence\.",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

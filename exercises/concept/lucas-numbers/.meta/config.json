@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "lucas_numbers.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "lucas_numbers.mli"
+    ]
+  },
+  "forked_from": [
+    "elixir/lucas-numbers"
+  ],
+  "blurb": "Learn about sequences by generating the Lucas numbers."
+}

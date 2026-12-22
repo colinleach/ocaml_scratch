@@ -131,6 +131,7 @@ style hash-tables fill:#0f0
 
 higher-order-functions -->|sequences| sequences["lucas-numbers"]
 tuples -->|sequences| sequences["lucas-numbers"]
+style sequences fill:#0f0
 
 lists -->|randomness| randomness["captains-log"]
 string-formatting -->|randomness| randomness["captains-log"]

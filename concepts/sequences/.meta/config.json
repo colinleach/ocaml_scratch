@@ -1,0 +1,7 @@
+{
+  "blurb": "Elements that are calculated only when they are needed, so that a sequence can be infinite.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

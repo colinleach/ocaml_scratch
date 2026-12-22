@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Sequence/index.html",
+    "description": "The Sequence module of Base"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/ds/sequence.html",
+    "description": "Sequences, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/docs/sequences",
+    "description": "Sequences, on ocaml.org, about the Seq module of the standard library"
+  }
+]

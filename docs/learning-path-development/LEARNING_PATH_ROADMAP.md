@@ -304,7 +304,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `Hashtbl.create (module String)`, `Hashtbl.set`, `Hashtbl.find`, `Hashtbl.mem`, `Hashtbl.remove`, `Hashtbl.update`, `Hashtbl.find_or_add`, `Hashtbl.length`, no guaranteed order, and choosing between a map and a hash table.
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`, as on the D and Free Pascal tracks): track units and a customer's bill.
 
-### `sequences`
+### `sequences` ✅
 
 - **Prerequisites**: `higher-order-functions`, `tuples`
 - **Teaches**: The type `'a Sequence.t`, lazy evaluation, infinite sequences, `Sequence.unfold`, `Sequence.map` and `Sequence.filter`, `Sequence.take` and `Sequence.take_while`, `Sequence.nth`, and `Sequence.to_list`, which never ends on an infinite sequence.
