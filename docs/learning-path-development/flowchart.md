@@ -54,6 +54,7 @@ lists -->|recursion| recursion["bird-count"]
 style recursion fill:#0f0
 
 recursion -->|tail-recursion| tail-recursion["pipers-pie"]
+style tail-recursion fill:#0f0
 
 variants -->|recursive-variants| recursive-variants["pizza-pricing"]
 recursion -->|recursive-variants| recursive-variants["pizza-pricing"]

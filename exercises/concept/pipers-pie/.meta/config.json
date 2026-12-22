@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "pipers_pie.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "pipers_pie.mli"
+    ]
+  },
+  "forked_from": [
+    "elm/pipers-pie"
+  ],
+  "blurb": "Learn about tail recursion by helping Piper bake the perfect pie."
+}

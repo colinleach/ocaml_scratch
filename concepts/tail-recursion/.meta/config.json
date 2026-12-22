@@ -1,0 +1,7 @@
+{
+  "blurb": "Recursion that runs like a loop: tail calls, accumulators, and local helper functions.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

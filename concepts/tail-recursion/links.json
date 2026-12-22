@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/functions.html#tail-recursion",
+    "description": "Tail Recursion, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/docs/loops-recursion#tail-recursion",
+    "description": "Tail Recursion, in Loops and Recursion, on ocaml.org"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Tail_call",
+    "description": "Tail call, on Wikipedia"
+  }
+]

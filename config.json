@@ -190,6 +190,18 @@
           "lists"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "pipers-pie",
+        "name": "Piper's Pie",
+        "uuid": "aec612a1-5f5b-4580-98fd-5fea7a6d6f36",
+        "concepts": [
+          "tail-recursion"
+        ],
+        "prerequisites": [
+          "recursion"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -894,6 +906,11 @@
       "uuid": "969fe3d5-c4cb-4660-b618-6cff428e6222",
       "slug": "recursion",
       "name": "Recursion"
+    },
+    {
+      "uuid": "2b93e519-adf4-4199-8591-45ac4bc7b37a",
+      "slug": "tail-recursion",
+      "name": "Tail Recursion"
     }
   ],
   "key_features": [

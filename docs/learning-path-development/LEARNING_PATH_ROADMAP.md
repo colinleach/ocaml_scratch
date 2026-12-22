@@ -140,7 +140,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `let rec`, base cases and recursive cases, recursion over a list with `[]` and `x :: rest`, building a list on the way back, and what happens when a base case is missing.
 - **Concept Exercise**: *Bird Count* (`bird-count`, existing story, from `elixir/bird-count`, with the task that builds a list from the Scheme track): total and query daily bird counts held in a list.
 
-### `tail-recursion`
+### `tail-recursion` ✅
 
 - **Prerequisites**: `recursion`
 - **Teaches**: Tail calls, accumulators, a local helper function defined with `let rec ... in`, reversing an accumulated list, and when tail recursion matters.
