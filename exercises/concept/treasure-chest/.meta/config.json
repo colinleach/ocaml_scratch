@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "treasure_chest.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "treasure_chest.mli"
+    ]
+  },
+  "forked_from": [
+    "elm/treasure-chest",
+    "lean/sealed-chests"
+  ],
+  "blurb": "Learn about type parameters by keeping any kind of treasure in magical chests."
+}

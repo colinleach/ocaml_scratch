@@ -481,6 +481,20 @@
           "string-formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "treasure-chest",
+        "name": "Treasure Chest",
+        "uuid": "93350682-ef19-4732-95a8-9335cf22781b",
+        "concepts": [
+          "type-parameters"
+        ],
+        "prerequisites": [
+          "records",
+          "variants",
+          "higher-order-functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1300,6 +1314,11 @@
       "uuid": "6fe201c6-bf2b-4575-a289-19cb67c8387a",
       "slug": "randomness",
       "name": "Randomness"
+    },
+    {
+      "uuid": "e13c3bfd-b64b-4738-a9ab-3991e1d167a5",
+      "slug": "type-parameters",
+      "name": "Type Parameters"
     }
   ],
   "key_features": [

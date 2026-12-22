@@ -86,6 +86,7 @@ FEATURES = {
     "hash-tables": r"\bHashtbl\.",
     "sequences": r"\bSequence\.",
     "randomness": r"\bRandom\.|random_element|\bpermute\b",
+    "type-parameters": r"^type (?:'|\()",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

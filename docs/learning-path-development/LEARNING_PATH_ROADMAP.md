@@ -319,7 +319,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): generate random planets, registry numbers and stardates.
 - **Note**: The tests are statistical, checking ranges and variety, not particular values.
 
-### `type-parameters`
+### `type-parameters` ✅
 
 - **Prerequisites**: `records`, `variants`, `higher-order-functions`
 - **Teaches**: Type variables such as `'a`, polymorphic functions and their inferred types, defining types with one or more parameters, and `option`, `list` and `Result.t` as examples.

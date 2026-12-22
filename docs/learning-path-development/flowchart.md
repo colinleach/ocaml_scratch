@@ -140,6 +140,7 @@ style randomness fill:#0f0
 records -->|type-parameters| type-parameters["treasure-chest"]
 variants -->|type-parameters| type-parameters["treasure-chest"]
 higher-order-functions -->|type-parameters| type-parameters["treasure-chest"]
+style type-parameters fill:#0f0
 
 records -->|modules| modules["red-vs-blue-darwin-style"]
 
