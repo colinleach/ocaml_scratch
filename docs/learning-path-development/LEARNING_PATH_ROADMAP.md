@@ -70,7 +70,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): compute success rates and production by speed band.
 - **Note**: The introduction explains that `Base` limits `=` and `<` to `int`, since the compiler's message for comparing two floats does not say so.
 
-### `bitwise-operations`
+### `bitwise-operations` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `land`, `lor`, `lxor` and `lnot`, the shifts `lsl`, `lsr` and `asr`, and binary and hexadecimal literals such as `0b101` and `0xFF`.

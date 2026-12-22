@@ -82,6 +82,18 @@
           "numbers"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "secrets",
+        "name": "Secrets",
+        "uuid": "7dadfa44-45dc-42f6-9e68-7e17f42e3cce",
+        "concepts": [
+          "bitwise-operations"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -741,6 +753,11 @@
       "uuid": "f47f4c8c-0b55-47ca-8705-4a26d5124654",
       "slug": "conditionals",
       "name": "Conditionals"
+    },
+    {
+      "uuid": "82210e1b-1989-45cd-9a94-41a4fea972e6",
+      "slug": "bitwise-operations",
+      "name": "Bitwise Operations"
     }
   ],
   "key_features": [

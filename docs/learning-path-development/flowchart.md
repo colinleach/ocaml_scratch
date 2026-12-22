@@ -27,6 +27,7 @@ numbers -->|conditionals| conditionals["cars-assemble"]
 style conditionals fill:#0f0
 
 conditionals -->|bitwise-operations| bitwise-operations["secrets"]
+style bitwise-operations fill:#0f0
 
 conditionals -->|strings| strings["log-levels"]
 

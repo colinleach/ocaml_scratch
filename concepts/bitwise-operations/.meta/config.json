@@ -1,0 +1,7 @@
+{
+  "blurb": "Working on the individual bits of an int: binary literals, land, lor, lxor and lnot, shifts, and masks.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

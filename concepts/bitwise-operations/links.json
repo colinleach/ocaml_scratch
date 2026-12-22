@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/expr.html#ss:expr-operators",
+    "description": "Operators, in the OCaml manual"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Int/index.html",
+    "description": "The Int module of Base"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Bitwise_operation",
+    "description": "Bitwise operation, on Wikipedia"
+  }
+]
