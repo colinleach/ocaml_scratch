@@ -58,7 +58,7 @@ double_area circle (* => 56 *)
 
 The type of `double_area` is `< area : int; .. > -> int`.
 The two dots mean "and maybe more methods".
-This is similar to "duck typing" in other languages, but checked by the compiler.
+This is similar to "duck typing" in Python, but the compiler checks it.
 
 A list needs elements of one type, so objects with different methods do not fit at once.
 A *coercion* with `:>` hides the methods that are too many:

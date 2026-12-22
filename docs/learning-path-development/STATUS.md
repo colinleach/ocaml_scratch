@@ -9,8 +9,9 @@ It was started on 2026-12-21.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the D fork.
 - `LEARNING_PATH_ROADMAP.md` plans 45 concepts: 41 with an exercise, and 4 that are docs only.
   `flowchart.md` is generated from it.
-- A ✅ in the roadmap marks each concept whose docs and exercise are written.
-  They are written in roadmap order, one concept at a time, with the `concept-cycle` skill.
+- All 45 concepts are written, and marked with a ✅ in the roadmap, as of 2026-12-21.
+  All concept exercises have the status `wip` in `config.json`.
+- No person has read the docs or tried the exercises yet, and the `review-syllabus` skill has not been run.
 
 ## Decisions
 
@@ -20,9 +21,11 @@ It was started on 2026-12-21.
   The reasons are under **Open questions** in the roadmap.
 - **Docs and exercise together** (2026-12-21): each cycle writes a concept's docs and its exercise, rather than all the docs first, as on the other tracks.
 
-## Provisional decisions
+- **Prerequisites added while writing** (2026-12-21): `string-formatting` for `pipelines`, `folds` for `arrays`, and `comparison` for `hash-tables`, because their exercises need them.
 
-Revisit these once `lasagna` has been written and tried.
+## Conventions for concept exercises
+
+All 41 exercises follow these.
 
 - **Concept exercise files**: the same layout as practice exercises (`<snake>.ml`, `<snake>.mli`, `test.ml`, `dune`, `dune-project`, `Makefile`), with `.meta/exemplar.ml`.
 - **Stubs**: every value in the `.mli` is defined.
@@ -41,6 +44,8 @@ Checked on 2026-12-21 against the `exercism/ocaml-test-runner` image (OCaml 5.5.
 - A failing top-level `failwith` gives `error` and no tests.
 - A missing value gives the compiler's "does not match the interface" message.
 - Unused values and variables do not fail the build.
+- `Base` seeds its `Random` differently in every run, so the tests of `captains-log` really are random.
+  They make so many calls that a right solution practically never fails.
 
 ## Open questions
 

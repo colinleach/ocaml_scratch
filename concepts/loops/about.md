@@ -142,7 +142,7 @@ numbers
 
 ## Loop, recursion or fold?
 
-Programmers who come from other languages tend to write loops at first.
+Programmers who come from languages such as Python or Java tend to write loops at first.
 In OCaml, they are used much less.
 
 | Task                                     | Usual choice                                             |

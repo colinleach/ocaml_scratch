@@ -182,8 +182,18 @@ log := ["started"]
 From now on, the type is `string list ref`.
 If this were not so, you could put a string into the list, and take it out as an integer.
 
-You may also see a weak type for a partial application, such as `let lengths = List.map ~f:List.length`.
-Give the function its parameter, and it is polymorphic again: `let lengths lists = List.map lists ~f:List.length`.
+You may also see a weak type when a function is the result of calling another one:
+
+```ocaml
+let same_list = Fn.compose List.rev List.rev
+```
+
+The type is `'_weak1 list -> '_weak1 list`.
+Give the function a parameter of its own, and it is polymorphic again:
+
+```ocaml
+let same_list list = Fn.compose List.rev List.rev list
+```
 
 [concept-gadts]: https://exercism.org/tracks/ocaml/concepts/gadts
 [concept-recursive-variants]: https://exercism.org/tracks/ocaml/concepts/recursive-variants

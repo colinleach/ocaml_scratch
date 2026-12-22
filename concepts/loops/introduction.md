@@ -86,6 +86,6 @@ There is no `break` in OCaml, so the condition has to say when to stop.
 
 ## Do you need a loop?
 
-Loops are much less common in OCaml than in many other languages.
+Loops are much less common in OCaml than in languages such as Python or Java.
 For a result from all the elements, a fold is usually shorter, and there is no reference to keep track of.
 A loop is the natural choice for changing an array in place.

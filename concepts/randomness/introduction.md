@@ -56,6 +56,8 @@ List.take colors 2 (* => ["red"; "green"] *)
 ## Random, but the same
 
 The numbers come from a calculation, which starts with a number called the *seed*.
-A program starts with the same seed in every run, so it gets the same "random" numbers each time.
-To get other numbers in each run, call `Random.self_init ()` once, at the start of the program.
+The same seed gives the same numbers.
+
+`Base` chooses another seed in every run, so a program gets other numbers each time.
+If you want the same ones again, for example to find a mistake, call `Random.init` with a seed of your own, as in `Random.init 42`.
 You do not need this in the exercise.

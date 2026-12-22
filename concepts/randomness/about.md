@@ -95,12 +95,12 @@ let roll_twice seed =
 
 `roll_twice 42` always returns the same tuple.
 
-A program that does not choose a seed starts with the same one in every run, so it gets the same "random" numbers each time.
-
-- `Random.self_init ()` chooses a seed that is different in each run.
-  Call it once, at the start of the program.
-- `Random.init 42` chooses the seed yourself.
+- If a program does not choose a seed, `Base` uses another one in every run, so the numbers are different each time.
+- With `Random.init 42`, you choose the seed yourself.
   This is useful for tests, and to find a mistake that shows up only with certain numbers.
+- `Random.self_init ()` goes back to a seed that is different in each run.
+
+The standard library has a module `Random` too, with a trap: it starts with the *same* seed in every run, until you call its `Random.self_init ()`.
 
 Do not use `Random` for passwords, keys or anything else that must be a secret, since the numbers can be predicted.
 Such programs need a library for cryptography.

@@ -1,7 +1,7 @@
 # About
 
 A *map* holds pairs of a *key* and a *value*, and finds the value for a key quickly.
-In other languages, it is called a dictionary, or an associative array.
+Python calls it a dictionary, and PHP an associative array.
 A phone book is a map: the names are the keys, and the numbers are the values.
 
 Each key is in a map at most once.

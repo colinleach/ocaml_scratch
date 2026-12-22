@@ -3,7 +3,7 @@
 An *effect* is a request that a function sends to whoever called it.
 The function stops and waits, a *handler* somewhere further out decides what to do, and the function can go on with the answer.
 
-Effects are new in OCaml 5.
+Effects are new in OCaml 5, and the syntax on this page needs OCaml 5.3 or newer.
 `Base` has nothing for them, so this page uses the module `Effect` of the standard library:
 
 ```ocaml
