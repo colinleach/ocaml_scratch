@@ -66,6 +66,7 @@ FEATURES = {
     "options": r"\bSome\b|\bNone\b|\bOption\.|_opt\b",
     "variants": r"^type .*=|\bof\b",
     "lists": r"\bList\.|::|\[\]",
+    "recursion": r"\blet rec\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

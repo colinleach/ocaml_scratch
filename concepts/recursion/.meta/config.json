@@ -1,0 +1,7 @@
+{
+  "blurb": "Functions that call themselves: let rec, base cases, going through a list, and building a list.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

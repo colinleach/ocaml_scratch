@@ -134,7 +134,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Tracks on Tracks on Tracks* (`tracks-on-tracks-on-tracks`, existing story, from `fsharp/tracks-on-tracks-on-tracks` and the Elm version): build and query a list of programming languages.
 - **Note**: The first two tasks define values rather than functions, unless they take `()`, so decide how to stub them; a constant needs a wrong placeholder value.
 
-### `recursion`
+### `recursion` ✅
 
 - **Prerequisites**: `lists`
 - **Teaches**: `let rec`, base cases and recursive cases, recursion over a list with `[]` and `x :: rest`, building a list on the way back, and what happens when a base case is missing.

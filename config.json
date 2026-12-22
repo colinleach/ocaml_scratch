@@ -178,6 +178,18 @@
           "options"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bird-count",
+        "name": "Bird Count",
+        "uuid": "6794b5e9-3071-4cdc-af02-2733c8016216",
+        "concepts": [
+          "recursion"
+        ],
+        "prerequisites": [
+          "lists"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -877,6 +889,11 @@
       "uuid": "7863ecdf-dbc9-4c0c-a647-772fd0f7ff73",
       "slug": "lists",
       "name": "Lists"
+    },
+    {
+      "uuid": "969fe3d5-c4cb-4660-b618-6cff428e6222",
+      "slug": "recursion",
+      "name": "Recursion"
     }
   ],
   "key_features": [

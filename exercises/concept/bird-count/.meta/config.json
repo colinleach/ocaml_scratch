@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "bird_count.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "bird_count.mli"
+    ]
+  },
+  "forked_from": [
+    "elixir/bird-count"
+  ],
+  "blurb": "Learn about recursion by working with counts of the birds in your garden."
+}
