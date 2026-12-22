@@ -45,6 +45,7 @@ mixed () (* => ["blue"; "red"; "green"], for example *)
 
 - `List.random_element_exn` returns one of the elements.
   Two calls can return the same one.
+  The ending `_exn` means that the function can raise an exception: here, if the list is empty.
 - `List.permute` returns a list with the same elements in a random order.
 
 `List.take` returns the first few elements of a list:

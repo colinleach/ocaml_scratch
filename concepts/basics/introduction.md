@@ -70,7 +70,8 @@ Every value has a type, but you rarely need to write it, since the compiler work
 The type of `area` is written `int -> int -> int`: it takes an `int`, then another `int`, and returns an `int`.
 The last type is the result, and the others are the parameters.
 
-In error messages, `Base__Int.t` is another name for `int`.
+In error messages, a type may be followed by `/2`, as in `int/2`.
+It still means `int`, and you can ignore the lines about `File "_none_"` that come with it.
 
 ## Comments and names
 

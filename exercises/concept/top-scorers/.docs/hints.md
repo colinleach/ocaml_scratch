@@ -28,7 +28,7 @@
 ## 5. Format all players
 
 - A map can be turned into a list, which is already in the right order.
-- Format each element of the list, and then join them.
+- Format each element of the list, and then [join them][ref-base-string-concat].
 
 ## 6. Combine two games
 
@@ -42,3 +42,4 @@
 [ref-base-map-filter]: https://ocaml.org/p/base/latest/doc/base/Base/Map/index.html#val-filter
 [ref-base-map-merge-skewed]: https://ocaml.org/p/base/latest/doc/base/Base/Map/index.html#val-merge_skewed
 [ref-base-map-update]: https://ocaml.org/p/base/latest/doc/base/Base/Map/index.html#val-update
+[ref-base-string-concat]: https://ocaml.org/p/base/latest/doc/base/Base/String/index.html#val-concat

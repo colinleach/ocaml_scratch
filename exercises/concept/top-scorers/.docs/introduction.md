@@ -13,6 +13,10 @@ let empty_book = Map.empty (module String)
 let phones = Map.of_alist_exn (module String) [("Ada", 1815); ("Grace", 1906)]
 ```
 
+The list in the second line is called an *association list*, or *alist*: each element is a tuple with a key and a value.
+The ending `_exn` means that the function can raise an exception.
+`Map.of_alist_exn` does so if a key is in the list twice.
+
 A map keeps its keys in order, so it has to know how to compare them.
 `(module String)` hands over the whole module `String`, which has a comparison function.
 For integers as keys, write `(module Int)`.
@@ -33,6 +37,13 @@ Map.find phones "Bob" (* => None *)
 
 ```ocaml
 Map.to_alist phones (* => [("Ada", 1815); ("Grace", 1906)] *)
+```
+
+`Map.keys` returns only the keys.
+They are strings here, so `String.concat` can join them into one string, with `~sep` between them:
+
+```ocaml
+String.concat ~sep:" and " (Map.keys phones) (* => "Ada and Grace" *)
 ```
 
 ### Changing a map

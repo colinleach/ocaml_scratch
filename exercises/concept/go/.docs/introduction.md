@@ -58,6 +58,7 @@ area "3" "-4" (* => Error "too small" *)
 ```
 
 Read `let* width = parse_number width in` as "if this is `Ok`, call its content `width` and go on; if it is an `Error`, stop here, and return it".
+The new `width` is an integer, and hides the old one, which was a string.
 
 On the right of `let*`, there is always a result.
 For a step that cannot fail, use a plain `let`.

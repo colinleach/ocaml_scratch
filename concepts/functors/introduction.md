@@ -29,6 +29,8 @@ module Make_printer (S : Showable) = struct
 end
 ```
 
+`String.concat` joins a list of strings, and puts `~sep` between them.
+
 Inside, `S.t` can be any type.
 All you know about it is what the module type says: there is a function `S.show` for it.
 

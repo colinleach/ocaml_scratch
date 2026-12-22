@@ -74,10 +74,9 @@ In `exercises/concept/<slug>/`, where `<snake>` is the slug with hyphens replace
   let test name f =
     name >:: fun _ ->
       try f () with
+      | OUnitTest.OUnit_failure _ as e -> raise e
       | Failure message -> assert_failure message
-      | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-        | Match_failure _ | Assert_failure _) as e ->
-        assert_failure (Printexc.to_string e)
+      | e -> assert_failure (Base.Exn.to_string e)
 
   let tests = [
     test "expected minutes in oven @ task 1" (fun () ->
@@ -91,10 +90,10 @@ In `exercises/concept/<slug>/`, where `<snake>` is the slug with hyphens replace
   ```
 
   - Every call of a student's function is inside the `fun () ->`, never at the top level or in a `let` that the test list evaluates.
-  - Each name says what is checked, is unique, and ends in ` @ task N`.
+  - Each name says what is checked, is unique, has no parentheses, and ends in ` @ task N`.
   - `assert_equal expected actual`, always with a `~printer`, so that the failure shows both values.
   - Floating-point results need `~cmp:(cmp_float ~epsilon:1e-9)`.
-  - For an expected exception, `assert_raises (Invalid_argument "...") (fun () -> ...)`; add any other exception a student's code may raise to the wrapper.
+  - For an expected exception, `assert_raises (Invalid_argument "...") (fun () -> ...)`.
   - Aim for 3 or more tests per task, including the edge cases from the instructions.
   - No test of an early task may call a later task's function.
 - `.docs/introduction.md.tpl`: exactly these lines:

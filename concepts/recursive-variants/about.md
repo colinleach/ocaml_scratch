@@ -17,8 +17,8 @@ A gift is a book, or a number of chocolates, or another gift with paper around i
 let present = Wrapped (Boxed (Wrapped Book))
 ```
 
-`Book` and `Chocolates` do not refer to `gift`.
-At least one constructor must be like this, or there would be nothing to start from.
+There has to be a way to stop.
+Here, `Book` and `Chocolates` do not refer to `gift`, so every gift starts from one of them.
 
 Unlike a function, a type needs no `rec`: a type definition can always refer to itself.
 

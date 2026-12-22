@@ -52,6 +52,23 @@ let is_cold temperature = Float.( < ) temperature.Celsius.degrees 5.0
 
 The first gives the type of the parameter, and the second puts the module before the field.
 
+## Functions that take `()`
+
+`()` is the only value of the type `unit`, and holds no information.
+A function that needs no other argument takes this one, so that there is something to call it with:
+
+```ocaml
+module Greeting = struct
+  let hello () = "Hello!"
+end
+```
+
+```ocaml
+Greeting.hello () (* => "Hello!" *)
+```
+
+The type of `hello` is `unit -> string`.
+
 ## Building on another module
 
 `include` puts everything from one module into another:

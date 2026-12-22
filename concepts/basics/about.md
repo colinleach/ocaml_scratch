@@ -68,7 +68,7 @@ Two mistakes are common:
 
 A call with too few arguments is not an error by itself: it gives a new function that waits for the rest.
 The [Currying concept][concept-currying] explains why.
-Until then, if an error message says that something has a type with an arrow in it, such as `Base__Int.t -> Base__Int.t`, check whether an argument is missing.
+Until then, if an error message says that something has a type with an arrow in it, such as `int -> int`, check whether an argument is missing.
 
 ## Local definitions
 
@@ -115,8 +115,10 @@ let double (n : int) : int = 2 * n
 An annotation never converts a value.
 It asks the compiler to check that the type is what you expected, which can make an error message clearer.
 
-With `Base`, error messages often say `Base__Int.t` where you might expect `int`.
-They are two names for the same type.
+With `Base`, error messages sometimes say `int/2` where you might expect `int`.
+The `/2` tells apart two definitions with the same name, and here both are the same type, so you can ignore it.
+The lines about `File "_none_"` belong to it, and do not help either.
+Some tools say `Base__Int.t` or `Base.int`, which are other names for `int`.
 
 ## Integers
 
@@ -204,7 +206,7 @@ If a name is missing, or has another type, you see a message like this one, and 
 ```text
 Error: The implementation shapes.ml does not match the interface shapes.mli:
        Values do not match:
-         val area : Base__Int.t -> Base__Int.t
+         val area : int -> int
        is not included in
          val area : int -> int -> int
 ```

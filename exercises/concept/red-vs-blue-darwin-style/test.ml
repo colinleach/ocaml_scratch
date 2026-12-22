@@ -6,10 +6,9 @@ open Red_vs_blue_darwin_style
 let test name f =
   name >:: fun _ ->
     try f () with
+    | OUnitTest.OUnit_failure _ as e -> raise e
     | Failure message -> assert_failure message
-    | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-      | Match_failure _ | Assert_failure _) as e ->
-      assert_failure (Printexc.to_string e)
+    | e -> assert_failure (Base.Exn.to_string e)
 
 let print_red (car : Red.t) =
   Printf.sprintf "{ battery = %d; distance = %d }" car.battery car.distance
@@ -42,6 +41,8 @@ let tests = [
     assert_red (red 0 400) (Red.drive (red 5 380)));
   test "drive a red car with an empty battery @ task 1" (fun () ->
     assert_red (red 0 400) (Red.drive (red 0 400)));
+  test "drive a red car with too little battery left @ task 1" (fun () ->
+    assert_red (red 3 380) (Red.drive (red 3 380)));
 
   test "new blue car @ task 2" (fun () ->
     assert_blue (blue 100 0 10) (Blue.make ()));
@@ -51,6 +52,8 @@ let tests = [
     assert_blue (blue 0 550 110) (Blue.drive (blue 10 450 100)));
   test "drive a blue car with an empty battery @ task 2" (fun () ->
     assert_blue (blue 0 550 110) (Blue.drive (blue 0 550 110)));
+  test "drive a blue car with too little battery left @ task 2" (fun () ->
+    assert_blue (blue 5 450 100) (Blue.drive (blue 5 450 100)));
 
   test "display a red car @ task 3" (fun () ->
     assert_string "40 m, 90%" (Red.display (red 90 40)));

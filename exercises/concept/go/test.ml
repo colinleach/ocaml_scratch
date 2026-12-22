@@ -6,10 +6,9 @@ open Go
 let test name f =
   name >:: fun _ ->
     try f () with
+    | OUnitTest.OUnit_failure _ as e -> raise e
     | Failure message -> assert_failure message
-    | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-      | Match_failure _ | Assert_failure _) as e ->
-      assert_failure (Printexc.to_string e)
+    | e -> assert_failure (Base.Exn.to_string e)
 
 let player_name = function Black -> "Black" | White -> "White"
 
@@ -47,6 +46,14 @@ let capture_white game =
 
 let needs_six game =
   if game.black_captured_stones = 6 then Ok game else Error "not six"
+
+let needs_five game =
+  if game.black_captured_stones = 5 then Ok game else Error "not five"
+
+let needs_white game =
+  match game.player with
+  | White -> Ok game
+  | Black -> Error "not White"
 
 let half n = if n mod 2 = 0 then Ok (n / 2) else Error "odd"
 
@@ -102,6 +109,14 @@ let tests = [
          { game with player = Black; black_captured_stones = 6;
                      white_captured_stones = 12 })
       (try_move game capture_white capture needs_six capture_white));
+  test "the first rule comes before the capture @ task 4" (fun () ->
+    assert_result
+      (Ok { game with player = Black; black_captured_stones = 6 })
+      (try_move game needs_five capture pass pass));
+  test "the player changes after all the rules @ task 4" (fun () ->
+    assert_result
+      (Ok { game with player = Black; black_captured_stones = 6 })
+      (try_move game needs_white capture needs_white needs_white));
   test "a move that breaks the first rule @ task 4" (fun () ->
     assert_result (Error "There is a stone here already")
       (try_move game (break "There is a stone here already") capture pass

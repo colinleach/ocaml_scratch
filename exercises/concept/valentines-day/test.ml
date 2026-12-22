@@ -6,10 +6,9 @@ open Valentines_day
 let test name f =
   name >:: fun _ ->
     try f () with
+    | OUnitTest.OUnit_failure _ as e -> raise e
     | Failure message -> assert_failure message
-    | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-      | Match_failure _ | Assert_failure _) as e ->
-      assert_failure (Printexc.to_string e)
+    | e -> assert_failure (Base.Exn.to_string e)
 
 let approval_name = function Yes -> "Yes" | No -> "No" | Maybe -> "Maybe"
 
@@ -93,9 +92,16 @@ let tests = [
     assert_activity (Walk 2) (suggest_instead Chill));
   test "instead of a horror movie @ task 4" (fun () ->
     assert_activity (Movie Romance) (suggest_instead (Movie Horror)));
+  test "instead of a crime movie @ task 4" (fun () ->
+    assert_activity (Movie Romance) (suggest_instead (Movie Crime)));
+  test "instead of a romance @ task 4" (fun () ->
+    assert_activity (Movie Romance) (suggest_instead (Movie Romance)));
   test "instead of a Turkish restaurant @ task 4" (fun () ->
     assert_activity (Restaurant Korean)
       (suggest_instead (Restaurant Turkish)));
+  test "instead of a Korean restaurant @ task 4" (fun () ->
+    assert_activity (Restaurant Korean)
+      (suggest_instead (Restaurant Korean)));
   test "instead of a long walk @ task 4" (fun () ->
     assert_activity (Walk 5) (suggest_instead (Walk 10)));
   test "instead of a walk of an odd length @ task 4" (fun () ->

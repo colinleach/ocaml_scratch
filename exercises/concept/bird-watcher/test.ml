@@ -6,10 +6,9 @@ open Bird_watcher
 let test name f =
   name >:: fun _ ->
     try f () with
+    | OUnitTest.OUnit_failure _ as e -> raise e
     | Failure message -> assert_failure message
-    | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-      | Match_failure _ | Assert_failure _) as e ->
-      assert_failure (Printexc.to_string e)
+    | e -> assert_failure (Base.Exn.to_string e)
 
 let print_option = function
   | None -> "None"

@@ -15,10 +15,11 @@ To work on the exercises, you will need these pieces of software:
    opam switch
    ```
 
-   If you already have a switch for OCaml 5.1, either load that by running `opam switch <switch-name>`, or create a new switch by running:
+   If you already have a switch for OCaml 5.5, load it by running `opam switch <switch-name>`.
+   Otherwise, create a new switch by running:
 
    ```bash
-   opam switch create exercism 5.5.0
+   opam switch create exercism 5.5.1
    ```
 
    The name `exercism` here is optional, but naming your switches is a good practice.
@@ -28,12 +29,12 @@ To work on the exercises, you will need these pieces of software:
    Run the following to install the dependencies required by this track:
 
    ```bash
-   opam install base core_kernel ounit qcheck
+   opam install base ounit2 qcheck react calendar ppx_deriving ppx_sexp_conv
    ```
 
-   Some exercises use only the OCaml standard library, and some use the extended libraries by Jane Street called Base and Core_kernel.
-   The test library is called OUnit, and some exercises additionally use the QCheck library for property-based tests.
-   Running the above command will install these libraries.
+   `base` is Jane Street's replacement for the standard library, which the concepts on this track teach.
+   `ounit2` is the test library, and every exercise needs these two.
+   A few practice exercises also use one of the others.
 
 4. Install and use interactive shell (optional)
 

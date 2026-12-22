@@ -26,6 +26,16 @@ let (name, population, _) = country
 name (* => "Norway" *)
 ```
 
+If a part is a tuple itself, its pattern can be taken apart too:
+
+```ocaml
+let (city, (row, column)) = ("Oslo", (3, 7))
+```
+
+```ocaml
+column (* => 7 *)
+```
+
 The pattern can also take the place of a parameter:
 
 ```ocaml

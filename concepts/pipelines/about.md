@@ -77,13 +77,15 @@ It is an ordinary operator, which you could define yourself: `let ( |> ) x f = f
 ## `@@`
 
 The operator `@@` goes the other way: `f @@ x` means the same as `f x`.
-It binds very loosely, so it saves a pair of parentheses:
+It comes after function calls and arithmetic, so it often saves a pair of parentheses:
 
 ```ocaml
 String.length @@ "abc" ^ "de" (* => 5 *)
 ```
 
 This is the same as `String.length ("abc" ^ "de")`.
+
+It comes before `=`, `&&` and `||`, so those still need the parentheses, as in `not @@ (a = b)`.
 
 ## Layout
 

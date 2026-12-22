@@ -25,7 +25,8 @@
 
 ## 4. Put the initials into the heart
 
-- A string can have several lines.
+- A string can run over several lines of code, and keeps the line breaks and the spaces.
+  Do not end the lines with a backslash, which would remove the spaces at the start of the next line.
 - Copy the heart from the instructions, and replace the initials.
 
 [concept-pipelines]: https://exercism.org/tracks/ocaml/concepts/pipelines

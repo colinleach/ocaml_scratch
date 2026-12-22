@@ -42,10 +42,12 @@ The operator says which type both sides must have, and a mixture is a compile er
 2 | let a = 1 + 2.0
                 ^^^
 Error: The constant 2.0 has type float/2
-       but an expression was expected of type Base__Int.t = int/2
+       but an expression was expected of type int
+       File "_none_", line 1:
+         Definition of type float/2
 ```
 
-You can ignore the `/2` in messages such as this one.
+You can ignore the `/2`, and the last two lines.
 
 This looks strict beside Python or JavaScript, but it has a benefit: the compiler can work out every type without being told.
 
@@ -160,10 +162,11 @@ It has about 16 significant digits, and many decimal fractions cannot be stored 
 So the tests on this track do not expect an exact `float`, but one that is very close.
 
 Dividing a `float` by zero does not fail.
-It gives one of the special values, which are printed as `infinity`, `-infinity` and `nan`, "not a number":
+It gives one of the special values, which OCaml shows as `infinity`, `neg_infinity` and `nan`, "not a number":
 
 ```ocaml
 1. /. 0. (* => infinity *)
+-1. /. 0. (* => neg_infinity *)
 0. /. 0. (* => nan *)
 ```
 

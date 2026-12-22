@@ -13,6 +13,7 @@ let prices = Hashtbl.of_alist_exn (module String) [("apple", 30); ("pear", 45)]
 ```
 
 The first is empty, and the second starts with two keys.
+The ending `_exn` means that the function can raise an exception: here, if a key is in the list twice.
 The type of `prices` is `(string, int) Hashtbl.t`, with the type of the keys first, and then that of the values.
 
 ### Looking things up

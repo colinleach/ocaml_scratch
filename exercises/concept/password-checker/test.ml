@@ -6,10 +6,9 @@ open Password_checker
 let test name f =
   name >:: fun _ ->
     try f () with
+    | OUnitTest.OUnit_failure _ as e -> raise e
     | Failure message -> assert_failure message
-    | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-      | Match_failure _ | Assert_failure _) as e ->
-      assert_failure (Printexc.to_string e)
+    | e -> assert_failure (Base.Exn.to_string e)
 
 let rule_name = function
   | Too_short -> "Too_short"
@@ -40,6 +39,12 @@ let tests = [
     assert_rule (Ok "Abcdefghij5#") (check_password "Abcdefghij5#"));
   test "good password with another symbol @ task 2" (fun () ->
     assert_rule (Ok "7*sevenTimesSeven") (check_password "7*sevenTimesSeven"));
+  test "good passwords with every symbol @ task 2" (fun () ->
+    List.iter
+      (fun symbol ->
+        let password = "Abcdefghij5" ^ symbol in
+        assert_rule (Ok password) (check_password password))
+      ["!"; "@"; "#"; "$"; "%"; "^"; "&"; "*"]);
   test "password that is too short @ task 2" (fun () ->
     assert_rule (Error Too_short) (check_password "Abcdefgh5#"));
   test "password without an uppercase letter @ task 2" (fun () ->
@@ -54,6 +59,10 @@ let tests = [
     assert_rule (Error No_symbol) (check_password "Abcdefghij5?"));
   test "password that breaks several rules @ task 2" (fun () ->
     assert_rule (Error No_lowercase_letter) (check_password "ABCDEFGHIJKL"));
+  test "short password that breaks other rules too @ task 2" (fun () ->
+    assert_rule (Error Too_short) (check_password "secret"));
+  test "password of digits only @ task 2" (fun () ->
+    assert_rule (Error No_uppercase_letter) (check_password "123456789012"));
 
   test "hide a password @ task 3" (fun () ->
     assert_rule (Ok "******") (hide_password (Ok "Secret")));

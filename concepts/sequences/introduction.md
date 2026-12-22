@@ -50,7 +50,7 @@ Sequence.to_list (Sequence.take_while powers_of_two ~f:(fun n -> n < 50))
 Sequence.nth_exn powers_of_two 10 (* => 1024 *)
 ```
 
-It raises an exception if the sequence is too short, which cannot happen here.
+The ending `_exn` means that the function can raise an exception: here, if the sequence is too short, which cannot happen with an endless one.
 
 ## Transforming a sequence
 

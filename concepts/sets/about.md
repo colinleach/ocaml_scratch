@@ -78,7 +78,7 @@ Set.equal mine (Set.of_list (module Int) [4; 3; 2; 1]) (* => true *)
   The label ends with an underscore, since `of` is a word of the language.
 - `Set.are_disjoint` asks whether they have nothing in common.
 - `Set.equal` compares the elements.
-  Do not use the standard library's `=` for sets, since two sets with the same elements can be built differently inside.
+  The standard library's `=` does not work for sets: it raises an exception.
 
 For a whole list of sets, there is `Set.union_list`:
 

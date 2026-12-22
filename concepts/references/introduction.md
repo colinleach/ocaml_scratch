@@ -54,6 +54,19 @@ add_and_show 5 (* => "The score is now 5" *)
 add_and_show 2 (* => "The score is now 7" *)
 ```
 
+The steps can come after a local definition, and all of them can use its name:
+
+```ocaml
+let add_bonus points =
+  let bonus = 2 * points in
+  add_points bonus;
+  "Bonus: " ^ Int.to_string bonus
+```
+
+```ocaml
+add_bonus 5 (* => "Bonus: 10" *)
+```
+
 ## With `if`
 
 An `if` without an `else` is allowed if its branch has the type `unit`.

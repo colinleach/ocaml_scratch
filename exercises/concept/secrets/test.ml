@@ -6,10 +6,9 @@ open Secrets
 let test name f =
   name >:: fun _ ->
     try f () with
+    | OUnitTest.OUnit_failure _ as e -> raise e
     | Failure message -> assert_failure message
-    | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-      | Match_failure _ | Assert_failure _) as e ->
-      assert_failure (Printexc.to_string e)
+    | e -> assert_failure (Base.Exn.to_string e)
 
 let assert_int = assert_equal ~printer:string_of_int
 
@@ -62,6 +61,8 @@ let tests = [
     assert_bool true (is_bit_set 0b0101 0));
   test "bit to the left of the whole value @ task 5" (fun () ->
     assert_bool false (is_bit_set 0b0101 10));
+  test "leftmost bit of a negative value @ task 5" (fun () ->
+    assert_bool true (is_bit_set (-1) 62));
 ]
 
 let () =

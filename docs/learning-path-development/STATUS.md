@@ -11,7 +11,9 @@ It was started on 2026-12-21.
   `flowchart.md` is generated from it.
 - All 45 concepts are written, and marked with a ✅ in the roadmap, as of 2026-12-21.
   All concept exercises have the status `wip` in `config.json`.
-- No person has read the docs or tried the exercises yet, and the `review-syllabus` skill has not been run.
+- The `review-syllabus` skill was run on 2026-12-21.
+  `syllabus-review.md` has its findings, and says which have been applied.
+- No person has read the docs or tried the exercises yet.
 
 ## Decisions
 
@@ -39,6 +41,7 @@ All 41 exercises follow these.
 Checked on 2026-12-21 against the `exercism/ocaml-test-runner` image (OCaml 5.5.1, `base` v0.17.3, `ounit2` 2.2.7, `qcheck` 0.91), with trial exercises in the scratchpad.
 
 - `results.json` is version 3, with per-test results and `task_id` from a ` @ task N` suffix.
+- Parentheses in a test's name make the runner lose its `task_id`.
 - One escaped exception anywhere gives `error`, `unknown compiler error`, and no tests.
   With the `test` wrapper, the unwritten function failed only its own test, with the message `'greet' is missing`.
 - A failing top-level `failwith` gives `error` and no tests.
@@ -54,5 +57,6 @@ Choices to make while writing one exercise are in that concept's **Note** in the
 
 ## Deferred work
 
+- The findings of `syllabus-review.md` that have not been applied, and its steps before a launch.
 - Practice exercises show no per-test results while unfinished, because of escaped exceptions.
   Wrapping their tests means changing `templates/` and regenerating.

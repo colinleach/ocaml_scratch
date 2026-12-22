@@ -60,5 +60,7 @@ let summary name visits =
 summary "Ada" 9 (* => "Ada has visited the museum 9 times, and gets a free ticket." *)
 ```
 
+Without the backslash, the string contains the new line, and those spaces as well.
+
 The format has to be written out as a literal.
 You cannot join two formats with `^`, but you can join the results of two calls.

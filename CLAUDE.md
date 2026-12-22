@@ -98,6 +98,7 @@ A concept exercise defines any types in both the `.mli` and the `.ml`.
 It writes `results.json` **version 3**, with a result for each test case.
 
 - A test name ending in ` @ task N` gets `task_id` N, and the suffix is removed from the name.
+  A name with parentheses in it gets neither, so leave them out.
 - Names come out as `<suite name>:<index>:<test name>`, sorted as strings.
 - A failed assertion is a `fail` for that test, with OUnit's message. `test_code` and `output` are always null.
 - **An exception that escapes any one test discards every result**: the run is `error` with the message `unknown compiler error` and no tests.
@@ -110,10 +111,9 @@ So in concept exercises, every test goes through this wrapper, which turns an ex
 let test name f =
   name >:: fun _ ->
     try f () with
+    | OUnitTest.OUnit_failure _ as e -> raise e
     | Failure message -> assert_failure message
-    | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-      | Match_failure _ | Assert_failure _) as e ->
-      assert_failure (Printexc.to_string e)
+    | e -> assert_failure (Base.Exn.to_string e)
 ```
 
 and a test looks like this:
@@ -124,7 +124,8 @@ test "one layer takes two minutes @ task 2" (fun () ->
 ```
 
 `assert_raises` inside `f` still works for an expected exception.
-Do not add a catch-all `| e`, which would also catch OUnit's own failure exception.
+The first case passes on OUnit's own failure exception, which the last one would catch otherwise.
+The last one is a catch-all because `Base` raises exceptions of its own, such as `Not_found_s` from `Map.find_exn`, and not all of them can be named in a pattern.
 
 The practice exercises do not do this: their stubs are `failwith`, and most call the function while building the test list, so an unfinished stub shows no per-test results.
 They are no model for concept exercise tests.

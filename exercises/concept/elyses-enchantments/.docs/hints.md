@@ -11,7 +11,8 @@
 
 ## 2. Exchange a card
 
-- `<-` works for the elements of an array, as it does for mutable fields.
+- `<-` replaces an element.
+  On its left is what you would write to get the element.
 
 ## 3. Make a stack out of thin air
 

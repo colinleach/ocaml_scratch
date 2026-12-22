@@ -45,7 +45,9 @@ let make_ruby_chest password = create_chest password "ruby"
 let ruby_chest = Option.map (create_password "open sesame") ~f:make_ruby_chest
 ```
 
-`ruby_chest` is an option, so [`Option.bind`][ref-base-option-bind] passes on the chest inside:
+`ruby_chest` is an option, so the examples use [`Option.bind`][ref-base-option-bind].
+It is like `Option.map`, but for a function that returns an option itself.
+If there is a chest, it calls the function with it, and otherwise the result is `None`:
 
 ```ocaml
 Option.bind ruby_chest ~f:(fun chest -> get_treasure chest "open sesame") (* => Some "ruby" *)

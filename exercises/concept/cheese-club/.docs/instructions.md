@@ -7,7 +7,7 @@ It turns out that some customers are *emphatic*: they rate every cheese either 1
 Their ratings would mislead the club's main program, so they are handled separately.
 You are going to write some functions to prepare their data.
 
-Each task needs only one call to a function from the module `List`, though you are free to solve them in another way.
+Each of the first five tasks needs only one call to a function from the module `List`, and the last one needs two, though you are free to solve them in another way.
 
 ## 1. Read the ratings
 
@@ -73,6 +73,14 @@ The score of a cheese is the number of customers who liked it.
 Define the function `cheese_score`, of type `int list list -> int -> int`.
 It takes a matrix and the position of a cheese, counting from 0, and returns the score of that cheese.
 Every row has a rating at that position.
+
+`List.nth` returns the element at a position, as an option:
+
+```ocaml
+List.nth [5; 6; 7] 1 (* => Some 6 *)
+```
+
+These are two scores:
 
 ```ocaml
 cheese_score [[0; 0; 1]; [1; 1; 0]; [1; 0; 0]] 0 (* => 2 *)

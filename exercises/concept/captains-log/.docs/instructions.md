@@ -18,6 +18,8 @@ The possible planetary classes are D, H, J, K, L, M, N, R, T and Y.
 Define the function `random_planet_class`, of type `unit -> char`.
 It returns one of the planetary classes at random.
 
+A `char` is a single character, and is written between single quotes, as in `'M'`.
+
 ```ocaml
 random_planet_class () (* => 'K', for example *)
 ```

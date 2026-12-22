@@ -6,10 +6,9 @@ open Tisbury_treasure_hunt
 let test name f =
   name >:: fun _ ->
     try f () with
+    | OUnitTest.OUnit_failure _ as e -> raise e
     | Failure message -> assert_failure message
-    | (Not_found | Invalid_argument _ | Division_by_zero | Stack_overflow
-      | Match_failure _ | Assert_failure _) as e ->
-      assert_failure (Printexc.to_string e)
+    | e -> assert_failure (Base.Exn.to_string e)
 
 let assert_string = assert_equal ~printer:(Printf.sprintf "%S")
 
@@ -74,8 +73,7 @@ let tests = [
     assert_four ("4B", "Abandoned Lighthouse", "Blue", "Brass Spyglass")
       (combine_entries ("Brass Spyglass", "4B")
         ("Abandoned Lighthouse", ("4", "B"), "Blue")));
-  test "combine Amethyst Octopus with Aqua Lagoon (Island of Mystery) @ task 4"
-    (fun () ->
+  test "combine Amethyst Octopus with Aqua Lagoon @ task 4" (fun () ->
     assert_four
       ("1F", "Aqua Lagoon (Island of Mystery)", "Yellow", "Amethyst Octopus")
       (combine_entries ("Amethyst Octopus", "1F")
