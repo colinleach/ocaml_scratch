@@ -154,6 +154,18 @@
           "pattern-matching"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "valentines-day",
+        "name": "Valentine's Day",
+        "uuid": "9576b202-3976-4ab9-8cd2-4ca989b9a1d0",
+        "concepts": [
+          "variants"
+        ],
+        "prerequisites": [
+          "pattern-matching"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -843,6 +855,11 @@
       "uuid": "76c524d3-5350-4a32-a3f8-a43423825ad1",
       "slug": "tuples",
       "name": "Tuples"
+    },
+    {
+      "uuid": "33c3419f-ff63-46e9-ba86-1c60b5554436",
+      "slug": "variants",
+      "name": "Variants"
     }
   ],
   "key_features": [

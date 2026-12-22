@@ -64,6 +64,7 @@ FEATURES = {
     "string-formatting": r"\bPrintf\.",
     "pattern-matching": r"\b(?:match|function)\b",
     "options": r"\bSome\b|\bNone\b|\bOption\.|_opt\b",
+    "variants": r"^type .*=|\bof\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

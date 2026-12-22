@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/docs/basic-data-types#variants",
+    "description": "Variants, in Basic Data Types and Pattern Matching, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/data/algebraic_data_types.html",
+    "description": "Algebraic Data Types, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/variants.html",
+    "description": "Variants, in Real World OCaml"
+  }
+]

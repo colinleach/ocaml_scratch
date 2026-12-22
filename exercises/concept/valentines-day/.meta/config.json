@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "valentines_day.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "valentines_day.mli"
+    ]
+  },
+  "forked_from": [
+    "fsharp/valentines-day"
+  ],
+  "blurb": "Learn about variants by choosing an activity for Valentine's Day."
+}

@@ -119,7 +119,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Tisbury Treasure Hunt* (`tisbury-treasure-hunt`, existing story, from `fsharp/tisbury-treasure-hunt`): extract, format, match and combine treasure coordinates.
 - **Note**: F#'s coordinates are an `int` and a `char`, but `chars` is not a prerequisite; choose between explaining `s.[0]` and `char` literals in the introduction, and using one-character strings, when writing the exercise.
 
-### `variants`
+### `variants` ✅
 
 - **Prerequisites**: `pattern-matching`
 - **Teaches**: Variant type definitions, constructors with and without data, matching on constructors and binding their data, the compiler finding a missing case, and comparing variants by matching.

@@ -45,6 +45,7 @@ pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
 style tuples fill:#0f0
 
 pattern-matching -->|variants| variants["valentines-day"]
+style variants fill:#0f0
 
 options -->|lists| lists["tracks-on-tracks-on-tracks"]
 
