@@ -495,6 +495,18 @@
           "higher-order-functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "red-vs-blue-darwin-style",
+        "name": "Red vs. Blue: Darwin Style",
+        "uuid": "da440f9c-12c1-49c2-850b-9ad90da1cb05",
+        "concepts": [
+          "modules"
+        ],
+        "prerequisites": [
+          "records"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1319,6 +1331,11 @@
       "uuid": "e13c3bfd-b64b-4738-a9ab-3991e1d167a5",
       "slug": "type-parameters",
       "name": "Type Parameters"
+    },
+    {
+      "uuid": "d382b274-e0b6-44d0-ab3e-56531a0cbf05",
+      "slug": "modules",
+      "name": "Modules"
     }
   ],
   "key_features": [

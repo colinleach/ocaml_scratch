@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "red_vs_blue_darwin_style.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "red_vs_blue_darwin_style.mli"
+    ]
+  },
+  "forked_from": [
+    "csharp/red-vs-blue-darwin-style"
+  ],
+  "blurb": "Learn about modules by keeping the cars of two competing teams apart."
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/docs/modules",
+    "description": "Modules, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/modules/modules.html",
+    "description": "Modules, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/files-modules-and-programs.html",
+    "description": "Files, Modules, and Programs, in Real World OCaml"
+  }
+]

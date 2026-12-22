@@ -327,7 +327,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Treasure Chest* (`treasure-chest`, existing story, from `elm/treasure-chest`): keep any kind of treasure in a chest with a password.
 - **Note**: Two of Elm's three tasks define types, which the stub declares, so take more tasks from `lean/sealed-chests`, such as changing what is inside a chest.
 
-### `modules`
+### `modules` ✅
 
 - **Prerequisites**: `records`
 - **Teaches**: `module ... = struct ... end`, `M.name`, `open`, local opens such as `M.(...)`, module aliases, `include`, one type named `t` for each module, a file being a module, and `.mli` files and `module M : sig ... end`.

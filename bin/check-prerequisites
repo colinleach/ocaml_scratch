@@ -87,6 +87,7 @@ FEATURES = {
     "sequences": r"\bSequence\.",
     "randomness": r"\bRandom\.|random_element|\bpermute\b",
     "type-parameters": r"^type (?:'|\()",
+    "modules": r"^module \w+ = struct|\binclude\b",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

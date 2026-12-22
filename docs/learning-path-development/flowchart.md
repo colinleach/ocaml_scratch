@@ -143,6 +143,7 @@ higher-order-functions -->|type-parameters| type-parameters["treasure-chest"]
 style type-parameters fill:#0f0
 
 records -->|modules| modules["red-vs-blue-darwin-style"]
+style modules fill:#0f0
 
 modules -->|abstract-types| abstract-types["secure-treasure-chest"]
 type-parameters -->|abstract-types| abstract-types["secure-treasure-chest"]
