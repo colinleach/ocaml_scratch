@@ -284,7 +284,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Bird Watcher* (`bird-watcher`, existing story, from `go/bird-watcher`): total and query daily bird counts, and fix a counting mistake in place.
 - **Note**: The tests cannot check that a solution uses a loop; changing the array in place is the task where a loop is the natural choice.
 
-### `maps`
+### `maps` ✅
 
 - **Prerequisites**: `folds`
 - **Teaches**: `Map.empty (module String)` and `Map.of_alist_exn`, what `(module String)` is for, the type `int Map.M(String).t`, `Map.find` returning an option, `Map.set`, `Map.update`, `Map.change`, `Map.remove`, `Map.mem`, `Map.map`, `Map.filter`, `Map.fold`, `Map.to_alist` in key order, `Map.merge_skewed`, and maps being immutable.

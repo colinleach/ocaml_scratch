@@ -119,6 +119,7 @@ arrays -->|loops| loops["bird-watcher"]
 style loops fill:#0f0
 
 folds -->|maps| maps["top-scorers"]
+style maps fill:#0f0
 
 maps -->|sets| sets["gotta-snatch-em-all"]
 

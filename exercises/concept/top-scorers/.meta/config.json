@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "top_scorers.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "top_scorers.mli"
+    ]
+  },
+  "forked_from": [
+    "elm/top-scorers"
+  ],
+  "blurb": "Learn about maps by counting the goals of football players."
+}

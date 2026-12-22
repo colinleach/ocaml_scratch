@@ -64,7 +64,7 @@ FEATURES = {
     "string-formatting": r"\bPrintf\.",
     "pattern-matching": r"\b(?:match|function)\b",
     "options": r"\bSome\b|\bNone\b|\bOption\.|_opt\b",
-    "variants": r"^type \w+ =(?!\s*\{)|\bof\b",
+    "variants": r"^type [\w' ]+ =\s*(?:$|\||[A-Z]\w*\s*(?:$|\|))|\bof\b",
     "records": r"^type \w+ = \{|\{ *\w+ with\b",
     "higher-order-functions": r"\bfun\b|\bList\.\w+[^\n]*~f\b",
     "chars": r"\bChar\.|'.' \.\. '",
@@ -81,6 +81,7 @@ FEATURES = {
     "mutable-fields": r"\bmutable\b|\.\w+ <-",
     "arrays": r"\bArray\.|\[\||\.\(\w+\)",
     "loops": r"\bfor \w+ =|\bwhile\b|\biteri?\b",
+    "maps": r"\bMap\.",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

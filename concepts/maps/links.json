@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Map/index.html",
+    "description": "The Map module of Base"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/maps-and-hashtables.html",
+    "description": "Maps and Hash Tables, in Real World OCaml"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/data/assoc_list.html",
+    "description": "Association Lists, in OCaml Programming: Correct + Efficient + Beautiful"
+  }
+]

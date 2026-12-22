@@ -417,6 +417,18 @@
           "arrays"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "top-scorers",
+        "name": "Top Scorers",
+        "uuid": "467b4753-742d-46d5-8179-63cf77c4bf78",
+        "concepts": [
+          "maps"
+        ],
+        "prerequisites": [
+          "folds"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1211,6 +1223,11 @@
       "uuid": "3794260c-809a-463b-96a2-618b9118a00b",
       "slug": "loops",
       "name": "Loops"
+    },
+    {
+      "uuid": "a5277ffe-bce4-472c-bedb-64df09c7cb75",
+      "slug": "maps",
+      "name": "Maps"
     }
   ],
   "key_features": [
