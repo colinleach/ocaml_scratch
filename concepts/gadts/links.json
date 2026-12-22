@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/gadts-tutorial.html",
+    "description": "Generalized algebraic datatypes, in the OCaml manual"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/gadts.html",
+    "description": "GADTs, in Real World OCaml"
+  }
+]

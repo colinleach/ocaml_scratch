@@ -368,7 +368,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Constructors with a backtick, which need no type definition, open and closed types such as `` [> `A ] `` and `` [< `A | `B ] ``, combining types, and why ordinary variants are usually better.
 - **Concept Exercise**: None: docs only
 
-### `gadts`
+### `gadts` ✅
 
 - **Prerequisites**: `recursive-variants`, `type-parameters`
 - **Teaches**: Variant types whose constructors choose the type parameter, a typed expression evaluator, `type a.` annotations, and when a GADT is worth its cost.

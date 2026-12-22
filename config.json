@@ -1394,6 +1394,11 @@
       "uuid": "107c6733-10a1-4491-8088-a17236d600c0",
       "slug": "polymorphic-variants",
       "name": "Polymorphic Variants"
+    },
+    {
+      "uuid": "7323388c-de70-4560-a12d-ea8feec900cd",
+      "slug": "gadts",
+      "name": "GADTs"
     }
   ],
   "key_features": [
