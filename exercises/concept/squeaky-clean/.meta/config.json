@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "squeaky_clean.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "squeaky_clean.mli"
+    ]
+  },
+  "forked_from": [
+    "julia/squeaky-clean"
+  ],
+  "blurb": "Learn about characters by cleaning up the names in a messy program."
+}

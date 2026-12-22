@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Char/index.html",
+    "description": "The Char module of Base"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/String/index.html",
+    "description": "The String module of Base"
+  },
+  {
+    "url": "https://ocaml.org/docs/basic-data-types#characters",
+    "description": "Characters, in Basic Data Types and Pattern Matching, on ocaml.org"
+  }
+]

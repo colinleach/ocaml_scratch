@@ -240,6 +240,18 @@
           "recursion"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "8e2c6212-a0c8-474f-91ba-7baa350bbd1a",
+        "concepts": [
+          "chars"
+        ],
+        "prerequisites": [
+          "higher-order-functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -964,6 +976,11 @@
       "uuid": "5e5d6f88-cd39-493e-bf4d-0b1a192a55d2",
       "slug": "higher-order-functions",
       "name": "Higher-Order Functions"
+    },
+    {
+      "uuid": "e467bbe3-837e-4b43-88d1-c56c73469d87",
+      "slug": "chars",
+      "name": "Chars"
     }
   ],
   "key_features": [

@@ -68,6 +68,7 @@ recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
 style higher-order-functions fill:#0f0
 
 higher-order-functions -->|chars| chars["squeaky-clean"]
+style chars fill:#0f0
 
 higher-order-functions -->|currying| currying["coordinate-transformation"]
 tuples -->|currying| currying["coordinate-transformation"]

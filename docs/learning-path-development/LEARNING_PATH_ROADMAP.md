@@ -173,7 +173,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: As on the Scheme track, ratings are plain lists, since `records` and `maps` are not prerequisites.
   `List.fold` is left to `folds`.
 
-### `chars`
+### `chars` ✅
 
 - **Prerequisites**: `higher-order-functions`
 - **Teaches**: The `char` type and its literals, character ranges in patterns such as `'a' .. 'z'`, `Char.is_alpha`, `Char.is_digit` and `Char.is_whitespace`, `Char.uppercase` and `Char.lowercase`, `Char.equal`, `Char.to_int` and `Char.of_int`, `s.[i]`, and `String.map`, `String.filter`, `String.concat_map`, `String.exists`, `String.to_list` and `String.of_char_list`.
