@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "calculator_conundrum.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "calculator_conundrum.mli"
+    ]
+  },
+  "forked_from": [
+    "csharp/calculator-conundrum"
+  ],
+  "blurb": "Learn about exceptions by handling what can go wrong in a simple calculator."
+}

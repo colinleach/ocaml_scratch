@@ -245,7 +245,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The source exercise is a single function, `apply_rules`, so it needs smaller tasks leading up to it.
   `Base` does not define `let*`, so the student, or the stub, defines it with `Result.bind`.
 
-### `exceptions`
+### `exceptions` ✅
 
 - **Prerequisites**: `results`, `string-formatting`
 - **Teaches**: `raise`, `failwith` and `invalid_arg`, `try ... with`, `match ... with exception`, defining an exception, with and without data, built-in exceptions such as `Division_by_zero`, and choosing between exceptions, options and results.

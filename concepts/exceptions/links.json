@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/docs/error-handling",
+    "description": "Error Handling, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/data/exceptions.html",
+    "description": "Exceptions, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Exn/index.html",
+    "description": "The Exn module of Base"
+  }
+]

@@ -103,6 +103,7 @@ style binding-operators fill:#0f0
 
 results -->|exceptions| exceptions["calculator-conundrum"]
 string-formatting -->|exceptions| exceptions["calculator-conundrum"]
+style exceptions fill:#0f0
 
 records -->|references| references["election-day"]
 

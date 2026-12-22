@@ -76,6 +76,7 @@ FEATURES = {
     "optional-arguments": r"[ (]\?\(?\w",
     "results": r"\bOk\b|\bError\b|\bResult\.",
     "binding-operators": r"let\*|\blet\+|>>=|\bbind\b",
+    "exceptions": r"\btry\b|\braise\b|\bexception\b",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

@@ -355,6 +355,19 @@
           "records"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "calculator-conundrum",
+        "name": "Calculator Conundrum",
+        "uuid": "34840479-b3e2-4fd6-b5d5-e591f63fa299",
+        "concepts": [
+          "exceptions"
+        ],
+        "prerequisites": [
+          "results",
+          "string-formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1124,6 +1137,11 @@
       "uuid": "da119953-ea15-49fa-bd7d-d49d3f817caa",
       "slug": "binding-operators",
       "name": "Binding Operators"
+    },
+    {
+      "uuid": "70f1e122-9d82-45e2-88d1-a2bffd93b1d0",
+      "slug": "exceptions",
+      "name": "Exceptions"
     }
   ],
   "key_features": [
