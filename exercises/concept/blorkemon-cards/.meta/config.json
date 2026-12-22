@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "blorkemon_cards.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "blorkemon_cards.mli"
+    ]
+  },
+  "forked_from": [
+    "elm/blorkemon-cards"
+  ],
+  "blurb": "Learn about comparison by sorting your collection of trading cards."
+}

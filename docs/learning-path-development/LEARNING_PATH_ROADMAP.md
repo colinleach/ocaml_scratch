@@ -205,7 +205,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Factor's first three tasks are folds and running folds; the fourth, `halve-until`, is an unfold, so replace it.
   The introduction explains `(module Int)`, if a task needs `List.sum`, in a sentence.
 
-### `comparison`
+### `comparison` ✅
 
 - **Prerequisites**: `records`, `higher-order-functions`
 - **Teaches**: `compare` functions and what their result means, `Int.compare`, `String.compare` and others, `equal` functions, `List.sort ~compare`, `List.max_elt`, comparing by a key, reversing an order, and comparing by several keys with `Comparable.lexicographic`.

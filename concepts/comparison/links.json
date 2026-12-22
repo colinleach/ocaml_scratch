@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Comparable/index.html",
+    "description": "The Comparable module of Base"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/List/index.html#val-sort",
+    "description": "List.sort, in the List module of Base"
+  },
+  {
+    "url": "https://ocaml.org/docs/lists#sorting-lists",
+    "description": "Sorting Lists, in Lists, on ocaml.org"
+  }
+]

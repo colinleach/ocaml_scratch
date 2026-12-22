@@ -71,6 +71,7 @@ FEATURES = {
     "currying": r"\( [-+*/^<>=]+\.? \)|\bFn\.",
     "pipelines": r"\|>",
     "folds": r"\bfold\b|\breduce\b|\bfolding_map\b",
+    "comparison": r"\bcompare\b|\bComparable\.|\bmax_elt\b",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

@@ -83,6 +83,7 @@ style folds fill:#0f0
 
 records -->|comparison| comparison["blorkemon-cards"]
 higher-order-functions -->|comparison| comparison["blorkemon-cards"]
+style comparison fill:#0f0
 
 records -->|labelled-arguments| labelled-arguments["wine-cellar"]
 variants -->|labelled-arguments| labelled-arguments["wine-cellar"]

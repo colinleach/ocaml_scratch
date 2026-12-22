@@ -290,6 +290,19 @@
           "currying"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "blorkemon-cards",
+        "name": "Blorkemon Cards",
+        "uuid": "8591c458-3639-4022-856f-f09ed5bfc6c7",
+        "concepts": [
+          "comparison"
+        ],
+        "prerequisites": [
+          "records",
+          "higher-order-functions"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1034,6 +1047,11 @@
       "uuid": "a259b038-ecba-45ca-a866-a65c8a69904d",
       "slug": "folds",
       "name": "Folds"
+    },
+    {
+      "uuid": "bac568ae-9195-4c62-9b8d-cf2fd09099d1",
+      "slug": "comparison",
+      "name": "Comparison"
     }
   ],
   "key_features": [
