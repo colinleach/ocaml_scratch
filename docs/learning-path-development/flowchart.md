@@ -30,6 +30,7 @@ conditionals -->|bitwise-operations| bitwise-operations["secrets"]
 style bitwise-operations fill:#0f0
 
 conditionals -->|strings| strings["log-levels"]
+style strings fill:#0f0
 
 strings -->|string-formatting| string-formatting["party-robot"]
 

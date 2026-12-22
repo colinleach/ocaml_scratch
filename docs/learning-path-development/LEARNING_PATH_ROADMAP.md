@@ -77,7 +77,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `Int.popcount`, and `int` having 63 bits.
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: String literals and escapes, `^` for concatenation, `String.length`, `String.equal`, `String.uppercase` and `String.lowercase`, `String.strip`, `String.is_prefix` and `String.is_suffix`, `String.sub` and `String.drop_prefix`, `Int.to_string`, and passing a labelled argument, as in `String.is_prefix s ~prefix:"a"`.

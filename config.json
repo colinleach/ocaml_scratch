@@ -94,6 +94,18 @@
           "conditionals"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "log-levels",
+        "name": "Log Levels",
+        "uuid": "a038b9ae-0f7f-4ab3-81fd-6b8002ce4fac",
+        "concepts": [
+          "strings"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -758,6 +770,11 @@
       "uuid": "82210e1b-1989-45cd-9a94-41a4fea972e6",
       "slug": "bitwise-operations",
       "name": "Bitwise Operations"
+    },
+    {
+      "uuid": "fa467d13-b91b-4dcc-87f9-0db5e6a158e3",
+      "slug": "strings",
+      "name": "Strings"
     }
   ],
   "key_features": [

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/String/index.html",
+    "description": "The String module of Base"
+  },
+  {
+    "url": "https://ocaml.org/manual/5.5/lex.html#sss:stringliterals",
+    "description": "String literals, in the OCaml manual"
+  },
+  {
+    "url": "https://ocaml.org/docs/basic-data-types#strings",
+    "description": "Characters and strings, in Basic Data Types and Pattern Matching"
+  }
+]
