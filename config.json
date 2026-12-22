@@ -317,6 +317,18 @@
           "higher-order-functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "lillys-lasagna-leftovers",
+        "name": "Lilly's Lasagna Leftovers",
+        "uuid": "35c25557-d11b-4953-ab06-19e45e13f2c6",
+        "concepts": [
+          "optional-arguments"
+        ],
+        "prerequisites": [
+          "labelled-arguments"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1071,6 +1083,11 @@
       "uuid": "afb7870f-b0c9-4131-8e33-986ff4b8597f",
       "slug": "labelled-arguments",
       "name": "Labelled Arguments"
+    },
+    {
+      "uuid": "f1d7336f-f41f-43b7-9e2b-780ba06ebdb0",
+      "slug": "optional-arguments",
+      "name": "Optional Arguments"
     }
   ],
   "key_features": [

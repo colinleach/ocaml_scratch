@@ -91,6 +91,7 @@ higher-order-functions -->|labelled-arguments| labelled-arguments["wine-cellar"]
 style labelled-arguments fill:#0f0
 
 labelled-arguments -->|optional-arguments| optional-arguments["lillys-lasagna-leftovers"]
+style optional-arguments fill:#0f0
 
 variants -->|results| results["password-checker"]
 chars -->|results| results["password-checker"]

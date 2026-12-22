@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "lillys_lasagna_leftovers.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "lillys_lasagna_leftovers.mli"
+    ]
+  },
+  "forked_from": [
+    "common-lisp/lillys-lasagna-leftovers"
+  ],
+  "blurb": "Learn about optional arguments by making the lasagna functions easier to use."
+}

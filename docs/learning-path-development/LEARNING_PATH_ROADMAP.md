@@ -220,7 +220,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Wine Cellar* (`wine-cellar`, existing story, from `gleam/wine-cellar`): filter a restaurant's wines by colour and country.
 - **Note**: Gleam's three tasks are short, so add one or two, such as one that takes a labelled function.
 
-### `optional-arguments`
+### `optional-arguments` ✅
 
 - **Prerequisites**: `labelled-arguments`
 - **Teaches**: Optional parameters with a default, `?(name = value)`, and without, `?name`, which is an `option` inside the function; passing them with `~name`, passing an option on with `?name`, and why a function with optional parameters needs a positional one after them, often `()`.

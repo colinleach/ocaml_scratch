@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/docs/labels",
+    "description": "Labelled and Optional Arguments, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/functions.html#labeled-and-optional-arguments",
+    "description": "Labeled and Optional Arguments, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/variables-and-functions.html",
+    "description": "Variables and Functions, in Real World OCaml"
+  }
+]
