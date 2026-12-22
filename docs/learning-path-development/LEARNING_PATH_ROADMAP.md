@@ -298,9 +298,9 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Gotta Snatch 'Em All* (`gotta-snatch-em-all`, existing story, from `elm/gotta-snatch-em-all`): collect and trade Blorkemon cards.
 - **Note**: Elm's version has eight tasks, more than one exercise needs.
 
-### `hash-tables`
+### `hash-tables` ✅
 
-- **Prerequisites**: `maps`, `references`
+- **Prerequisites**: `maps`, `references`, `comparison`
 - **Teaches**: `Hashtbl.create (module String)`, `Hashtbl.set`, `Hashtbl.find`, `Hashtbl.mem`, `Hashtbl.remove`, `Hashtbl.update`, `Hashtbl.find_or_add`, `Hashtbl.length`, no guaranteed order, and choosing between a map and a hash table.
 - **Concept Exercise**: *Gross Store* (`gross-store`, existing story, from `go/gross-store`, as on the D and Free Pascal tracks): track units and a customer's bill.
 

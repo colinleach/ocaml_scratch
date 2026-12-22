@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "gross_store.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "gross_store.mli"
+    ]
+  },
+  "forked_from": [
+    "go/gross-store"
+  ],
+  "blurb": "Learn about hash tables by writing the bills for a wholesale store."
+}

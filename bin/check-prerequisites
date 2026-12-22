@@ -83,6 +83,7 @@ FEATURES = {
     "loops": r"\bfor \w+ =|\bwhile\b|\biteri?\b",
     "maps": r"\bMap\.",
     "sets": r"\bSet\.",
+    "hash-tables": r"\bHashtbl\.",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

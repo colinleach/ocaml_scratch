@@ -441,6 +441,20 @@
           "maps"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "gross-store",
+        "name": "Gross Store",
+        "uuid": "5c7dfb2c-40d4-459f-866b-33542b60c46f",
+        "concepts": [
+          "hash-tables"
+        ],
+        "prerequisites": [
+          "maps",
+          "references",
+          "comparison"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1245,6 +1259,11 @@
       "uuid": "40fb3aec-abad-46b8-bcc7-17ca1456b699",
       "slug": "sets",
       "name": "Sets"
+    },
+    {
+      "uuid": "5ea01fb2-f2af-4a39-929f-f75bc0d6bdcc",
+      "slug": "hash-tables",
+      "name": "Hash Tables"
     }
   ],
   "key_features": [

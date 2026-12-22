@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Hashtbl/index.html",
+    "description": "The Hashtbl module of Base"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/maps-and-hashtables.html",
+    "description": "Maps and Hash Tables, in Real World OCaml"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/ds/hash_tables.html",
+    "description": "Hash Tables, in OCaml Programming: Correct + Efficient + Beautiful"
+  }
+]

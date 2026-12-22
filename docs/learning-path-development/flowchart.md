@@ -126,6 +126,8 @@ style sets fill:#0f0
 
 maps -->|hash-tables| hash-tables["gross-store"]
 references -->|hash-tables| hash-tables["gross-store"]
+comparison -->|hash-tables| hash-tables["gross-store"]
+style hash-tables fill:#0f0
 
 higher-order-functions -->|sequences| sequences["lucas-numbers"]
 tuples -->|sequences| sequences["lucas-numbers"]
