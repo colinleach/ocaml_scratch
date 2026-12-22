@@ -142,6 +142,18 @@
           "pattern-matching"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tisbury-treasure-hunt",
+        "name": "Tisbury Treasure Hunt",
+        "uuid": "1a31c618-4656-4e39-85f2-3998890a28dd",
+        "concepts": [
+          "tuples"
+        ],
+        "prerequisites": [
+          "pattern-matching"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -826,6 +838,11 @@
       "uuid": "e0c31186-d02d-4225-9f39-c21f83fc649a",
       "slug": "options",
       "name": "Options"
+    },
+    {
+      "uuid": "76c524d3-5350-4a32-a3f8-a43423825ad1",
+      "slug": "tuples",
+      "name": "Tuples"
     }
   ],
   "key_features": [

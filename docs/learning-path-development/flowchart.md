@@ -42,6 +42,7 @@ pattern-matching -->|options| options["pizza-slices"]
 style options fill:#0f0
 
 pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
+style tuples fill:#0f0
 
 pattern-matching -->|variants| variants["valentines-day"]
 

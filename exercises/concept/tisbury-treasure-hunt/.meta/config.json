@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "tisbury_treasure_hunt.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "tisbury_treasure_hunt.mli"
+    ]
+  },
+  "forked_from": [
+    "fsharp/tisbury-treasure-hunt"
+  ],
+  "blurb": "Learn about tuples by helping two teammates find pirate treasure."
+}

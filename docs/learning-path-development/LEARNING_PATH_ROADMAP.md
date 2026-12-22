@@ -112,7 +112,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `Option.map` needs a function argument, which is only a named function here; `higher-order-functions` teaches `fun`.
   The Swift exercise has two functions, and the second does a lot, so split the reading of its strings into a task of its own.
 
-### `tuples`
+### `tuples` ✅
 
 - **Prerequisites**: `pattern-matching`
 - **Teaches**: Tuple values and types such as `string * int`, destructuring with `let (x, y) = ...` and in a parameter, `fst` and `snd`, returning several values, and matching on several values at once with `match a, b with`.

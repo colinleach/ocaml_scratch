@@ -1,0 +1,7 @@
+{
+  "blurb": "A fixed number of values kept together: writing a tuple, reading its type, taking it apart with a pattern, and matching it.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

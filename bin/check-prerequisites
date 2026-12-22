@@ -62,6 +62,8 @@ FEATURES = {
     "bitwise-operations": r"\b(?:land|lor|lxor|lnot|lsl|lsr|asr)\b",
     "strings": r"\bString\.|\^",
     "string-formatting": r"\bPrintf\.",
+    "pattern-matching": r"\b(?:match|function)\b",
+    "options": r"\bSome\b|\bNone\b|\bOption\.|_opt\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

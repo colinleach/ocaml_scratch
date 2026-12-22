@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/docs/basic-data-types#tuples",
+    "description": "Tuples, in Basic Data Types and Pattern Matching, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/data/records_tuples.html#tuples",
+    "description": "Tuples, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/manual/5.5/patterns.html#sss:pat-tuple",
+    "description": "Tuple patterns, in the OCaml manual"
+  }
+]
