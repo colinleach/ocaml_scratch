@@ -1,6 +1,6 @@
 ---
 name: concept-cycle
-description: Add the concept exercise for the next concept in the OCaml syllabus without stopping between steps - write the exercise and the concept's introduction.md, review them, apply every finding - then stop for the user to commit. The concepts' other docs are already written. Use when asked to do the next concept, run the cycle, or do a concept end to end.
+description: Do the next concept in the OCaml syllabus end to end without stopping between steps - write the concept's docs and its concept exercise, review both, apply every finding - then stop for the user to commit. Use when asked to do the next concept, run the cycle, or do a concept end to end.
 ---
 
 # Concept cycle
@@ -8,9 +8,8 @@ description: Add the concept exercise for the next concept in the OCaml syllabus
 This skill chains the existing skills, so that the user is out of the loop until the end.
 It doesn't replace them: each step loads its own skill and follows it, and each skill can still be used on its own.
 
-The concepts are already written: every one has its `about.md`, `links.json`, `.meta/config.json` and entry in `config.json`.
-The cycle only adds the concept exercise, along with the concept's `introduction.md`, which is a stub until then.
-Do not run `add-concept` or `review-concept-docs`, and do not change `about.md` or the concept's other files unless the user asks.
+Each cycle writes one concept, its docs and its exercise together, so that what one exercise teaches us can shape the docs of the next.
+(On the other tracks the docs of every concept were written first; for OCaml the user chose this order on 2026-12-21.)
 
 ## Before starting
 
@@ -32,14 +31,15 @@ Do not run `add-concept` or `review-concept-docs`, and do not change `about.md` 
 
 Run these in order, each with the Skill tool, and follow that skill's instructions in full, including its checks:
 
-1. `add-concept-exercise <concept> <exercise>`, which writes the concept's `introduction.md` first.
-   Check the introduction's examples and links as **Checking examples** and the link checks in the `add-concept` skill describe.
-2. `review-concept-exercise <exercise>`.
-   Review `concepts/<concept>/introduction.md` too, as the `review-concept-docs` skill would (its **The learner** and **Collect findings** sections), since no other step reviews it.
-3. Apply every finding from step 2.
+1. `add-concept <concept>`, which writes `about.md`, `introduction.md`, `links.json`, `.meta/config.json` and the entry in `config.json`.
+   Skip it if the concept's files already exist.
+2. `add-concept-exercise <concept> <exercise>`.
+   If the exercise needs something that the new docs do not teach, change the docs.
+3. `review-concept-docs <concept>` and `review-concept-exercise <exercise>`.
+4. Apply every finding from step 3.
    After changing `introduction.md`, run `bin/configlet generate -e <exercise> -u -y`.
 
-The review skill is read-only and ends by asking which findings to apply.
+The review skills are read-only and end by asking which findings to apply.
 In this cycle the user has already answered: apply all of them.
 So don't stop after the review; go straight on to applying its findings.
 
@@ -57,15 +57,14 @@ Stop, report what has been done so far, and ask the user, if:
 - a step needs a decision the roadmap and the review don't settle;
 - a check still fails after fixing, or a Must Fix finding can't be fixed;
 - the work needs a change to a concept or exercise already marked ✅;
-- the exercise needs something the concept's `about.md` or **Teaches** list doesn't cover;
-- something in `about.md` or the concept's other files looks wrong: report it, and leave the file as it is.
+- the exercise needs something the concept's **Teaches** list doesn't cover.
 
 ## Finish
 
 1. Run the `flowchart` skill, to regenerate `docs/learning-path-development/flowchart.md` from the roadmap.
 2. Update the progress note in memory: the exercise is written, reviewed and findings applied, uncommitted; and the next concept in the roadmap.
 3. Write one report with these sections:
-   - **Concept**: what `introduction.md` covers, and anything that depends on the compiler version, its flags or the test runner.
+   - **Concept**: what the docs cover, and anything that depends on the compiler version, its flags or the test runner.
    - **Exercise**: the tasks, the source it was adapted from, and what changed from the source.
    - **Review findings applied**: the findings in one line each, with their severity.
    - **Decisions made for you**: every choice taken without asking, with how to reverse it.
@@ -73,3 +72,4 @@ Stop, report what has been done so far, and ask the user, if:
    - **Files changed**: all uncommitted, for the user to review.
 4. Stop.
    Do not commit or push unless asked: the user usually reviews and commits in GitKraken, then starts the next cycle.
+   If the user asked for a loop, commit and push each cycle, and go straight on to the next concept until one of the reasons under **When to stop early** applies.

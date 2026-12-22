@@ -177,7 +177,7 @@ Link every mention, not only the first; define each label once per file.
 The plan for the syllabus is `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, written with the `syllabus-design` skill, where a ✅ marks the concepts already written; keep it in step with `concepts/` and `config.json`.
 `docs/learning-path-development/STATUS.md` records decisions made outside the roadmap, what is known about the test runner, and deferred work; keep it up to date.
 The syllabus is strictly one concept per concept exercise.
-`lasagna` (concept `basics`) will be the first, and the model for the rest.
+`lasagna` (concept `basics`) is the first, and the model for the rest.
 
 - `concepts/<slug>/` holds `about.md`, `introduction.md`, `links.json` and `.meta/config.json`; each concept also needs an entry in the top-level `concepts[]`.
 - `exercises/concept/<slug>/` has the files above, plus `.docs/` (`introduction.md`, `instructions.md` and `hints.md`) and `.meta/design.md`.

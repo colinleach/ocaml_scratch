@@ -9,8 +9,8 @@ It was started on 2026-12-21.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the D fork.
 - `LEARNING_PATH_ROADMAP.md` plans 45 concepts: 41 with an exercise, and 4 that are docs only.
   `flowchart.md` is generated from it.
-- No concept or concept exercise has been written yet.
-  The next step is `basics`, with `lasagna`, which sets the model for the rest.
+- A ✅ in the roadmap marks each concept whose docs and exercise are written.
+  They are written in roadmap order, one concept at a time, with the `concept-cycle` skill.
 
 ## Decisions
 
@@ -18,6 +18,7 @@ It was started on 2026-12-21.
   What this changes is under **`Base`** in `CLAUDE.md`.
 - **Syllabus** (2026-12-21): the user agreed to the order of concepts, the scope (modules through to functors, with `polymorphic-variants`, `gadts`, `objects` and `effects` docs only), and stubs that declare record and variant types.
   The reasons are under **Open questions** in the roadmap.
+- **Docs and exercise together** (2026-12-21): each cycle writes a concept's docs and its exercise, rather than all the docs first, as on the other tracks.
 
 ## Provisional decisions
 

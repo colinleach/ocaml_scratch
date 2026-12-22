@@ -9,7 +9,8 @@ Run from the repository root:
 
 Errors (exit 1):
 
-- the roadmap and config.json disagree about a concept's exercise or prerequisites;
+- the roadmap and config.json disagree about a concept's exercise or prerequisites
+  (a concept with no ✅ in the roadmap may be missing from config.json);
 - a prerequisite is unknown, docs-only (in config.json), or makes a cycle;
 - the roadmap lists a concept before one of its prerequisites;
 - a `concept-` link points to a concept that does not exist;
@@ -73,7 +74,7 @@ def parse_roadmap():
     for line in ROADMAP.read_text().splitlines():
         m = ENTRY.match(line)
         if m:
-            current = {"prereqs": [], "exercise": None}
+            current = {"prereqs": [], "exercise": None, "done": "✅" in line}
             entries[m.group(1)] = current
             order.append(m.group(1))
             continue
@@ -162,7 +163,9 @@ def main():
     # The two sources agree.
     for c in sorted(config_concepts - roadmap.keys()):
         errors.append(f"concept `{c}` is in config.json but not in the roadmap")
-    for c in sorted(roadmap.keys() - config_concepts):
+    # An entry without a ✅ is still planned, and need not be in config.json yet.
+    planned = {c for c, e in roadmap.items() if not e["done"]}
+    for c in sorted(roadmap.keys() - config_concepts - planned):
         errors.append(f"concept `{c}` is in the roadmap but not in config.json")
     for c, entry in roadmap.items():
         for p in entry["prereqs"]:
@@ -172,6 +175,8 @@ def main():
         if entry["exercise"] is None:
             if ex:
                 errors.append(f"`{c}` is docs only in the roadmap, but `{ex['slug']}` teaches it in config.json")
+            continue
+        if not ex and c in planned:
             continue
         if not ex:
             errors.append(f"`{c}` has exercise `{entry['exercise']}` in the roadmap, but none in config.json")

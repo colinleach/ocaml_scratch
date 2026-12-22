@@ -40,7 +40,7 @@ Laziness, `ppx` derivers, input and output, and first-class modules are covered 
 
 A ✅ marks a concept whose docs and exercise both exist, or whose docs exist for a docs-only concept.
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
 - **Teaches**: `let` definitions of values and functions, function application without parentheses or commas, the `int` type, `+`, `-` and `*`, local definitions with `let ... in`, the last expression being the result, type inference and how to read a signature such as `int -> int -> int`, `(* *)` comments, and `snake_case` naming.

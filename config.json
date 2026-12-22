@@ -36,6 +36,18 @@
     ]
   },
   "exercises": {
+    "concept": [
+      {
+        "slug": "lasagna",
+        "name": "Lasagna",
+        "uuid": "8a2646ff-4092-4324-9626-9dfc7afe7cf8",
+        "concepts": [
+          "basics"
+        ],
+        "prerequisites": [],
+        "status": "wip"
+      }
+    ],
     "practice": [
       {
         "slug": "hexadecimal",
@@ -673,6 +685,13 @@
       }
     ]
   },
+  "concepts": [
+    {
+      "uuid": "025bf76d-eac1-4f87-b98d-f89e10e298de",
+      "slug": "basics",
+      "name": "Basics"
+    }
+  ],
   "key_features": [
     {
       "title": "Algebraic data types",

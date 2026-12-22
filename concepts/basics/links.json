@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://ocaml.org/docs/tour-of-ocaml",
+    "description": "A Tour of OCaml, on ocaml.org"
+  },
+  {
+    "url": "https://ocaml.org/docs/values-and-functions",
+    "description": "Values and Functions, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/functions.html",
+    "description": "Functions, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/manual/5.5/coreexamples.html",
+    "description": "The core language, in the OCaml manual"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/index.html",
+    "description": "The documentation of the Base library"
+  }
+]
