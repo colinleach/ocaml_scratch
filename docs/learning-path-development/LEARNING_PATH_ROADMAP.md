@@ -277,7 +277,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from the Scheme fork's adaptation of `julia/elyses-enchantments`): manipulate a stack of cards held in an array.
 - **Note**: Julia's tasks insert and remove cards, but OCaml arrays have a fixed length, so use the Scheme fork's seven tasks.
 
-### `loops`
+### `loops` ✅
 
 - **Prerequisites**: `arrays`
 - **Teaches**: `for ... to` and `for ... downto`, whose bounds are inclusive, `while`, loop bodies having type `unit`, `Array.iter` and `Array.iteri`, no `break` or `continue`, and preferring folds and recursion.

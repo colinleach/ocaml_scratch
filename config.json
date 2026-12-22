@@ -405,6 +405,18 @@
           "folds"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bird-watcher",
+        "name": "Bird Watcher",
+        "uuid": "fdf9368e-31d1-428a-b7a4-6668e5ddce83",
+        "concepts": [
+          "loops"
+        ],
+        "prerequisites": [
+          "arrays"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1194,6 +1206,11 @@
       "uuid": "3ae6461b-db50-43f8-a6b0-fc0ec9071d11",
       "slug": "arrays",
       "name": "Arrays"
+    },
+    {
+      "uuid": "3794260c-809a-463b-96a2-618b9118a00b",
+      "slug": "loops",
+      "name": "Loops"
     }
   ],
   "key_features": [

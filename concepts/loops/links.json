@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/docs/loops-recursion",
+    "description": "Loops and Recursion, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/mut/arrays.html",
+    "description": "Arrays and Loops, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/manual/5.5/expr.html#ss:expr-control",
+    "description": "Control structures, in the OCaml manual"
+  }
+]

@@ -80,6 +80,7 @@ FEATURES = {
     "references": r"\bref\b|:=|\bInt\.(?:incr|decr)\b",
     "mutable-fields": r"\bmutable\b|\.\w+ <-",
     "arrays": r"\bArray\.|\[\||\.\(\w+\)",
+    "loops": r"\bfor \w+ =|\bwhile\b|\biteri?\b",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

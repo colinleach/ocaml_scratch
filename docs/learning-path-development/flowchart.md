@@ -116,6 +116,7 @@ folds -->|arrays| arrays["elyses-enchantments"]
 style arrays fill:#0f0
 
 arrays -->|loops| loops["bird-watcher"]
+style loops fill:#0f0
 
 folds -->|maps| maps["top-scorers"]
 
