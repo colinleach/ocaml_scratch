@@ -68,6 +68,7 @@ FEATURES = {
     "records": r"^type \w+ = \{|\{ *\w+ with\b",
     "higher-order-functions": r"\bfun\b|\bList\.\w+[^\n]*~f\b",
     "chars": r"\bChar\.|'.' \.\. '",
+    "currying": r"\( [-+*/^<>=]+\.? \)|\bFn\.",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

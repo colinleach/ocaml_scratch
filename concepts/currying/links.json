@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/hop/currying.html",
+    "description": "Currying, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/functions.html#partial-application",
+    "description": "Partial Application, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/docs/values-and-functions",
+    "description": "Values and Functions, on ocaml.org"
+  }
+]

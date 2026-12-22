@@ -252,6 +252,19 @@
           "higher-order-functions"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "coordinate-transformation",
+        "name": "Coordinate Transformation",
+        "uuid": "25a19152-8d4a-4110-b81a-dfac8267b499",
+        "concepts": [
+          "currying"
+        ],
+        "prerequisites": [
+          "higher-order-functions",
+          "tuples"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -981,6 +994,11 @@
       "uuid": "e467bbe3-837e-4b43-88d1-c56c73469d87",
       "slug": "chars",
       "name": "Chars"
+    },
+    {
+      "uuid": "6627a1f1-7aa3-457f-8f8a-9c5da5a3686f",
+      "slug": "currying",
+      "name": "Currying"
     }
   ],
   "key_features": [

@@ -72,6 +72,7 @@ style chars fill:#0f0
 
 higher-order-functions -->|currying| currying["coordinate-transformation"]
 tuples -->|currying| currying["coordinate-transformation"]
+style currying fill:#0f0
 
 currying -->|pipelines| pipelines["high-school-sweetheart"]
 

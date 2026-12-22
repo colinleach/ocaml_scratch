@@ -1,0 +1,7 @@
+{
+  "blurb": "Functions that take one argument at a time: partial application, operators as functions, and functions that return functions.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

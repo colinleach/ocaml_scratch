@@ -181,7 +181,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Squeaky Clean* (`squeaky-clean`, existing story, from `julia/squeaky-clean`): clean up identifiers character by character.
 - **Note**: A `char` holds one byte, so Julia's tasks with Greek letters and emoji need ASCII replacements.
 
-### `currying`
+### `currying` ✅
 
 - **Prerequisites**: `higher-order-functions`, `tuples`
 - **Teaches**: Every function taking one argument, `a -> b -> c` as `a -> (b -> c)`, partial application, functions that return functions, and operators as functions, as in `( + ) 1`.

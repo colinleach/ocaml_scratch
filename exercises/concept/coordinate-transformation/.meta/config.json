@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "coordinate_transformation.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "coordinate_transformation.mli"
+    ]
+  },
+  "forked_from": [
+    "clojure/coordinate-transformation"
+  ],
+  "blurb": "Learn about currying by writing transformations that move and resize shapes."
+}
