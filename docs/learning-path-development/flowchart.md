@@ -147,6 +147,7 @@ style modules fill:#0f0
 
 modules -->|abstract-types| abstract-types["secure-treasure-chest"]
 type-parameters -->|abstract-types| abstract-types["secure-treasure-chest"]
+style abstract-types fill:#0f0
 
 abstract-types -->|module-types| module-types["airport-robot"]
 

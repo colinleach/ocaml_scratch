@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/modules/encapsulation.html",
+    "description": "Encapsulation, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/docs/modules",
+    "description": "Modules, on ocaml.org, which has a section about abstract types"
+  },
+  {
+    "url": "https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/",
+    "description": "Parse, don't validate, an article with examples in Haskell"
+  }
+]

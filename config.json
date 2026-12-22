@@ -507,6 +507,19 @@
           "records"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "secure-treasure-chest",
+        "name": "Secure Treasure Chest",
+        "uuid": "fb37c77a-b52f-4d91-b580-21990b1696f8",
+        "concepts": [
+          "abstract-types"
+        ],
+        "prerequisites": [
+          "modules",
+          "type-parameters"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1336,6 +1349,11 @@
       "uuid": "d382b274-e0b6-44d0-ab3e-56531a0cbf05",
       "slug": "modules",
       "name": "Modules"
+    },
+    {
+      "uuid": "8a67f7be-ad90-4821-9510-cefc0076bbd7",
+      "slug": "abstract-types",
+      "name": "Abstract Types"
     }
   ],
   "key_features": [

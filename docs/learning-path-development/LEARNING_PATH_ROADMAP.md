@@ -335,7 +335,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The source tasks are refactorings, which tests cannot check, so most tasks are new: functions in a `Red` and a `Blue` module, with the same names, and code that uses both.
   The stub declares both modules.
 
-### `abstract-types`
+### `abstract-types` ✅
 
 - **Prerequisites**: `modules`, `type-parameters`
 - **Teaches**: Hiding a representation with `type t` in a signature, keeping an invariant by offering only checked ways to make a value, functions as the only access to it, and changing the representation without breaking users.

@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "secure_treasure_chest.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "secure_treasure_chest.mli"
+    ]
+  },
+  "forked_from": [
+    "elm/secure-treasure-chest"
+  ],
+  "blurb": "Learn about abstract types by making treasure chests that nobody can look into."
+}
