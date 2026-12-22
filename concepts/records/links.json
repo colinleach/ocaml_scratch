@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/docs/basic-data-types#records",
+    "description": "Records, in Basic Data Types and Pattern Matching, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/data/records_tuples.html",
+    "description": "Records and Tuples, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/records.html",
+    "description": "Records, in Real World OCaml"
+  }
+]

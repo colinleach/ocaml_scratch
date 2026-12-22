@@ -157,7 +157,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Pizza Pricing* (`pizza-pricing`, existing story, from `fsharp/pizza-pricing`): price pizzas with any number of extras, and whole orders.
 - **Note**: The stub declares the `pizza` type, which is F#'s task 1, so a new task is needed.
 
-### `records`
+### `records` ✅
 
 - **Prerequisites**: `lists`, `tuples`
 - **Teaches**: Record type definitions, record literals, field access with `.`, copying with `{ r with field = value }`, field punning, matching on records with `{ name; _ }`, records being immutable by default, and comparing records field by field, since `=` works only on `int`.

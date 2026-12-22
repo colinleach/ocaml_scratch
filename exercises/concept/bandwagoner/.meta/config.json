@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "bandwagoner.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "bandwagoner.mli"
+    ]
+  },
+  "forked_from": [
+    "fsharp/bandwagoner"
+  ],
+  "blurb": "Learn about records by keeping notes about basketball teams and their coaches."
+}

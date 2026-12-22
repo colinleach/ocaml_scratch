@@ -62,6 +62,7 @@ style recursive-variants fill:#0f0
 
 lists -->|records| records["bandwagoner"]
 tuples -->|records| records["bandwagoner"]
+style records fill:#0f0
 
 recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
 

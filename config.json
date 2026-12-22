@@ -215,6 +215,19 @@
           "recursion"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "bandwagoner",
+        "name": "Bandwagoner",
+        "uuid": "40c97842-eb53-4122-94ce-6e35133d6cda",
+        "concepts": [
+          "records"
+        ],
+        "prerequisites": [
+          "lists",
+          "tuples"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -929,6 +942,11 @@
       "uuid": "8471d183-2182-464b-8cfa-fe24c3a8a244",
       "slug": "recursive-variants",
       "name": "Recursive Variants"
+    },
+    {
+      "uuid": "4e6c4bb4-c909-4220-9299-5018a8058703",
+      "slug": "records",
+      "name": "Records"
     }
   ],
   "key_features": [
