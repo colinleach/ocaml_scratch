@@ -88,6 +88,7 @@ style comparison fill:#0f0
 records -->|labelled-arguments| labelled-arguments["wine-cellar"]
 variants -->|labelled-arguments| labelled-arguments["wine-cellar"]
 higher-order-functions -->|labelled-arguments| labelled-arguments["wine-cellar"]
+style labelled-arguments fill:#0f0
 
 labelled-arguments -->|optional-arguments| optional-arguments["lillys-lasagna-leftovers"]
 

@@ -213,7 +213,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Blorkemon Cards* (`blorkemon-cards`, existing story, from `elm/blorkemon-cards`): compare and sort trading cards by name, power and shininess.
 - **Note**: Elm's `Order` result becomes the `int` of a `compare` function, so tests check only its sign.
 
-### `labelled-arguments`
+### `labelled-arguments` ✅
 
 - **Prerequisites**: `records`, `variants`, `higher-order-functions`
 - **Teaches**: Defining a function with labelled parameters, `~name` and `~name:pattern`, label punning, passing labelled arguments in any order, labels in function types, and labels with partial application.

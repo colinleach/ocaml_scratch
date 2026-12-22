@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "wine_cellar.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "wine_cellar.mli"
+    ]
+  },
+  "forked_from": [
+    "gleam/wine-cellar"
+  ],
+  "blurb": "Learn about labelled arguments by helping the guests of a restaurant to choose a wine."
+}
