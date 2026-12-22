@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "password_checker.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "password_checker.mli"
+    ]
+  },
+  "forked_from": [
+    "fsharp/password-checker"
+  ],
+  "blurb": "Learn about results by checking passwords against a set of rules."
+}

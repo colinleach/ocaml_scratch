@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Result/index.html",
+    "description": "The Result module of Base"
+  },
+  {
+    "url": "https://ocaml.org/docs/error-handling",
+    "description": "Error Handling, on ocaml.org"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/error-handling.html",
+    "description": "Error Handling, in Real World OCaml"
+  }
+]

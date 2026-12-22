@@ -1,0 +1,7 @@
+{
+  "blurb": "Values that are either an answer or an error: Ok and Error, matching them, Result.map and Result.map_error.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

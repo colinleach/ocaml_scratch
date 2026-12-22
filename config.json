@@ -329,6 +329,19 @@
           "labelled-arguments"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "password-checker",
+        "name": "Password Checker",
+        "uuid": "2228b00e-ca3d-4a5b-92da-20a8cd1d24f6",
+        "concepts": [
+          "results"
+        ],
+        "prerequisites": [
+          "variants",
+          "chars"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1088,6 +1101,11 @@
       "uuid": "f1d7336f-f41f-43b7-9e2b-780ba06ebdb0",
       "slug": "optional-arguments",
       "name": "Optional Arguments"
+    },
+    {
+      "uuid": "cbfed62b-25f9-4611-9578-bd311e9565b0",
+      "slug": "results",
+      "name": "Results"
     }
   ],
   "key_features": [

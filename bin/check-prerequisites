@@ -74,6 +74,7 @@ FEATURES = {
     "comparison": r"\bcompare\b|\bComparable\.|\bmax_elt\b",
     "labelled-arguments": r"^let (?:rec )?\w+[^=\n]* ~\w",
     "optional-arguments": r"[ (]\?\(?\w",
+    "results": r"\bOk\b|\bError\b|\bResult\.",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

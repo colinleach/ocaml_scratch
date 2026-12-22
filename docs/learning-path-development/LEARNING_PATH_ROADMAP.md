@@ -227,7 +227,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lilly's Lasagna Leftovers* (`lillys-lasagna-leftovers`, existing story, from `common-lisp/lillys-lasagna-leftovers`): make the lasagna functions easier to use for different recipes.
 - **Note**: Common Lisp's rest and keyword parameters need adapting: a list for the first, and labels for the second.
 
-### `results`
+### `results` ✅
 
 - **Prerequisites**: `variants`, `chars`
 - **Teaches**: The type `('a, 'e) Result.t`, `Ok` and `Error`, a variant as the error type, matching on a result, `Result.map`, `Result.map_error`, and when to use a result rather than an option.

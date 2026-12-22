@@ -95,6 +95,7 @@ style optional-arguments fill:#0f0
 
 variants -->|results| results["password-checker"]
 chars -->|results| results["password-checker"]
+style results fill:#0f0
 
 results -->|binding-operators| binding-operators["go"]
 records -->|binding-operators| binding-operators["go"]
