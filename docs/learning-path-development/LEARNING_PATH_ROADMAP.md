@@ -291,7 +291,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Top Scorers* (`top-scorers`, existing story, from `elm/top-scorers`): count the goals each player scores, and combine games.
 - **Note**: Tests compare maps through `Map.to_alist`.
 
-### `sets`
+### `sets` ✅
 
 - **Prerequisites**: `maps`
 - **Teaches**: `Set.empty` and `Set.of_list`, `Set.add`, `Set.remove`, `Set.mem`, `Set.length`, `Set.union`, `Set.inter`, `Set.diff`, `Set.is_subset`, `Set.filter`, `Set.partition_tf`, `Set.union_list`, and `Set.to_list` in order.

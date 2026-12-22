@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "gotta_snatch_em_all.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "gotta_snatch_em_all.mli"
+    ]
+  },
+  "forked_from": [
+    "elm/gotta-snatch-em-all"
+  ],
+  "blurb": "Learn about sets by collecting Blorkemon cards."
+}

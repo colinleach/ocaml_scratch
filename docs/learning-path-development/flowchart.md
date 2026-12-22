@@ -122,6 +122,7 @@ folds -->|maps| maps["top-scorers"]
 style maps fill:#0f0
 
 maps -->|sets| sets["gotta-snatch-em-all"]
+style sets fill:#0f0
 
 maps -->|hash-tables| hash-tables["gross-store"]
 references -->|hash-tables| hash-tables["gross-store"]

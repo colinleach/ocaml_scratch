@@ -82,6 +82,7 @@ FEATURES = {
     "arrays": r"\bArray\.|\[\||\.\(\w+\)",
     "loops": r"\bfor \w+ =|\bwhile\b|\biteri?\b",
     "maps": r"\bMap\.",
+    "sets": r"\bSet\.",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

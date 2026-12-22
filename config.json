@@ -429,6 +429,18 @@
           "folds"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "gotta-snatch-em-all",
+        "name": "Gotta Snatch 'Em All",
+        "uuid": "6976cb1a-5cc6-46a0-9ec3-9aed9fd5bf6e",
+        "concepts": [
+          "sets"
+        ],
+        "prerequisites": [
+          "maps"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1228,6 +1240,11 @@
       "uuid": "a5277ffe-bce4-472c-bedb-64df09c7cb75",
       "slug": "maps",
       "name": "Maps"
+    },
+    {
+      "uuid": "40fb3aec-abad-46b8-bcc7-17ca1456b699",
+      "slug": "sets",
+      "name": "Sets"
     }
   ],
   "key_features": [
