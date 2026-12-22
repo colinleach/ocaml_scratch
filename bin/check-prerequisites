@@ -22,8 +22,7 @@ Warnings (heuristic):
 - an exemplar uses a feature, found by a pattern, of a concept that is not up
   its exercise's prerequisite chain.
   Known, documented exceptions are listed in ALLOWED below.
-  FEATURES has no patterns until concept exercises are written, so for now
-  there are no such warnings.
+  FEATURES has a pattern for each concept whose exercise is written.
 
 Info: direct prerequisites that a longer path already implies, which a taller,
 narrower tree could drop; and the depth and width of the tree.
@@ -57,6 +56,12 @@ CONCEPT_LINK = re.compile(r"^\[(concept-[^\]]+)\]:\s*https://exercism\.org/track
 # Add a pattern when a concept's exercise is written; for example:
 #     "exceptions": r"\braise\b|\btry\b|\bexception\b",
 FEATURES = {
+    "booleans": r"&&|\|\||\bnot\b",
+    "numbers": r"\bFloat\b|\bInt\.of_float\b|[-+*/]\.",
+    "conditionals": r"\bif\b|<>|<=|>=",
+    "bitwise-operations": r"\b(?:land|lor|lxor|lnot|lsl|lsr|asr)\b",
+    "strings": r"\bString\.|\^",
+    "string-formatting": r"\bPrintf\.",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

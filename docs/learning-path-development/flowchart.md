@@ -33,6 +33,7 @@ conditionals -->|strings| strings["log-levels"]
 style strings fill:#0f0
 
 strings -->|string-formatting| string-formatting["party-robot"]
+style string-formatting fill:#0f0
 
 strings -->|pattern-matching| pattern-matching["blackjack"]
 

@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "party_robot.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "party_robot.mli"
+    ]
+  },
+  "forked_from": [
+    "go/party-robot"
+  ],
+  "blurb": "Learn about string formatting by programming a party robot."
+}

@@ -44,7 +44,7 @@ bin/configlet fmt -e <slug>
 bin/configlet generate
 
 # After changing prerequisites: check config.json against the roadmap, the concept- link rules,
-# and (heuristically, once it has patterns) that each exemplar uses only concepts up its chain
+# and (heuristically) that each exemplar uses only concepts up its chain
 bin/check-prerequisites [--strict] [--quiet]
 
 # Regenerate the Mermaid concept tree from the syllabus roadmap (the `flowchart` skill)

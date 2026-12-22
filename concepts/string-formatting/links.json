@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/api/Printf.html#VALfprintf",
+    "description": "All the conversions, in the documentation of the standard library's Printf module"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Printf/index.html",
+    "description": "The Printf module of Base"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/printing.html",
+    "description": "Printing, in OCaml Programming: Correct + Efficient + Beautiful"
+  }
+]

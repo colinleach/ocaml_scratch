@@ -86,7 +86,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: This is where students first pass a labelled argument; `labelled-arguments` teaches how to define one.
   `String.index`, `String.substr_index` and `String.chop_prefix` return options, which `options` teaches, so the exercise avoids them: the level is found with `String.is_prefix`.
 
-### `string-formatting`
+### `string-formatting` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `Printf.sprintf`, the conversions `%s`, `%d`, `%f`, `%b` and `%c`, width, zero padding and precision, `%%`, and the compiler checking the arguments against the format string.

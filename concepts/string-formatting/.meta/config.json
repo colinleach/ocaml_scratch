@@ -1,0 +1,7 @@
+{
+  "blurb": "Building text from a template and some values with Printf.sprintf, and setting the width and precision of each value.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
