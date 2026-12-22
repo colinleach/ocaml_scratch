@@ -33,8 +33,7 @@ These are enforced by `bin/configlet lint` or are track policy:
 - Each exercise must be solvable with its own concept plus those up its prerequisite chain.
 
 The 1:1 rule makes the start of the syllabus harder to design: `conditionals`, `numbers` and `booleans` compete for which comes first.
-On Scheme the user chose `booleans`, then `conditionals` and `numbers`; see what the other roadmaps chose.
-That choice has not been made for OCaml: put it to the user, along with the **Open questions** in `docs/learning-path-development/STATUS.md`.
+For OCaml the user chose `basics`, `booleans`, `numbers`, then `conditionals` (2026-12-21); the reasons are under **Open questions** in the roadmap.
 The syllabus teaches `Base` (see **`Base`** in `CLAUDE.md`), so order and word concepts with its modules and functions in mind.
 
 ## OCaml-specific constraints

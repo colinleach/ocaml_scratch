@@ -1,0 +1,114 @@
+# Concept tree for the OCaml syllabus
+
+Each box is a concept exercise, and each arrow is labelled with the concept that the exercise it points to teaches.
+An arrow comes from a prerequisite concept's exercise.
+Arrows implied by a longer path are left out: if C needs A and B, and B already needs A, only the arrow from B is drawn.
+
+Green boxes have the concept and its exercise written; white boxes are still planned.
+
+The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
+Don't edit it by hand.
+
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `polymorphic-variants`, `gadts`, `objects`, `effects`.
+
+```mermaid
+graph TD
+
+start(("Start")) -->|basics| basics["lasagna"]
+
+basics -->|booleans| booleans["annalyns-infiltration"]
+
+booleans -->|numbers| numbers["currency-exchange"]
+
+numbers -->|conditionals| conditionals["cars-assemble"]
+
+conditionals -->|bitwise-operations| bitwise-operations["secrets"]
+
+conditionals -->|strings| strings["log-levels"]
+
+strings -->|string-formatting| string-formatting["party-robot"]
+
+strings -->|pattern-matching| pattern-matching["blackjack"]
+
+pattern-matching -->|options| options["pizza-slices"]
+
+pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
+
+pattern-matching -->|variants| variants["valentines-day"]
+
+options -->|lists| lists["tracks-on-tracks-on-tracks"]
+
+lists -->|recursion| recursion["bird-count"]
+
+recursion -->|tail-recursion| tail-recursion["pipers-pie"]
+
+variants -->|recursive-variants| recursive-variants["pizza-pricing"]
+recursion -->|recursive-variants| recursive-variants["pizza-pricing"]
+
+lists -->|records| records["bandwagoner"]
+tuples -->|records| records["bandwagoner"]
+
+recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
+
+higher-order-functions -->|chars| chars["squeaky-clean"]
+
+higher-order-functions -->|currying| currying["coordinate-transformation"]
+tuples -->|currying| currying["coordinate-transformation"]
+
+currying -->|pipelines| pipelines["high-school-sweetheart"]
+
+currying -->|folds| folds["librarians-ledger"]
+
+records -->|comparison| comparison["blorkemon-cards"]
+higher-order-functions -->|comparison| comparison["blorkemon-cards"]
+
+records -->|labelled-arguments| labelled-arguments["wine-cellar"]
+variants -->|labelled-arguments| labelled-arguments["wine-cellar"]
+higher-order-functions -->|labelled-arguments| labelled-arguments["wine-cellar"]
+
+labelled-arguments -->|optional-arguments| optional-arguments["lillys-lasagna-leftovers"]
+
+variants -->|results| results["password-checker"]
+chars -->|results| results["password-checker"]
+
+results -->|binding-operators| binding-operators["go"]
+records -->|binding-operators| binding-operators["go"]
+
+results -->|exceptions| exceptions["calculator-conundrum"]
+string-formatting -->|exceptions| exceptions["calculator-conundrum"]
+
+records -->|references| references["election-day"]
+
+references -->|mutable-fields| mutable-fields["jedliks-toys"]
+
+references -->|arrays| arrays["elyses-enchantments"]
+
+arrays -->|loops| loops["bird-watcher"]
+
+folds -->|maps| maps["top-scorers"]
+
+maps -->|sets| sets["gotta-snatch-em-all"]
+
+maps -->|hash-tables| hash-tables["gross-store"]
+references -->|hash-tables| hash-tables["gross-store"]
+
+higher-order-functions -->|sequences| sequences["lucas-numbers"]
+tuples -->|sequences| sequences["lucas-numbers"]
+
+lists -->|randomness| randomness["captains-log"]
+string-formatting -->|randomness| randomness["captains-log"]
+
+records -->|type-parameters| type-parameters["treasure-chest"]
+variants -->|type-parameters| type-parameters["treasure-chest"]
+higher-order-functions -->|type-parameters| type-parameters["treasure-chest"]
+
+records -->|modules| modules["red-vs-blue-darwin-style"]
+
+modules -->|abstract-types| abstract-types["secure-treasure-chest"]
+type-parameters -->|abstract-types| abstract-types["secure-treasure-chest"]
+
+abstract-types -->|module-types| module-types["airport-robot"]
+
+module-types -->|functors| functors["relic-keeper"]
+folds -->|functors| functors["relic-keeper"]
+```

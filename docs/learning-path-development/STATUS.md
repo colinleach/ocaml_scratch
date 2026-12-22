@@ -7,13 +7,17 @@ It was started on 2026-12-21.
 ## Where things stand
 
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the D fork.
-- There is no roadmap, concept or concept exercise yet.
-  The next step is the `syllabus-design` skill.
+- `LEARNING_PATH_ROADMAP.md` plans 45 concepts: 41 with an exercise, and 4 that are docs only.
+  `flowchart.md` is generated from it.
+- No concept or concept exercise has been written yet.
+  The next step is `basics`, with `lasagna`, which sets the model for the rest.
 
 ## Decisions
 
 - **`Base`, not the standard library** (2026-12-21): the syllabus teaches Jane Street's `Base`, as the upstream docs recommend.
   What this changes is under **`Base`** in `CLAUDE.md`.
+- **Syllabus** (2026-12-21): the user agreed to the order of concepts, the scope (modules through to functors, with `polymorphic-variants`, `gadts`, `objects` and `effects` docs only), and stubs that declare record and variant types.
+  The reasons are under **Open questions** in the roadmap.
 
 ## Provisional decisions
 
@@ -39,9 +43,8 @@ Checked on 2026-12-21 against the `exercism/ocaml-test-runner` image (OCaml 5.5.
 
 ## Open questions
 
-For the user, when designing the syllabus:
-
-- **How far into the language**: modules and functors, objects and classes, effects and domains (OCaml 5), GADTs.
+None outside the roadmap.
+Choices to make while writing one exercise are in that concept's **Note** in the roadmap.
 
 ## Deferred work
 

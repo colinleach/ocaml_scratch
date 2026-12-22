@@ -47,7 +47,7 @@ bin/configlet generate
 # and (heuristically, once it has patterns) that each exemplar uses only concepts up its chain
 bin/check-prerequisites [--strict] [--quiet]
 
-# Regenerate the Mermaid concept tree from the syllabus roadmap, once there is one (the `flowchart` skill)
+# Regenerate the Mermaid concept tree from the syllabus roadmap (the `flowchart` skill)
 python3 .claude/skills/flowchart/generate_flowchart.py [--check] [--verbose]
 ```
 
@@ -174,7 +174,7 @@ Link every mention, not only the first; define each label once per file.
 
 ## Concepts and concept exercises
 
-The plan for the syllabus will be `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, written with the `syllabus-design` skill, where a ✅ marks the concepts already written; keep it in step with `concepts/` and `config.json`.
+The plan for the syllabus is `docs/learning-path-development/LEARNING_PATH_ROADMAP.md`, written with the `syllabus-design` skill, where a ✅ marks the concepts already written; keep it in step with `concepts/` and `config.json`.
 `docs/learning-path-development/STATUS.md` records decisions made outside the roadmap, what is known about the test runner, and deferred work; keep it up to date.
 The syllabus is strictly one concept per concept exercise.
 `lasagna` (concept `basics`) will be the first, and the model for the rest.
