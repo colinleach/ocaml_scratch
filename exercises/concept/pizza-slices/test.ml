@@ -28,50 +28,50 @@ let assert_float_option =
   assert_equal ~cmp ~printer:(print_option string_of_float)
 
 let tests = [
-  test "slice of a large pizza @ task 1" (fun () ->
+  test "round a size up @ task 1" (fun () ->
+    assert_int_option (Some 17) (rounded_size (Some 16.755)));
+  test "round a size down @ task 1" (fun () ->
+    assert_int_option (Some 14) (rounded_size (Some 14.25)));
+  test "round no size @ task 1" (fun () ->
+    assert_int_option None (rounded_size None));
+
+  test "slice of a large pizza @ task 2" (fun () ->
     assert_float_option (Some 16.755160819145562)
       (slice_size (Some 16.) (Some 12)));
-  test "whole pizza as one slice @ task 1" (fun () ->
+  test "whole pizza as one slice @ task 2" (fun () ->
     assert_float_option (Some 3.141592653589793)
       (slice_size (Some 2.) (Some 1)));
-  test "pizza with no size @ task 1" (fun () ->
+  test "pizza with no size @ task 2" (fun () ->
     assert_float_option (Some 0.) (slice_size (Some 0.) (Some 8)));
-  test "missing diameter @ task 1" (fun () ->
+  test "missing diameter @ task 2" (fun () ->
     assert_float_option None (slice_size None (Some 8)));
-  test "missing number of slices @ task 1" (fun () ->
+  test "missing number of slices @ task 2" (fun () ->
     assert_float_option None (slice_size (Some 16.) None));
-  test "both missing @ task 1" (fun () ->
+  test "both missing @ task 2" (fun () ->
     assert_float_option None (slice_size None None));
-  test "negative diameter @ task 1" (fun () ->
+  test "negative diameter @ task 2" (fun () ->
     assert_float_option None (slice_size (Some (-16.)) (Some 8)));
-  test "no slices @ task 1" (fun () ->
+  test "no slices @ task 2" (fun () ->
     assert_float_option None (slice_size (Some 16.) (Some 0)));
-  test "negative number of slices @ task 1" (fun () ->
+  test "negative number of slices @ task 2" (fun () ->
     assert_float_option None (slice_size (Some 16.) (Some (-8))));
 
-  test "text with two numbers @ task 2" (fun () ->
+  test "text with two numbers @ task 3" (fun () ->
     assert_float_option (Some 16.755160819145562)
       (slice_size_from_text "16" "12"));
-  test "text for a diameter with a fraction @ task 2" (fun () ->
+  test "text for a diameter with a fraction @ task 3" (fun () ->
     assert_float_option (Some 4.908738521234052)
       (slice_size_from_text "12.5" "25"));
-  test "text that is not a diameter @ task 2" (fun () ->
+  test "text that is not a diameter @ task 3" (fun () ->
     assert_float_option None (slice_size_from_text "Pepperoni" "6"));
-  test "text that is not a number of slices @ task 2" (fun () ->
+  test "text that is not a number of slices @ task 3" (fun () ->
     assert_float_option None (slice_size_from_text "16" "six"));
-  test "empty text @ task 2" (fun () ->
+  test "empty text @ task 3" (fun () ->
     assert_float_option None (slice_size_from_text "" ""));
-  test "text for a number of slices with a fraction @ task 2" (fun () ->
+  test "text for a number of slices with a fraction @ task 3" (fun () ->
     assert_float_option None (slice_size_from_text "16" "7.5"));
-  test "text for a negative diameter @ task 2" (fun () ->
+  test "text for a negative diameter @ task 3" (fun () ->
     assert_float_option None (slice_size_from_text "-16" "8"));
-
-  test "round a size up @ task 3" (fun () ->
-    assert_int_option (Some 17) (rounded_size (Some 16.755)));
-  test "round a size down @ task 3" (fun () ->
-    assert_int_option (Some 14) (rounded_size (Some 14.25)));
-  test "round no size @ task 3" (fun () ->
-    assert_int_option None (rounded_size None));
 
   test "slice A is bigger @ task 4" (fun () ->
     assert_string "Slice A is bigger" (bigger_slice (Some 25.1) (Some 18.8)));

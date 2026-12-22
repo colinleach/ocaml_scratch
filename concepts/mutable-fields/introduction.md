@@ -1,6 +1,6 @@
 # Introduction
 
-The fields of a record cannot be changed, unless the type says so.
+The fields of a [record][concept-records] cannot be changed, unless the type says so.
 The word `mutable` before a field allows it:
 
 ```ocaml
@@ -28,7 +28,7 @@ ada.points
 (* => 10 *)
 ```
 
-There is no `!`, which is only for references.
+There is no `!`, and `:=` does not work here: both are only for [references][concept-references].
 `ada.points <- 10` has the type `unit`, so it can be followed by `;` and another expression.
 
 ## Functions that change a record
@@ -65,3 +65,6 @@ let better_ada = { ada with points = 1000 }
 ```
 
 If you only want to know what *would* happen, do not change the record: calculate the answer from its fields, or work with a copy.
+
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records
+[concept-references]: https://exercism.org/tracks/ocaml/concepts/references

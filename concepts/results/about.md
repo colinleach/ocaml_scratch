@@ -1,6 +1,6 @@
 # About
 
-An option says that there is no answer, but not why.
+An [option][concept-options] says that there is no answer, but not why.
 A *result* has room for a reason.
 It is one of these:
 
@@ -132,7 +132,7 @@ A few more:
 | `Result.all [Ok 1; Ok 2]`                     | `Ok [1; 2]`            |
 | `Result.all [Ok 1; Error "a"; Error "b"]`     | `Error "a"`            |
 
-`Result.all` turns a list of results into one result: either all the values, or the first error.
+`Result.all` turns a [list][concept-lists] of results into one result: either all the values, or the first error.
 
 ## Option, result or exception?
 
@@ -164,6 +164,8 @@ It is convenient when nobody has to tell the errors apart.
 
 [concept-binding-operators]: https://exercism.org/tracks/ocaml/concepts/binding-operators
 [concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
 [concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants
 [ref-base-error]: https://ocaml.org/p/base/latest/doc/base/Base/Error/index.html
 [ref-base-result]: https://ocaml.org/p/base/latest/doc/base/Base/Result/index.html

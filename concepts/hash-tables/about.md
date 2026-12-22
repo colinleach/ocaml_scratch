@@ -43,7 +43,8 @@ As with a [reference][concept-references], everybody who has the table sees the 
 ### Depending on the old value
 
 `Hashtbl.update` takes a function from the old value to the new one.
-The old value is an option, which is `None` if the key is not there:
+The old value is an [option][concept-options], which is `None` if the key is not there.
+`List.iter`, in this example, calls a function for each element of a [list][concept-lists]:
 
 ```ocaml
 let count_words words =
@@ -73,7 +74,7 @@ Hashtbl.mem prices "pear" (* => true *)
 Hashtbl.length prices (* => 2 *)
 ```
 
-`Hashtbl.find_exn` raises an exception if the key is not there.
+`Hashtbl.find_exn` raises an [exception][concept-exceptions] if the key is not there.
 
 `Hashtbl.to_alist`, `Hashtbl.keys` and `Hashtbl.data` return lists, in **no particular order**.
 Sort the list if the order matters:
@@ -127,7 +128,8 @@ A map is the better choice most of the time.
 Nothing changes behind your back, and tests are easier to write.
 Use a hash table when a large collection changes all the time, and only the latest state matters.
 
-Do not add or remove keys while you go through the same table with `Hashtbl.iter`: this raises an exception.
+`Hashtbl.iter` calls a function for each value.
+Do not change a table while you go through it in this way: this raises an exception, even if you only replace a value.
 
 ## How it works
 
@@ -141,6 +143,9 @@ Your own type needs the functions `hash`, `compare` and `sexp_of_t` in its modul
 The standard library also has a [`Hashtbl`][ref-stdlib-hashtbl], which is different in several ways.
 For example, adding a key twice there hides the old value, and does not replace it.
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-maps]: https://exercism.org/tracks/ocaml/concepts/maps
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
 [concept-references]: https://exercism.org/tracks/ocaml/concepts/references
 [ref-stdlib-hashtbl]: https://ocaml.org/manual/5.5/api/Hashtbl.html

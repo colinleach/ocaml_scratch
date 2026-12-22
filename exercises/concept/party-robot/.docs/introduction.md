@@ -42,7 +42,10 @@ For a `float`, a point and a number set how many digits come after the decimal p
 
 ```ocaml
 Printf.sprintf "%.2f" 3.14159 (* => "3.14" *)
+Printf.sprintf "%.1f" 2.77 (* => "2.8" *)
 ```
+
+The value is rounded.
 
 ### Longer text
 

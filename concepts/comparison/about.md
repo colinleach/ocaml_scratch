@@ -44,7 +44,7 @@ List.equal Int.equal [1; 2] [1; 2] (* => true *)
 Option.equal Int.equal (Some 1) None (* => false *)
 ```
 
-A list can be compared only if its elements can, so `List.equal` takes a function for the elements first.
+A [list][concept-lists] can be compared only if its elements can, so `List.equal` takes a function for the elements first.
 `List.compare` and `Option.compare` work in the same way.
 
 ## Using a comparison function
@@ -60,7 +60,7 @@ The result starts with the smallest element.
 Elements that compare as equal keep their order.
 
 `List.max_elt` and `List.min_elt` find the largest and the smallest element.
-They return an option, since the list may be empty:
+They return an [option][concept-options], since the list may be empty:
 
 ```ocaml
 List.max_elt [3; 1; 2] ~compare:Int.compare (* => Some 3 *)
@@ -151,7 +151,7 @@ books |> List.sort ~compare:by_pages_then_title |> titles (* => ["Animal Farm"; 
 
 ## A result with names
 
-If you find `-1` and `1` hard to read, `Ordering.of_int` turns the result into a variant:
+If you find `-1` and `1` hard to read, `Ordering.of_int` turns the result into a [variant][concept-variants]:
 
 ```ocaml
 let describe_order a b =
@@ -173,8 +173,8 @@ This is called *polymorphic comparison*.
 
 `Base` hides these functions, for good reasons:
 
-- They can give a wrong answer, for example for two sets with the same elements that were built in a different order.
-- They raise an exception for functions.
+- They can give a wrong answer, for example for two sets of the standard library with the same elements that were built in a different order.
+- They raise an [exception][concept-exceptions] for functions.
 - They are slower than a function for one type.
 
 If you really want them, they are in the module `Poly`:
@@ -194,6 +194,10 @@ With the tools `ppx_compare` or `ppx_deriving`, you write `[@@deriving compare, 
 To use your own type as the key of a map, or in a set, it needs a comparison function that belongs to its module.
 See the [Maps concept][concept-maps].
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-maps]: https://exercism.org/tracks/ocaml/concepts/maps
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
 [concept-pipelines]: https://exercism.org/tracks/ocaml/concepts/pipelines
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants
 [ref-base-comparable]: https://ocaml.org/p/base/latest/doc/base/Base/Comparable/index.html

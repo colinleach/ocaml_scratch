@@ -2,7 +2,7 @@
 
 A computer stores an `int` as a row of [binary digits][wiki-binary], or *bits*, each 0 or 1.
 Bitwise operations work on those bits directly.
-They are used for compact sets of flags, colours, checksums, network protocols and talking to hardware.
+They are used for compact sets of flags, colors, checksums, network protocols and talking to hardware.
 
 ## Writing numbers in other bases
 

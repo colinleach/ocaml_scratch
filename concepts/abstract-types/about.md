@@ -91,8 +91,8 @@ end
 module In_kelvin : Temperature = struct
   type t = { kelvin : float }
 
-  let of_celsius degrees = { kelvin = degrees +. 273.0 }
-  let to_celsius temperature = temperature.kelvin -. 273.0
+  let of_celsius degrees = { kelvin = degrees +. 273.15 }
+  let to_celsius temperature = temperature.kelvin -. 273.15
 end
 ```
 
@@ -128,7 +128,7 @@ end
 Basket.count (Basket.put (Basket.put Basket.empty "apple") "pear") (* => 2 *)
 ```
 
-Users see that a `string Basket.t` holds strings, but not that it is a list.
+Users see that a `string Basket.t` holds strings, but not that it is a [list][concept-lists].
 
 ## Private types
 
@@ -182,5 +182,6 @@ Distance.to_float (Distance.add (Distance.meters 2.5) (Distance.meters 1.0)) (* 
 Adding meters to miles is a type error, although both are just floats inside.
 This costs nothing when the program runs.
 
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-module-types]: https://exercism.org/tracks/ocaml/concepts/module-types
 [concept-modules]: https://exercism.org/tracks/ocaml/concepts/modules

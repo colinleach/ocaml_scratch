@@ -1,6 +1,6 @@
 # About
 
-The fields of a record cannot be changed, unless the type says so.
+The fields of a [record][concept-records] cannot be changed, unless the type says so.
 The word `mutable` before a field allows it:
 
 ```ocaml
@@ -116,7 +116,7 @@ Mutable fields are a good choice:
 
 Mark only the fields as `mutable` that really have to change.
 
-A record that changes should not be used as a key in a map or a hash table, since it would not be found again after a change.
+A record that changes should not be used as a key in a [map][concept-maps] or a [hash table][concept-hash-tables], since it would not be found again after a change.
 
 ## References are records
 
@@ -126,6 +126,8 @@ It is a record with one mutable field, called `contents`:
 ```text
 type 'a ref = { mutable contents : 'a }
 ```
+
+`'a` stands for the type of the content.
 
 `!r` means `r.contents`, and `r := x` means `r.contents <- x`.
 
@@ -139,4 +141,10 @@ count.contents (* => 5 *)
 
 A single value that changes is usually a reference, and several that belong together are a record with mutable fields.
 
+OCaml also has [objects][concept-objects], which keep such fields together with the functions for them, but they are seldom used.
+
+[concept-hash-tables]: https://exercism.org/tracks/ocaml/concepts/hash-tables
+[concept-maps]: https://exercism.org/tracks/ocaml/concepts/maps
+[concept-objects]: https://exercism.org/tracks/ocaml/concepts/objects
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records
 [concept-references]: https://exercism.org/tracks/ocaml/concepts/references

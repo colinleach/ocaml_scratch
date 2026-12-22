@@ -41,13 +41,13 @@ end
 
 `Celsius.t` and `Fahrenheit.t` are different types, so you cannot mix them up by accident.
 
-The fields of a record belong to its module as well.
+The fields of a [record][concept-records] belong to its module as well.
 Outside of the module, the compiler may not find a field if it does not know the type yet.
 There are two ways to help:
 
 ```ocaml
-let is_warm (temperature : Celsius.t) = Float.( > ) temperature.degrees 20.0
-let is_cold temperature = Float.( < ) temperature.Celsius.degrees 5.0
+let is_warm (temperature : Celsius.t) = Float.(temperature.degrees > 20.0)
+let is_cold temperature = Float.(temperature.Celsius.degrees < 5.0)
 ```
 
 The first gives the type of the parameter, and the second puts the module before the field.
@@ -109,3 +109,5 @@ end
 
 A module can contain more than its signature mentions.
 Anything else is a private helper, which cannot be used from other files.
+
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records

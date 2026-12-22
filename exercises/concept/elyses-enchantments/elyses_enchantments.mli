@@ -19,3 +19,7 @@ val find_card : int array -> int -> int option
 
 val stack_total : int array -> int
 (** [stack_total stack] is the sum of all the cards. *)
+
+val swap_cards : int array -> int -> int -> bool
+(** [swap_cards stack card1 card2] exchanges the two cards, if both are in the
+    stack, and is whether they are. *)

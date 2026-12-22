@@ -4,7 +4,7 @@
 
 - The OCaml website has a page about [recursion][ref-ocaml-recursion].
 - The [Recursion concept][concept-recursion] shows the shape of a function that goes through a list.
-- If the tests take too long, or report a `Stack_overflow`, look for a base case that is missing or never reached.
+- If the tests take too long, or report a "Stack overflow", look for a base case that is missing or never reached.
 
 ## 1. Check how many birds visited today
 

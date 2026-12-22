@@ -36,6 +36,7 @@ Float.(1.5 < 2.0) (* => true *)
 ```
 
 Without it, there is a type error, which says that an `int` was expected.
+You will not need this in the exercise, but later ones use it.
 
 ## `if`
 

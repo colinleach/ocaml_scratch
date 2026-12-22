@@ -74,7 +74,7 @@ power 2 10 (* => 1024 *)
 
 ### Building a list
 
-When the accumulator is a list, the result comes out backwards, since `::` adds at the front.
+When the accumulator is a [list][concept-lists], the result comes out backwards, since `::` adds at the front.
 `List.rev` puts it right at the end:
 
 ```ocaml
@@ -90,3 +90,5 @@ let double_all numbers =
 ```ocaml
 double_all [1; 2; 3] (* => [2; 4; 6] *)
 ```
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists

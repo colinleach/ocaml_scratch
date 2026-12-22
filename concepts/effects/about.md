@@ -31,6 +31,7 @@ type _ Effect.t += Ask : string -> int Effect.t
 
 This adds the effect `Ask` to the type `Effect.t`.
 It carries a string, the question, and the answer will be an `int`.
+`+=` adds a constructor to a type that already exists, and the form with a colon is the one that [GADTs][concept-gadts] use.
 
 ```ocaml
 let area () =
@@ -63,7 +64,7 @@ with_fixed_answers area (* => 42 *)
   `Effect.perform` returns `answer` there.
 
 The same function works with another handler, which could read the numbers from a file, or ask a user.
-This one keeps a list of the questions, and always answers 1:
+This one keeps a [list][concept-lists] of the questions in a [reference][concept-references], and always answers 1:
 
 ```ocaml
 let questions = ref []
@@ -126,8 +127,12 @@ Most programs do not use effects directly, but libraries do:
 - *Generators*: a function that goes through a tree performs an effect for each element, and the handler gives them out one by one.
 - *Tests*: the same code runs with real or with made-up answers.
 
-For an ordinary result, or an ordinary error, use an option, a [result][concept-results] or an exception.
+For an ordinary result, or an ordinary error, use an [option][concept-options], a [result][concept-results] or an exception.
 If a function only needs to be told where its data comes from, a function as an argument is simpler than an effect.
 
 [concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-gadts]: https://exercism.org/tracks/ocaml/concepts/gadts
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-references]: https://exercism.org/tracks/ocaml/concepts/references
 [concept-results]: https://exercism.org/tracks/ocaml/concepts/results

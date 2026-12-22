@@ -31,7 +31,7 @@ List.sort [3; 1; 2] ~compare:Int.compare (* => [1; 2; 3] *)
 ```
 
 `List.max_elt` finds the largest element.
-It returns an option, since the list may be empty:
+It returns an [option][concept-options], since the [list][concept-lists] may be empty:
 
 ```ocaml
 List.max_elt [3; 1; 2] ~compare:Int.compare (* => Some 3 *)
@@ -54,19 +54,24 @@ let compare_by_title a b = String.compare a.title b.title
 let books =
   [ { title = "Emma"; pages = 474 };
     { title = "Candide"; pages = 112 };
-    { title = "Animal Farm"; pages = 112 } ]
+    { title = "Animal Farm"; pages = 112 };
+    { title = "Beloved"; pages = 324 } ]
 
 let titles books = List.map books ~f:(fun book -> book.title)
 ```
 
 ```ocaml
-titles (List.sort books ~compare:compare_by_title) (* => ["Animal Farm"; "Candide"; "Emma"] *)
+titles (List.sort books ~compare:compare_by_title) (* => ["Animal Farm"; "Beloved"; "Candide"; "Emma"] *)
 ```
 
 To sort in the opposite order, exchange the two arguments:
 
 ```ocaml
 let longest_first a b = Int.compare b.pages a.pages
+```
+
+```ocaml
+titles (List.sort books ~compare:longest_first) (* => ["Emma"; "Beloved"; "Candide"; "Animal Farm"] *)
 ```
 
 ### More than one key
@@ -80,7 +85,17 @@ let by_pages_then_title =
 ```
 
 ```ocaml
-titles (List.sort books ~compare:by_pages_then_title) (* => ["Animal Farm"; "Candide"; "Emma"] *)
+titles (List.sort books ~compare:by_pages_then_title) (* => ["Animal Farm"; "Candide"; "Beloved"; "Emma"] *)
 ```
 
-You can also write this with a `match` on the result of the first comparison.
+A `match` on the result of the first comparison does the same:
+
+```ocaml
+let by_pages_then_title a b =
+  match compare_by_pages a b with
+  | 0 -> compare_by_title a b
+  | order -> order
+```
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options

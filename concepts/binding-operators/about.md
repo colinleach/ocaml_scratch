@@ -146,7 +146,7 @@ Result.(parse_number "42" >>| Int.succ) (* => Ok 43 *)
 Option.(Int.of_string_opt "42" >>| Int.succ) (* => Some 43 *)
 ```
 
-They are like `|>` for results: `>>=` passes the value on to a step that can fail, and `>>|` to one that cannot.
+They are like `|>`, from the [Pipelines concept][concept-pipelines], but for results: `>>=` passes the value on to a step that can fail, and `>>|` to one that cannot.
 They are good for short chains, when each step needs only the result of the step before.
 
 ## `let%bind`
@@ -172,4 +172,5 @@ For lists, `bind` is `List.concat_map`.
 Libraries for programs that do several things at once, such as Lwt and Async, have a type for "a value that will be there later", and there too `let*` joins the steps.
 You do not need the theory to use them, only the picture: `let*` means "and then".
 
+[concept-pipelines]: https://exercism.org/tracks/ocaml/concepts/pipelines
 [wiki-monad]: https://en.wikipedia.org/wiki/Monad_(functional_programming)

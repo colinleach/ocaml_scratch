@@ -49,17 +49,17 @@ The modules of `Base` do the same: `String.t` is another name for `string`.
 
 ## Fields and constructors
 
-The fields of a record belong to its module as well.
+The fields of a [record][concept-records] belong to its module as well.
 If the compiler does not know the type yet, it does not find the field.
 There are two ways to help:
 
 ```ocaml
-let is_warm (temperature : Celsius.t) = Float.( > ) temperature.degrees 20.0
-let is_cold temperature = Float.( < ) temperature.Celsius.degrees 5.0
+let is_warm (temperature : Celsius.t) = Float.(temperature.degrees > 20.0)
+let is_cold temperature = Float.(temperature.Celsius.degrees < 5.0)
 ```
 
 The first gives the type of the parameter, and the second puts the module before the field.
-For a constructor `C` of a variant in module `M`, write `M.C`.
+For a constructor `C` of a [variant][concept-variants] in module `M`, write `M.C`.
 
 ## Opening a module
 
@@ -145,6 +145,8 @@ end
 Shop.total [{ name = "tea"; price = 3 }; { name = "cup"; price = 8 }] (* => 11 *)
 ```
 
+`List.fold`, from the [Folds concept][concept-folds], adds up the prices.
+
 ## Files are modules
 
 Every file is a module too.
@@ -157,21 +159,27 @@ The `.mli` file is the *signature* of the module: it lists what can be seen from
 A module inside a file can have one as well:
 
 ```ocaml
-module Counter : sig
-  val next : unit -> int
+module Banner : sig
+  val greet : string -> string
 end = struct
-  let count = ref 0
-
-  let next () =
-    Int.incr count;
-    !count
+  let decorate text = "*** " ^ text ^ " ***"
+  let greet name = decorate ("Hello, " ^ name)
 end
 ```
 
-`Counter.next` can be used, and `Counter.count` cannot, since the signature does not mention it.
+```ocaml
+Banner.greet "Ada" (* => "*** Hello, Ada ***" *)
+```
+
+`Banner.greet` can be used, and `Banner.decorate` cannot, since the signature does not mention it.
 The signature stands between `sig` and `end`, and has `val` where the module has `let`.
 
 The [Abstract Types concept][concept-abstract-types] shows what else you can hide, and the [Module Types concept][concept-module-types] how to give a signature a name.
+[Objects][concept-objects] are another way to keep values and functions together, which is seldom used in OCaml.
 
 [concept-abstract-types]: https://exercism.org/tracks/ocaml/concepts/abstract-types
+[concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
 [concept-module-types]: https://exercism.org/tracks/ocaml/concepts/module-types
+[concept-objects]: https://exercism.org/tracks/ocaml/concepts/objects
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants

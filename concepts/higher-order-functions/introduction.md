@@ -1,7 +1,7 @@
 # Introduction
 
 In OCaml, a function is a value, like a number or a string.
-A *higher-order function* is one that takes a function as an argument, or returns one:
+A *higher-order function* is one that takes a function as an argument:
 
 ```ocaml
 let twice f x = f (f x)
@@ -29,7 +29,7 @@ It needs parentheses around it when it is an argument.
 
 ## Functions for lists
 
-The module `List` has functions that go through a list for you.
+The module `List` has functions that go through a [list][concept-lists] for you.
 They take a function as the labelled argument `~f`, and call it for the elements:
 
 ```ocaml
@@ -51,7 +51,7 @@ List.filter numbers ~f:is_even (* => [2; 4; 6] *)
 ```
 
 `List.for_all` tells whether the function returns `true` for every element, and `List.exists` whether it does for at least one.
-`List.count` returns for how many elements it does, and `List.find` returns the first of them, as an option:
+`List.count` returns for how many elements it does, and `List.find` returns the first of them, as an [option][concept-options]:
 
 ```ocaml
 List.for_all numbers ~f:is_even (* => false *)
@@ -86,3 +86,6 @@ longer_than 3 ["a"; "list"; "of"; "words"] (* => ["list"; "words"] *)
 
 `List.filter` gives the function only the word, and the function remembers `limit` by itself.
 Such a function is called a *closure*.
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options

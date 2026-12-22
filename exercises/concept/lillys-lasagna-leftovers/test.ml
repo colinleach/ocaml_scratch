@@ -46,7 +46,7 @@ let tests = [
   test "split with both numbers of containers @ task 4" (fun () ->
     assert_int 5 (split_leftovers ~human:10 ~alien:5 20));
   test "split with the numbers in another order @ task 4" (fun () ->
-    assert_int 8 (split_leftovers 20 ~alien:9 ~human:3));
+    assert_int 8 (split_leftovers ~alien:9 ~human:3 20));
   test "split with only the human's containers @ task 4" (fun () ->
     assert_int 6 (split_leftovers ~human:4 20));
   test "split with only the alien's containers @ task 4" (fun () ->

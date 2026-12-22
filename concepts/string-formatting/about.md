@@ -30,6 +30,8 @@ These are the [most useful][ref-stdlib-printf]:
 | `%c`         | `char`   | `'a'`         | `a`          |
 | `%S`         | `string` | `"hi"`        | `"hi"`       |
 
+`char`, the type of a single character, has its own [Chars concept][concept-chars].
+
 `%%` gives a percent sign, and takes no value:
 
 ```ocaml
@@ -96,6 +98,7 @@ A call with too many arguments is an error too, but its message is long, and men
 If you see that name, count the conversions and the arguments.
 
 A call with too few arguments is not an error, but a function that waits for the rest, as with any other function.
+The [Currying concept][concept-currying] explains why.
 
 Because of this check, the format has to be a literal in the code.
 A variable that holds a `string` does not work:
@@ -106,7 +109,7 @@ Error: The value fmt has type string/2 but an expression was expected of type
 ```
 
 For the same reason, two format strings cannot be joined with `^`.
-Use `^^`, or break a long literal with a backslash at the end of the line, which leaves out the line break and the spaces that start the next line:
+Break a long literal with a backslash at the end of the line, which leaves out the line break and the spaces that start the next line:
 
 ```ocaml
 let summary name visits =
@@ -137,5 +140,7 @@ It needs `()` as an extra last argument:
 let check_age age = if age < 0 then Printf.failwithf "bad age: %d" age () else age
 ```
 
+[concept-chars]: https://exercism.org/tracks/ocaml/concepts/chars
+[concept-currying]: https://exercism.org/tracks/ocaml/concepts/currying
 [ref-base-sprintf]: https://ocaml.org/p/base/latest/doc/base/Base/Printf/index.html#val-sprintf
 [ref-stdlib-printf]: https://ocaml.org/manual/5.5/api/Printf.html#VALfprintf

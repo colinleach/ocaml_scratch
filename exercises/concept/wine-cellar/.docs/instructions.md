@@ -32,6 +32,7 @@ The wines in a result are always in the same order as in the list.
 
 Define the function `wines_of_color`, of type `wine list -> color:color -> wine list`.
 It takes a list of wines and a color, and returns the wines of that color.
+`=` does not work on colors, so you need a small function that compares two of them.
 
 `wines_of_color cellar ~color:Red` returns `[pinot_noir; barolo]`.
 

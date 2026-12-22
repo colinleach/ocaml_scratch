@@ -1,7 +1,8 @@
 # About
 
 A *map* holds pairs of a *key* and a *value*, and finds the value for a key quickly.
-Python calls it a dictionary, and PHP an associative array.
+It is similar to a dictionary in Python, or an associative array in PHP.
+But it cannot be changed, and its keys are always sorted.
 A phone book is a map: the names are the keys, and the numbers are the values.
 
 Each key is in a map at most once.
@@ -14,8 +15,8 @@ let empty_book = Map.empty (module String)
 let phones = Map.of_alist_exn (module String) [("Ada", 1815); ("Grace", 1906)]
 ```
 
-`Map.of_alist_exn` takes an *association list*: a list of tuples, each with a key and a value.
-As its name says, it raises an exception if a key is there twice.
+`Map.of_alist_exn` takes an *association list*: a [list][concept-lists] of tuples, each with a key and a value.
+As its name says, it raises an [exception][concept-exceptions] if a key is there twice.
 
 ### What is `(module String)`?
 
@@ -49,7 +50,7 @@ Map.mem phones "Ada" (* => true *)
 Map.length phones (* => 2 *)
 ```
 
-`Map.find` returns an option, since the key may not be there.
+`Map.find` returns an [option][concept-options], since the key may not be there.
 `Map.find_exn` raises an exception in this case.
 
 To see what is in a map, turn it into a list.
@@ -89,19 +90,20 @@ The compiler warns about it, since the result is not `()`.
 The old value is an option, which is `None` if the key is not there yet:
 
 ```ocaml
-let count_letters text =
-  String.fold text ~init:(Map.empty (module Char)) ~f:(fun counts letter ->
-    Map.update counts letter ~f:(fun old ->
+let count_words words =
+  List.fold words ~init:(Map.empty (module String)) ~f:(fun counts word ->
+    Map.update counts word ~f:(fun old ->
       match old with
       | None -> 1
       | Some count -> count + 1))
 ```
 
 ```ocaml
-Map.to_alist (count_letters "banana") (* => [('a', 3); ('b', 1); ('n', 2)] *)
+Map.to_alist (count_words ["to"; "be"; "or"; "not"; "to"; "be"])
+(* => [("be", 2); ("not", 1); ("or", 1); ("to", 2)] *)
 ```
 
-Building a map with a fold is a very common pattern: the accumulator is the map so far.
+Building a map with a [fold][concept-folds] is a very common pattern: the accumulator is the map so far.
 
 `Map.change` is similar, but its function returns an option too, so it can also remove the key, with `None`.
 
@@ -185,7 +187,8 @@ let names = Map.of_alist_exn (module Color) [(Color.Blue, "sky")]
 Map.find names Color.Blue (* => Some "sky" *)
 ```
 
-The concepts about [modules][concept-modules] and [functors][concept-functors] explain how this works.
+`Red` and `Blue` are the constructors of a [variant][concept-variants].
+The concepts about [modules][concept-modules] and [functors][concept-functors] explain how the rest works.
 
 ## Other choices
 
@@ -193,7 +196,12 @@ For a handful of pairs, an association list is enough, and [`List.Assoc`][ref-ba
 A *hash table* is similar to a map, but can be changed.
 See the [Hash Tables concept][concept-hash-tables].
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
 [concept-functors]: https://exercism.org/tracks/ocaml/concepts/functors
 [concept-hash-tables]: https://exercism.org/tracks/ocaml/concepts/hash-tables
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-modules]: https://exercism.org/tracks/ocaml/concepts/modules
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants
 [ref-base-list-assoc]: https://ocaml.org/p/base/latest/doc/base/Base/List/Assoc/index.html

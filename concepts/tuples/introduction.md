@@ -5,12 +5,13 @@ The values can have different types:
 
 ```ocaml
 let origin = (0, 0)
-let country = ("Norway", 5_600_000, true)
+let country = ("Norway", 5600000, true)
 ```
 
 The type of a tuple gives the type of each part, with `*` between them.
 `origin` has the type `int * int`, and `country` has the type `string * int * bool`.
 A tuple can be part of another tuple.
+A negative number in a tuple needs no parentheses, as in `(4, -2)`.
 
 ## Taking a tuple apart
 
@@ -70,20 +71,35 @@ divide 17 5 (* => (3, 2) *)
 Tuple patterns work in `match` too, and each part can be any kind of pattern:
 
 ```ocaml
-let describe_point point =
-  match point with
-  | (0, 0) -> "the origin"
-  | (_, 0) -> "on the horizontal axis"
-  | (0, _) -> "on the vertical axis"
-  | (x, y) when x = y -> "on the diagonal"
-  | _ -> "somewhere else"
+let ticket visitor =
+  match visitor with
+  | (_, true) -> "free"
+  | (age, _) when age < 18 -> "half price"
+  | _ -> "full price"
 ```
 
 ```ocaml
-describe_point (5, 0) (* => "on the horizontal axis" *)
+ticket (12, false) (* => "half price" *)
+ticket (35, true) (* => "free" *)
 ```
 
-To match two separate values together, write `match a, b with`, and a pattern for both in each case.
+Here the first part is an age, and the second says whether the visitor is a member.
+
+To match two separate values together, make a tuple of them on the spot:
+
+```ocaml
+let traffic_rule light is_emergency =
+  match light, is_emergency with
+  | _, true -> "go"
+  | "green", false -> "go"
+  | _, false -> "stop"
+```
+
+```ocaml
+traffic_rule "red" false (* => "stop" *)
+```
+
+Here most programmers leave out the parentheses.
 
 ## Comparing
 

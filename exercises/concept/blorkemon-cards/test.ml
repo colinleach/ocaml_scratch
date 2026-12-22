@@ -40,7 +40,7 @@ let newthree = { monster = "Newthree"; power = 120; shiny = false }
 
 let scientuna = { monster = "Scientuna"; power = 6; shiny = true }
 
-let bitterfree = { monster = "Bitterfree"; power = 12; shiny = false }
+let caterwaul = { monster = "Caterwaul"; power = 12; shiny = false }
 
 let scientuna2 = { monster = "Scientuna"; power = 12; shiny = true }
 
@@ -52,9 +52,9 @@ let tests = [
   test "more power @ task 1" (fun () ->
     assert_sign 1 (compare_power newthree scientuna));
   test "less power @ task 1" (fun () ->
-    assert_sign (-1) (compare_power scientuna bitterfree));
+    assert_sign (-1) (compare_power scientuna caterwaul));
   test "the same power @ task 1" (fun () ->
-    assert_sign 0 (compare_power bitterfree scientuna2));
+    assert_sign 0 (compare_power caterwaul scientuna2));
 
   test "strongest of no cards @ task 2" (fun () ->
     assert_option None (strongest_card []));
@@ -62,15 +62,15 @@ let tests = [
     assert_option (Some scientuna) (strongest_card [scientuna]));
   test "strongest of several cards @ task 2" (fun () ->
     assert_option (Some newthree)
-      (strongest_card [scientuna; bitterfree; newthree; phoenix]));
+      (strongest_card [scientuna; caterwaul; newthree; phoenix]));
 
   test "sort no cards by monster @ task 3" (fun () ->
     assert_cards [] (sort_by_monster []));
   test "sort two cards by monster @ task 3" (fun () ->
     assert_cards [newthree; scientuna] (sort_by_monster [scientuna; newthree]));
   test "sort several cards by monster @ task 3" (fun () ->
-    assert_cards [bitterfree; newthree; phoenix; scientuna]
-      (sort_by_monster [newthree; scientuna; phoenix; bitterfree]));
+    assert_cards [caterwaul; newthree; phoenix; scientuna]
+      (sort_by_monster [newthree; scientuna; phoenix; caterwaul]));
 
   test "shiny cards are cooler @ task 4" (fun () ->
     assert_cards [scientuna; newthree]
@@ -79,17 +79,17 @@ let tests = [
     assert_cards [phoenix; scientuna2; scientuna]
       (sort_by_coolness [scientuna; phoenix; scientuna2]));
   test "sort shiny cards and others by coolness @ task 4" (fun () ->
-    assert_cards [phoenix; scientuna; newthree; bitterfree]
-      (sort_by_coolness [bitterfree; scientuna; newthree; phoenix]));
+    assert_cards [phoenix; scientuna; newthree; caterwaul]
+      (sort_by_coolness [caterwaul; scientuna; newthree; phoenix]));
 
   test "more shiny power through power @ task 5" (fun () ->
     assert_sign 1 (compare_shiny_power newthree scientuna));
   test "more shiny power through shininess @ task 5" (fun () ->
-    assert_sign 1 (compare_shiny_power scientuna2 bitterfree));
+    assert_sign 1 (compare_shiny_power scientuna2 caterwaul));
   test "less shiny power through power @ task 5" (fun () ->
-    assert_sign (-1) (compare_shiny_power scientuna bitterfree));
+    assert_sign (-1) (compare_shiny_power scientuna caterwaul));
   test "less shiny power through shininess @ task 5" (fun () ->
-    assert_sign (-1) (compare_shiny_power bitterfree scientuna2));
+    assert_sign (-1) (compare_shiny_power caterwaul scientuna2));
   test "the same shiny power @ task 5" (fun () ->
     assert_sign 0 (compare_shiny_power scientuna2 newthree2));
 
@@ -98,7 +98,7 @@ let tests = [
   test "the second monster wins @ task 6" (fun () ->
     assert_string "Phoenix" (expected_winner scientuna phoenix));
   test "a shiny monster wins @ task 6" (fun () ->
-    assert_string "Scientuna" (expected_winner bitterfree scientuna2));
+    assert_string "Scientuna" (expected_winner caterwaul scientuna2));
   test "too close to call @ task 6" (fun () ->
     assert_string "too close to call" (expected_winner scientuna2 newthree2));
 ]

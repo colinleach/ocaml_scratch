@@ -107,8 +107,8 @@ Bool.equal door_is_open alarm_is_on (* => false *)
 
 Comparing with `true` or `false` is never needed: instead of `Bool.equal door_is_open true`, write `door_is_open`, and instead of `Bool.equal door_is_open false`, write `not door_is_open`.
 
-There is no operator for *exclusive or*, which is `true` when exactly one side is.
-`not (Bool.equal a b)` does the same.
+There is no separate operator for *exclusive or*, which is `true` when exactly one side is.
+`not (Bool.equal a b)` does the same, and so does `Bool.(a <> b)`.
 
 ## Old operators
 

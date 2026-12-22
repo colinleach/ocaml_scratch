@@ -19,7 +19,7 @@
 ## 3. Hide the password
 
 - One of the [functions for results][ref-base-result-map] changes only an `Ok` value.
-- The asterisks can be made from the characters of the password, or from its length.
+- The asterisks can be made from the characters of the password.
 
 ## 4. Explain the broken rule
 

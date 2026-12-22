@@ -25,7 +25,7 @@ If there is no base case, or the calls never reach it, the function never finish
 
 ## Recursion over a list
 
-A list is either empty, or an element in front of a shorter list.
+A [list][concept-lists] is either empty, or an element in front of a shorter list.
 A function that goes through a list has a case for each, and calls itself with the shorter list:
 
 ```ocaml
@@ -78,3 +78,5 @@ let rec double_all numbers =
 ```ocaml
 double_all [1; 2; 3] (* => [2; 4; 6] *)
 ```
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists

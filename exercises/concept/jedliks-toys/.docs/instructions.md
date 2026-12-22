@@ -4,7 +4,7 @@ Jedlik builds remote-controlled toy cars, and needs a program that keeps track o
 
 A car starts with a full battery, at 100 percent.
 Each time you press the button on the remote control, the car drives a number of meters equal to its *speed*.
-This lowers the battery by a number of percent equal to its *battery drain*.
+This lowers the battery by a number of percent equal to its *battery drain*, which is at least 1.
 If there is not enough left in the battery, the car does not move.
 
 This type is already defined for you, in both files of the exercise:
@@ -87,8 +87,10 @@ With 98 percent left, the car can drive 49 more times, which is 245 meters.
 
 Define the function `race`, of type `car -> car -> int`.
 It takes two cars, and drives each of them once.
-It returns how many meters the first car has driven more than the second.
-The number is negative if the second has driven more.
+It returns how much larger the *total* distance of the first car is after that, including what the cars drove before.
+The number is negative if the second car has driven more.
+
+`toy` has already driven 5 meters in task 2, and `other_toy` is new:
 
 ```ocaml
 let other_toy = new_car 8 10

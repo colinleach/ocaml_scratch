@@ -42,7 +42,7 @@ The value goes in as the *next* argument after those already given.
 With two arguments that have no label, that may be the wrong one:
 
 - `text |> String.append "abc"` means `String.append "abc" text`, so it puts `"abc"` *in front of* `text`.
-- `list |> List.take 2` is a type error, since `List.take` wants the list first.
+- `list |> List.take 2` is a type error, since `List.take` wants the [list][concept-lists] first.
 
 An anonymous function solves this, as in `|> (fun list -> List.take list 2)`.
 The parentheses around it are necessary if more steps follow, since the function would otherwise include them.
@@ -111,7 +111,9 @@ A pipeline is good when one value goes through several steps, and each step has 
 For a single step, `f x` is clearer than `x |> f`.
 When a result is needed in more than one place, or the steps are hard to follow, use `let ... in` to give the results names.
 
-When any step can fail, and returns an option or a result, see the [Binding Operators concept][concept-binding-operators].
+When any step can fail, and returns an [option][concept-options] or a result, see the [Binding Operators concept][concept-binding-operators].
 
 [concept-binding-operators]: https://exercism.org/tracks/ocaml/concepts/binding-operators
 [concept-currying]: https://exercism.org/tracks/ocaml/concepts/currying
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options

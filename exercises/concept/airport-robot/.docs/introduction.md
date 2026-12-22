@@ -2,7 +2,7 @@
 
 ## Module Types
 
-A *module type* is a signature with a name.
+A *module type* is a signature, as in the [Modules concept][concept-modules], with a name.
 It says what a module must contain, and any number of modules can satisfy it.
 
 ### Defining a module type
@@ -34,7 +34,14 @@ end
 With `: Animal`, the compiler checks that everything is there, with the right types.
 It also hides anything else that the module contains.
 
-Values such as `name` belong to a module just like functions.
+A module without `: Animal` satisfies the type too, if it has everything that is needed.
+
+Values such as `name` belong to a module just like functions:
+
+```ocaml
+Cat.name (* => "cat" *)
+Cat.lives_for 15 (* => "purrs for 15 years" *)
+```
 
 ### Modules as arguments
 
@@ -55,7 +62,7 @@ introduce (module Cow) (* => "The cow says moo." *)
 
 The function works for every animal, including those that somebody else defines later.
 
-Such values can be stored in a list, if you give the type:
+Such values can be stored in a [list][concept-lists], if you give the type:
 
 ```ocaml
 let animals : (module Animal) list = [(module Cat); (module Cow)]
@@ -63,7 +70,11 @@ let animals : (module Animal) list = [(module Cat); (module Cow)]
 
 ```ocaml
 List.map animals ~f:introduce (* => ["The cat says meow."; "The cow says moo."] *)
+List.map animals ~f:(fun animal -> introduce animal ^ " Hello!")
+(* => ["The cat says meow. Hello!"; "The cow says moo. Hello!"] *)
 ```
+
+`animal` is a value already, so it needs no `(module ...)`.
 
 ### Building on another module type
 
@@ -99,3 +110,6 @@ let feed (module P : Pet) = introduce (module P) ^ " Give it " ^ P.food ^ "!"
 ```ocaml
 feed (module Dog) (* => "The dog says woof. Give it bones!" *)
 ```
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-modules]: https://exercism.org/tracks/ocaml/concepts/modules

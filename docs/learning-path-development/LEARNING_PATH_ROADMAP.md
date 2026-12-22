@@ -251,11 +251,10 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `raise`, `failwith` and `invalid_arg`, `try ... with`, `match ... with exception`, defining an exception, with and without data, built-in exceptions such as `Division_by_zero`, and choosing between exceptions, options and results.
   `about.md` also covers `Result.try_with`, `Exn.to_string`, and `Exn.protect`.
 - **Concept Exercise**: *Calculator Conundrum* (`calculator-conundrum`, existing story, from `csharp/calculator-conundrum`): calculate, and handle bad operations and division by zero.
-- **Note**: The usual `test` wrapper does not catch an exception that the exercise defines, and one that escapes would discard every result, so this exercise's wrapper must list its own exceptions too.
 
 ### `references` ✅
 
-- **Prerequisites**: `records`
+- **Prerequisites**: `options`, `tuples`
 - **Teaches**: `ref`, `!` and `:=`, the type `int ref`, the `unit` type and `()`, sequencing with `;`, `begin ... end`, aliasing, `Int.incr` and `Int.decr`, and when mutation is worth it.
   `about.md` also covers a counter kept in a closure, `ignore`, and `phys_equal`.
 - **Concept Exercise**: *Election Day* (`election-day`, existing story, from `go/election-day`, as on the Free Pascal and Fortran tracks for `pointers`): count votes and announce the result.
@@ -264,7 +263,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 
 ### `mutable-fields` ✅
 
-- **Prerequisites**: `references`
+- **Prerequisites**: `references`, `records`
 - **Teaches**: `mutable` record fields, `<-`, a record of mutable state compared with `{ r with ... }`, and `'a ref` being a record with one mutable field.
 - **Concept Exercise**: *Jedlik's Toys* (`jedliks-toys`, existing story, from `go/jedliks-toys`): drive a remote-controlled car, display its distance and battery, and check whether it can finish a track.
 - **Note**: The stub declares the `car` type, with its mutable fields, since the tests read them.

@@ -377,7 +377,8 @@
           "references"
         ],
         "prerequisites": [
-          "records"
+          "options",
+          "tuples"
         ],
         "status": "wip"
       },
@@ -389,7 +390,8 @@
           "mutable-fields"
         ],
         "prerequisites": [
-          "references"
+          "references",
+          "records"
         ],
         "status": "wip"
       },

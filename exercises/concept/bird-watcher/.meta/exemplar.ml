@@ -2,7 +2,9 @@ open Base
 
 let total_bird_count birds =
   let total = ref 0 in
-  Array.iter birds ~f:(fun count -> total := !total + count);
+  for day = 0 to Array.length birds - 1 do
+    total := !total + birds.(day)
+  done;
   !total
 
 let birds_in_week birds week =

@@ -22,8 +22,9 @@ Teach the `references` concept: values that change.
 
 ## Prerequisites
 
-- `records`: this concept leads up to mutable fields.
-- `options` and `strings`, up the chain.
+- `options`: a counter that may be missing.
+- `tuples`: matching two values together.
+- `strings`, up the chain.
 
 ## Notes for maintainers
 

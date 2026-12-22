@@ -12,7 +12,7 @@ let empty_set = Set.empty (module String)
 let colors = Set.of_list (module String) ["red"; "green"; "blue"; "red"]
 ```
 
-As for a map, `(module String)` says how to compare the elements.
+As for a [map][concept-maps], `(module String)` says how to compare the elements.
 The type of `colors` is `Set.M(String).t`.
 
 `"red"` is only once in the set.
@@ -30,7 +30,7 @@ Set.mem colors "pink" (* => false *)
 Set.length colors (* => 3 *)
 ```
 
-Like a map, a set cannot be changed.
+Like a [map][concept-maps], a set cannot be changed.
 These functions return a new set:
 
 ```ocaml
@@ -69,10 +69,12 @@ Set.to_list (Set.union_list (module Int) [mine; yours]) (* => [1; 2; 3; 4; 5] *)
 `Set.partition_tf` returns two sets: the elements for which the function returns `true`, and the others.
 
 ```ocaml
-let even, odd = Set.partition_tf mine ~f:(fun n -> n % 2 = 0)
+let (even, odd) = Set.partition_tf mine ~f:(fun n -> n % 2 = 0)
 ```
 
 ```ocaml
 Set.to_list even (* => [2; 4] *)
 Set.to_list odd (* => [1; 3] *)
 ```
+
+[concept-maps]: https://exercism.org/tracks/ocaml/concepts/maps

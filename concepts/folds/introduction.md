@@ -1,6 +1,6 @@
 # Introduction
 
-To *fold* a list is to combine all its elements into one result, step by step.
+To *fold* a [list][concept-lists] is to combine all its elements into one result, step by step.
 `List.fold` does this:
 
 ```ocaml
@@ -39,7 +39,7 @@ count_letters ["to"; "be"; "or"; "not"] (* => 9 *)
 ```
 
 To write a fold, ask what you have to know after each element to be able to go on.
-If it is more than one thing, use a tuple:
+If it is more than one thing, use a [tuple][concept-tuples]:
 
 ```ocaml
 let longest_run numbers =
@@ -57,6 +57,7 @@ longest_run [5; 0; 2; 7; 1; 0; 4] (* => 3 *)
 
 This finds the longest series of positive numbers.
 `current` is the length of the series that is going on, and `longest` the best so far.
+`Int.max` returns the larger of two integers.
 
 ## Folding without a start value
 
@@ -67,7 +68,7 @@ List.reduce [3; 9; 4] ~f:Int.max (* => Some 9 *)
 List.reduce [] ~f:Int.max (* => None *)
 ```
 
-It returns an option, since an empty list has no first element.
+It returns an [option][concept-options], since an empty list has no first element.
 
 ## Keeping the steps
 
@@ -83,3 +84,7 @@ let number_lines lines =
 ```ocaml
 number_lines ["Milk"; "Eggs"] (* => ["1. Milk"; "2. Eggs"] *)
 ```
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples

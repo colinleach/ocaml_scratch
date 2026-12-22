@@ -140,7 +140,7 @@ introduce (module Cow) (* => "The cow says moo." *)
 - The type of the function is `(module Animal) -> string`.
 
 Such values are called *first-class modules*.
-They can be stored like any other value, for example in a list:
+They can be stored like any other value, for example in a [list][concept-lists]:
 
 ```ocaml
 let animals : (module Animal) list = [(module Cat); (module Cow)]
@@ -153,12 +153,13 @@ List.map animals ~f:introduce (* => ["The cat says meow."; "The cow says moo."] 
 The modules in the list can be quite different inside.
 What they have in common is the module type.
 
-You have seen an example in `Map.empty (module String)`.
+The [Maps concept][concept-maps] has an example: `Map.empty (module String)`.
 
 ### Modules with a type
 
 If the module contains a type that appears in the other arguments, the function has to say so.
-`type a` gives this type a name:
+`type a` gives this type a name.
+`List.fold`, from the [Folds concept][concept-folds], adds up the areas:
 
 ```ocaml
 let total_area (type a) (module S : Shape with type t = a) (shapes : a list) =
@@ -174,7 +175,7 @@ For a larger number of such functions, a [functor][concept-functors] is clearer.
 
 ## Module or record?
 
-A record of functions can do the same as a first-class module:
+A [record][concept-records] of functions can do the same as a first-class module:
 
 ```ocaml
 type animal = { name : string; sound : string }
@@ -184,4 +185,8 @@ It is simpler, and a good choice for a few functions.
 Module types are better when there are types to go with the functions, when you use `include`, or when the modules exist anyway.
 
 [concept-abstract-types]: https://exercism.org/tracks/ocaml/concepts/abstract-types
+[concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
 [concept-functors]: https://exercism.org/tracks/ocaml/concepts/functors
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-maps]: https://exercism.org/tracks/ocaml/concepts/maps
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records

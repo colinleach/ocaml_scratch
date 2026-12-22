@@ -64,4 +64,5 @@ It takes whether the knight, the archer and the prisoner are awake, and then whe
 
 ```ocaml
 can_free_prisoner false true false false (* => false *)
+can_free_prisoner true false false true (* => true *)
 ```

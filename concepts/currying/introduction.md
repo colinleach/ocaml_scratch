@@ -89,7 +89,7 @@ careful_welcome "" (* => "" *)
 
 ## Tuples are different
 
-A function whose parameter is a tuple has only one parameter:
+A function whose parameter is a [tuple][concept-tuples] has only one parameter:
 
 ```ocaml
 let add_pair (x, y) = x + y
@@ -97,3 +97,5 @@ let add_pair (x, y) = x + y
 
 Its type is `int * int -> int`.
 It needs both numbers at once, so it cannot be partially applied to one of them.
+
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples

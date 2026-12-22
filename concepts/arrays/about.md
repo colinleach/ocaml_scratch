@@ -28,10 +28,10 @@ primes
 (* => [|11; 3; 5; 7|] *)
 ```
 
-A position that does not exist raises an exception:
+A position that does not exist raises an [exception][concept-exceptions]:
 
 ```text
-Exception: Invalid_argument "index out of bounds".
+Fatal error: exception Invalid_argument("index out of bounds")
 ```
 
 `Array.get primes 0` and `Array.set primes 0 11` do the same as the short forms.
@@ -154,6 +154,7 @@ There is nothing like `first :: rest` for arrays, so recursion works with positi
 Lists are the usual choice in OCaml.
 Use an array when you need elements by their position, or have to change them again and again, as in a game board, a table or an image.
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
 [concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-references]: https://exercism.org/tracks/ocaml/concepts/references
 [ref-base-array]: https://ocaml.org/p/base/latest/doc/base/Base/Array/index.html

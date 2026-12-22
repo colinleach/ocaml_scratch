@@ -37,6 +37,8 @@ let legs animal =
   | _ -> 0
 ```
 
+`as` gives a name to whatever such a pattern matched, as in `| ("cat" | "dog") as pet -> "a " ^ pet`.
+
 ### Names and guards
 
 A name in a pattern matches anything, and stands for the value in the rest of the case.

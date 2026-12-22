@@ -63,6 +63,11 @@ let tests = [
     assert_bool false (add_item bill "carrot" "handful");
     assert_table [("carrot", 12)] bill);
 
+  test "add a new item with an unknown unit @ task 3" (fun () ->
+    let bill = table [] in
+    assert_bool false (add_item bill "carrot" "handful");
+    assert_table [] bill);
+
   test "remove some of an item @ task 4" (fun () ->
     let bill = table [("carrot", 12); ("grape", 3)] in
     assert_bool true (remove_item bill "carrot" "half a dozen");
@@ -94,6 +99,9 @@ let tests = [
 
   test "print an empty bill @ task 6" (fun () ->
     assert_lines [] (print_bill (table [])));
+  test "print items whose names start in the same way @ task 6" (fun () ->
+    assert_lines ["carrot: 12"; "carrot cake: 3"]
+      (print_bill (table [("carrot cake", 3); ("carrot", 12)])));
   test "print a bill @ task 6" (fun () ->
     assert_lines
       ["apple: 6"; "carrot: 12"; "grape: 3"; "onion: 144"; "pea: 1728"]

@@ -1,6 +1,6 @@
 # Introduction
 
-OCaml has objects and classes, but most OCaml programs use records and modules instead.
+OCaml has objects and classes, but most OCaml programs use [records][concept-records] and [modules][concept-modules] instead.
 This is how an object looks:
 
 ```ocaml
@@ -21,6 +21,7 @@ counter#count
 
 `val` defines a field, which only the object itself can use.
 `method` defines a method, which is called with `#`.
+A method without parameters needs no `()`, and its body runs again with each call.
 
 The type of an object lists its methods, and no class is needed.
 A function can take any object that has the methods it uses:
@@ -52,4 +53,9 @@ account#describe
 
 A class can inherit from another one, as in other object-oriented languages.
 
-In OCaml, there are usually better tools: records to keep values together, abstract types to hide how something works, and module types to use the same code for several types.
+In OCaml, there are usually better tools: [records][concept-records] to keep values together, [abstract types][concept-abstract-types] to hide how something works, and [module types][concept-module-types] to use the same code for several types.
+
+[concept-abstract-types]: https://exercism.org/tracks/ocaml/concepts/abstract-types
+[concept-module-types]: https://exercism.org/tracks/ocaml/concepts/module-types
+[concept-modules]: https://exercism.org/tracks/ocaml/concepts/modules
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records

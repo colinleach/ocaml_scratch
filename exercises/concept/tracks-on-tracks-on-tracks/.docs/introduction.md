@@ -41,7 +41,7 @@ List.rev primes (* => [7; 5; 3; 2] *)
 List.is_empty primes (* => false *)
 ```
 
-An empty list has no first element, so `List.hd`, which is short for "head", returns an option:
+An empty list has no first element, so `List.hd`, which is short for "head", returns an [option][concept-options]:
 
 ```ocaml
 List.hd primes (* => Some 2 *)
@@ -71,3 +71,5 @@ describe ["Ada"; "Grace"; "Barbara"] (* => "Ada and others" *)
 ```
 
 The parts can be any kind of pattern, so `0 :: _` matches a list that starts with 0.
+
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options

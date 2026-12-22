@@ -13,7 +13,7 @@ let colors = Set.of_list (module String) ["red"; "green"; "blue"; "red"]
 As for a [map][concept-maps], `(module String)` says how to compare the elements.
 For integers, write `(module Int)`.
 
-`"red"` is in the list twice, and only once in the set.
+`"red"` is in the [list][concept-lists] twice, and only once in the set.
 Turning a list into a set and back removes the duplicates, and sorts the elements:
 
 ```ocaml
@@ -53,11 +53,11 @@ let mine = Set.of_list (module Int) [1; 2; 3; 4]
 let yours = Set.of_list (module Int) [3; 4; 5]
 ```
 
-| Function                | Elements of the result   | For `mine` and `yours` |
-| ----------------------- | ------------------------ | ---------------------- |
-| `Set.union mine yours`  | in at least one of them  | 1, 2, 3, 4, 5          |
-| `Set.inter mine yours`  | in both (*intersection*) | 3, 4                   |
-| `Set.diff mine yours`   | in the first only (*difference*) | 1, 2           |
+| Function               | Elements of the result           | For `mine` and `yours` |
+| ---------------------- | -------------------------------- | ---------------------- |
+| `Set.union mine yours` | in at least one of them          | 1, 2, 3, 4, 5          |
+| `Set.inter mine yours` | in both (*intersection*)         | 3, 4                   |
+| `Set.diff mine yours`  | in the first only (*difference*) | 1, 2                   |
 
 The order of the arguments matters only for `Set.diff`:
 
@@ -78,7 +78,7 @@ Set.equal mine (Set.of_list (module Int) [4; 3; 2; 1]) (* => true *)
   The label ends with an underscore, since `of` is a word of the language.
 - `Set.are_disjoint` asks whether they have nothing in common.
 - `Set.equal` compares the elements.
-  The standard library's `=` does not work for sets: it raises an exception.
+  The standard library's `=` does not work for sets: it raises an [exception][concept-exceptions].
 
 For a whole list of sets, there is `Set.union_list`:
 
@@ -87,7 +87,7 @@ Set.to_list (Set.union_list (module Int) [mine; yours; Set.of_list (module Int) 
 (* => [1; 2; 3; 4; 5; 9] *)
 ```
 
-For an intersection of many sets, use a fold with `Set.inter`.
+For an intersection of many sets, use a [fold][concept-folds] with `Set.inter`.
 It has to start with one of the sets: an empty set at the start would make every result empty.
 
 ## Functions for whole sets
@@ -96,7 +96,7 @@ Many functions have the same names as for lists: `Set.filter`, `Set.exists`, `Se
 `Set.partition_tf` splits a set into two, those for which the function returns `true`, and the others:
 
 ```ocaml
-let even, odd = Set.partition_tf mine ~f:(fun n -> n % 2 = 0)
+let (even, odd) = Set.partition_tf mine ~f:(fun n -> n % 2 = 0)
 ```
 
 ```ocaml
@@ -120,4 +120,7 @@ The new set can be smaller, if several elements have the same result.
   `List.mem` has to look at every element, and `Set.mem` only at a few.
 - Use a map when there is something to store for each element.
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-maps]: https://exercism.org/tracks/ocaml/concepts/maps

@@ -1,6 +1,6 @@
 # About
 
-A variant type can refer to itself.
+A [variant][concept-variants] type can refer to itself.
 This makes it possible to describe values of any size, such as nested boxes, family trees, or the formulas in a spreadsheet.
 
 ```ocaml
@@ -64,12 +64,12 @@ without_boxes present (* => Wrapped (Wrapped Book) *)
 Every layer has to be put back, except the ones to leave out.
 The old value does not change.
 
-When two cases have the same result, an or-pattern joins them, and `as` can name the whole value.
+When two cases have the same result, `|` joins them, and `as` can name the whole value.
 The first two cases above could be one: `| (Book | Chocolates _) as plain -> plain`.
 
 ## Lists are recursive variants
 
-A list is a value of this kind.
+A [list][concept-lists] is a value of this kind.
 If OCaml had no lists, you could define one for integers:
 
 ```ocaml
@@ -124,7 +124,8 @@ sum small (* => 6 *)
 depth small (* => 2 *)
 ```
 
-These are not tail-recursive, and do not need to be: a tree is seldom more than a few dozen layers deep.
+These functions are not tail-recursive, as the [Tail Recursion concept][concept-tail-recursion] explains, and do not need to be.
+A tree whose branches are about equally long is seldom more than a few dozen layers deep.
 
 A constructor can hold a list of the type too, when there may be any number of branches:
 
@@ -168,7 +169,9 @@ and pet =
   | Cat of string
   | Dog of string * person
 
-let rec count_people (Person (_, pets)) = 1 + count_in_pets pets
+let rec count_people person =
+  match person with
+  | Person (_, pets) -> 1 + count_in_pets pets
 
 and count_in_pets pets =
   match pets with
@@ -186,5 +189,8 @@ count_people (Person ("Ada", [Cat "Tom"; Dog ("Rex", Person ("Bo", []))])) (* =>
 `tree` above can hold only integers.
 The [Type Parameters concept][concept-type-parameters] shows how to define a tree that can hold any type.
 
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-tail-recursion]: https://exercism.org/tracks/ocaml/concepts/tail-recursion
 [concept-type-parameters]: https://exercism.org/tracks/ocaml/concepts/type-parameters
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants
 [wiki-tree]: https://en.wikipedia.org/wiki/Tree_(abstract_data_type)

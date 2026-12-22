@@ -14,12 +14,13 @@ exception Unknown_operation of string
 
 Define the function `average`, of type `int list -> int`.
 It takes a list of integers, and returns their average: the sum, divided by how many there are.
-Use the normal division for integers, so there is no fraction.
+Use the normal division for integers, which discards the fraction.
 
 If the list is empty, it raises the exception `Failure`, with the message `"no numbers"`.
 
 ```ocaml
 average [2; 4; 9] (* => 5 *)
+average [3; 4] (* => 3 *)
 ```
 
 ## 2. Evaluate an operation
@@ -40,7 +41,8 @@ evaluate 16 51 "+" (* => 67 *)
 
 ## 3. Show the calculation
 
-Define the function `calculate`, which takes the same arguments as `evaluate`, but returns a string.
+Define the function `calculate`, of type `int -> int -> string -> string`.
+It takes the same arguments as `evaluate`, but returns a string.
 Normally, this is the whole calculation.
 For a division by zero, it is `"Division by zero is not allowed."`.
 
@@ -65,4 +67,7 @@ It takes the same arguments again, and never raises an exception:
 ```ocaml
 try_calculate 16 51 "+" (* => Ok "16 + 51 = 67" *)
 try_calculate 16 51 "-" (* => Error "I do not know -" *)
+try_calculate 1 0 "/" (* => Ok "Division by zero is not allowed." *)
 ```
+
+The last one is `Ok`, because `calculate` returns a string for a division by zero.

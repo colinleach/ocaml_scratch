@@ -32,6 +32,7 @@
 ## 6. Make a keeper for the chimes
 
 - Applying a functor looks like calling a function, but with modules.
+- The module needs no module type of its own, since the `.mli` file already says what it is.
 
 [concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
 [concept-functors]: https://exercism.org/tracks/ocaml/concepts/functors

@@ -34,6 +34,7 @@ describe_phone None (* => "No phone" *)
 ```
 
 `Some number` matches any option that holds a value, and names the value.
+It can have a guard too, as in `| Some number when number > 0 -> ...`.
 As an argument, `Some "555-1234"` needs parentheses.
 
 A function returns an option by giving `Some` or `None` as its result.

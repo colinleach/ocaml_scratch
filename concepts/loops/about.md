@@ -101,7 +101,7 @@ position_of_zero [|4; 7|] (* => None *)
 The order of the two conditions matters.
 `&&` looks at the second only if the first is `true`, so there is no access after the end of the array.
 
-The other ways are recursion, which simply does not call itself again, and an exception that is raised in the loop and handled outside.
+The other ways are recursion, which simply does not call itself again, and an exception that is raised in the loop and handled outside, as the [Exceptions concept][concept-exceptions] shows.
 
 ## The body
 
@@ -162,6 +162,7 @@ let sum_of_squares n =
 ```
 
 [concept-arrays]: https://exercism.org/tracks/ocaml/concepts/arrays
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
 [concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
 [concept-recursion]: https://exercism.org/tracks/ocaml/concepts/recursion
 [concept-references]: https://exercism.org/tracks/ocaml/concepts/references

@@ -25,7 +25,7 @@ The part between `do` and `done` runs once for each value of `i`, from 1 to `n`.
 Both bounds are included.
 If the first bound is larger than the second, the loop does nothing.
 
-Because the loop has no value, the result is collected in a reference.
+Because the loop has no value, the result is collected in a [reference][concept-references].
 After `done` there is a `;`, and then the result.
 
 With `downto` in place of `to`, `i` goes down.
@@ -33,7 +33,7 @@ The step is always 1 or -1.
 
 ### Going through an array
 
-The positions of an array go from 0 to its length *minus 1*:
+The positions of an [array][concept-arrays] go from 0 to its length *minus 1*:
 
 ```ocaml
 let double_all numbers =
@@ -83,11 +83,16 @@ position_of_zero [|4; 7; 0; 1; 0|] (* => Some 2 *)
 position_of_zero [|4; 7|] (* => None *)
 ```
 
+Something in the body has to change the condition, or the loop never ends.
 There is no `break` in OCaml, so the condition has to say when to stop.
 `&&` looks at its right side only if the left side is `true`, so the loop never looks for an element after the end.
 
 ### Do you need a loop?
 
 Loops are much less common in OCaml than in languages such as Python or Java.
-For a result from all the elements, a fold is usually shorter, and there is no reference to keep track of.
+For a result from all the elements, a [fold][concept-folds] is usually shorter, and there is no reference to keep track of.
 A loop is the natural choice for changing an array in place.
+
+[concept-arrays]: https://exercism.org/tracks/ocaml/concepts/arrays
+[concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
+[concept-references]: https://exercism.org/tracks/ocaml/concepts/references

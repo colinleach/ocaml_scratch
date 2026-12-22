@@ -69,7 +69,8 @@ Chime.draw gate (* => 7 *)
 ## 3. Add up the sparks
 
 The functor `Make_keeper` takes a module `R` for one kind of relic.
-You write its functions in the next three tasks.
+You write its functions in tasks 3 to 5.
+The module type `Keeper`, also defined for you, lists what every keeper contains, and the `.mli` file uses it for the result of your functor.
 They must work for every kind of relic, so they can use only what is in the module type `Relic`.
 
 Define the function `total_draw`, of type `relic list -> int`, in `Make_keeper`.
@@ -87,7 +88,8 @@ Lantern_keeper.total_draw [sola_lantern; { sola_lantern with lit = false }] (* =
 ## 4. Write a status line
 
 Define the function `status_line`, of type `relic -> string`, in `Make_keeper`.
-It takes a relic, and returns its label, a colon, a space, and the number of sparks followed by `sparks`:
+It takes a relic, and returns its label, a colon, a space, and the number of sparks followed by `sparks`.
+The word is always `sparks`, even for 1:
 
 ```ocaml
 Lantern_keeper.status_line sola_lantern (* => "Sola lantern: 100 sparks" *)

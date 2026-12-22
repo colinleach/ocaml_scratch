@@ -33,37 +33,41 @@ You know some types with a parameter: `int list` and `string option`.
 You can define your own, with the parameter before the name:
 
 ```ocaml
-type 'a labelled = { label : string; content : 'a }
+type 'a tagged = { tag : string; content : 'a }
 ```
 
 ```ocaml
-let age = { label = "age"; content = 42 }
-let colors = { label = "colors"; content = ["red"; "blue"] }
+let age = { tag = "age"; content = 42 }
+let colors = { tag = "colors"; content = ["red"; "blue"] }
 ```
 
-`age` has the type `int labelled`, and `colors` has the type `string list labelled`.
+`age` has the type `int tagged`, and `colors` has the type `string list tagged`.
 
-Variants can have parameters too, and there can be more than one:
+[Variants][concept-variants] can have parameters too, and there can be more than one:
 
 ```ocaml
 type 'a answer = Unknown | Known of 'a
 type ('a, 'b) choice = First_one of 'a | Second_one of 'b
 ```
 
+`Known 42` has the type `int answer`, and `[First_one 1; Second_one "two"]` has the type `(int, string) choice list`.
+
 ## Functions for your own types
 
 ```ocaml
-let change_content labelled f =
-  { label = labelled.label; content = f labelled.content }
+let map_answer answer f =
+  match answer with
+  | Unknown -> Unknown
+  | Known value -> Known (f value)
 ```
 
 ```ocaml
-(change_content colors List.length).content (* => 2 *)
+map_answer (Known "yes") String.length (* => Known 3 *)
 ```
 
-The type of `change_content` is `'a labelled -> ('a -> 'b) -> 'b labelled`.
-It takes a function from any type to any other, so the content can get another type.
-Here, a `string list labelled` became an `int labelled`.
+The type of `map_answer` is `'a answer -> ('a -> 'b) -> 'b answer`.
+It takes a function from any type to any other, so the value can get another type.
+Here, a `string answer` became an `int answer`.
 
 ## Promises in the `.mli` file
 
@@ -79,3 +83,5 @@ let first_or_zero list =
 
 With `val first_or_zero : 'a list -> 'a` in the `.mli` file, it does not compile, and the message says "Values do not match".
 Then look for the place that fixes the type.
+
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants

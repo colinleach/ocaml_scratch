@@ -30,4 +30,7 @@ Teach the `options` concept: values that may be missing.
 
 - `swift/pizza-slices` has two tasks.
   Here, reading the strings is a task of its own, the comparison takes sizes rather than four strings, and rounding was added to practise `Option.map`.
+  It comes first because it is the easiest: it needs only one option.
+- `Float.of_string_opt "nan"` is `Some nan`, for which the exemplar returns `None`, since `nan >= 0.` is `false`.
+  The instructions do not mention this.
 - The strings in the tests avoid forms that OCaml accepts and a student may not expect, such as `"0x10"` and `"nan"`.

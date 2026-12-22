@@ -14,7 +14,7 @@ type 'a chest
 
 Nobody outside of your file can look into them, not even the tests.
 So their definitions are up to you: in the `.ml` file, replace the two `unit` types with definitions of your own.
-You can wait with each until you need it.
+You can leave each one as it is until you need it.
 
 ## 1. Create a password
 

@@ -1,6 +1,6 @@
 # Introduction
 
-A variant type can refer to itself, which makes it possible to describe values of any size:
+A [variant][concept-variants] type can refer to itself, which makes it possible to describe values of any size:
 
 ```ocaml
 type gift =
@@ -83,3 +83,5 @@ let rec sum tree =
 ```ocaml
 sum (Node (Node (Leaf, 1, Leaf), 2, Leaf)) (* => 3 *)
 ```
+
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants

@@ -21,6 +21,8 @@ let print_option = function
 
 let assert_int = assert_equal ~printer:string_of_int
 
+let assert_bool = assert_equal ~printer:string_of_bool
+
 let assert_option = assert_equal ~printer:print_option
 
 let assert_stack = assert_equal ~printer:print_stack
@@ -41,6 +43,10 @@ let tests = [
     let stack = [|1; 2; 4; 1|] in
     set_card stack 2 6;
     assert_stack [|1; 2; 6; 1|] stack);
+  test "set the card at the top @ task 2" (fun () ->
+    let stack = [|1; 2; 4; 1|] in
+    set_card stack 3 9;
+    assert_stack [|1; 2; 4; 9|] stack);
 
   test "make a stack of three cards @ task 3" (fun () ->
     assert_stack [|7; 7; 7|] (make_stack 7 3));
@@ -82,6 +88,23 @@ let tests = [
     assert_int 8 (stack_total [|1; 2; 4; 1|]));
   test "total of an empty stack @ task 7" (fun () ->
     assert_int 0 (stack_total [||]));
+
+  test "swap two cards by their values @ task 8" (fun () ->
+    let stack = [|5; 9; 7; 1|] in
+    assert_bool true (swap_cards stack 9 1);
+    assert_stack [|5; 1; 7; 9|] stack);
+  test "swap cards that are there twice @ task 8" (fun () ->
+    let stack = [|5; 9; 5; 9|] in
+    assert_bool true (swap_cards stack 9 5);
+    assert_stack [|9; 5; 5; 9|] stack);
+  test "swap when the first card is not there @ task 8" (fun () ->
+    let stack = [|5; 9; 7; 1|] in
+    assert_bool false (swap_cards stack 10 5);
+    assert_stack [|5; 9; 7; 1|] stack);
+  test "swap when the second card is not there @ task 8" (fun () ->
+    let stack = [|5; 9; 7; 1|] in
+    assert_bool false (swap_cards stack 5 10);
+    assert_stack [|5; 9; 7; 1|] stack);
 ]
 
 let () =

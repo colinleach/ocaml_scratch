@@ -105,10 +105,12 @@ results -->|exceptions| exceptions["calculator-conundrum"]
 string-formatting -->|exceptions| exceptions["calculator-conundrum"]
 style exceptions fill:#0f0
 
-records -->|references| references["election-day"]
+options -->|references| references["election-day"]
+tuples -->|references| references["election-day"]
 style references fill:#0f0
 
 references -->|mutable-fields| mutable-fields["jedliks-toys"]
+records -->|mutable-fields| mutable-fields["jedliks-toys"]
 style mutable-fields fill:#0f0
 
 references -->|arrays| arrays["elyses-enchantments"]

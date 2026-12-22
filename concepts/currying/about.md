@@ -70,7 +70,7 @@ let shout_all = List.map ~f:String.uppercase
 shout_all ["hello"; "bye"] (* => ["HELLO"; "BYE"] *)
 ```
 
-`shout_all` waits for the list, although the list is the first parameter of `List.map`.
+`shout_all` waits for the [list][concept-lists], although the list is the first parameter of `List.map`.
 
 ## Operators as functions
 
@@ -159,7 +159,7 @@ Use them in moderation, since a plain `fun` is often easier to read.
 
 ## Tuples are different
 
-A function with a tuple as its parameter has only one parameter, and cannot be partially applied:
+A function with a [tuple][concept-tuples] as its parameter has only one parameter, and cannot be partially applied:
 
 ```ocaml
 let add_pair (x, y) = x + y
@@ -187,5 +187,7 @@ The solution is to write out the last parameter:
 let swap_twice list = Fn.compose List.rev List.rev list
 ```
 
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
 [ref-base-fn]: https://ocaml.org/p/base/latest/doc/base/Base/Fn/index.html
 [wiki-haskell-curry]: https://en.wikipedia.org/wiki/Haskell_Curry

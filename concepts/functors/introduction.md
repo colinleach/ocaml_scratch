@@ -1,10 +1,10 @@
 # Introduction
 
-A *functor* is a function for modules: it takes a module, and makes another one from it.
+A *functor* is a function for modules: it takes a [module][concept-modules], and makes another one from it.
 
 ## Defining a functor
 
-Printing a list works in the same way for every type, as soon as you know how to print one element.
+Printing a [list][concept-lists] works in the same way for every type, as soon as you know how to print one element.
 This module type says what is needed:
 
 ```ocaml
@@ -46,6 +46,9 @@ end
 module Yes_no_printer = Make_printer (Yes_no)
 ```
 
+`Yes_no` is written without `: Showable`, because that would hide that `t` is `bool`.
+The compiler checks the module when the functor is applied.
+
 `Yes_no_printer` is a module like any other:
 
 ```ocaml
@@ -57,7 +60,7 @@ You write the functions once, and get a printer for every type that you can show
 
 ## The signature of a functor
 
-The result of a functor can have a module type too:
+The result of a functor can have a [module type][concept-module-types] too:
 
 ```ocaml
 module type Printer = sig
@@ -87,3 +90,7 @@ module Yes_no_list_printer : Printer with type element = bool =
 ```ocaml
 Yes_no_list_printer.show_list [true; false] (* => "yes no" *)
 ```
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-module-types]: https://exercism.org/tracks/ocaml/concepts/module-types
+[concept-modules]: https://exercism.org/tracks/ocaml/concepts/modules

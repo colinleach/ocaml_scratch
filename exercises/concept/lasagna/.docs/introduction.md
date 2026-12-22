@@ -42,6 +42,8 @@ area 3 4 + 1 (* => 13 *)
 area 3 (4 + 1) (* => 15 *)
 ```
 
+A negative number needs them too, as in `area 3 (-4)`.
+
 ### Local definitions
 
 Inside a function, `let ... in` defines a name for use in the expression after the `in`:

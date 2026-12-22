@@ -14,7 +14,8 @@ let test name f =
    solution practically never fails. *)
 let repeat count f = List.init count (fun _ -> f ())
 
-let assert_bool = assert_equal ~printer:string_of_bool
+let assert_that message condition =
+  if not condition then assert_failure message
 
 let print_strings strings = "[" ^ String.concat "; " strings ^ "]"
 
@@ -70,18 +71,19 @@ let tests = [
       (repeat 10_000 random_stardate));
   test "stardates are in the whole season @ task 3" (fun () ->
     let dates = repeat 10_000 random_stardate in
-    assert_bool true (lowest dates < 41010.0);
-    assert_bool true (highest dates > 41990.0));
+    assert_that "no stardate was below 41010.0" (lowest dates < 41010.0);
+    assert_that "no stardate was above 41990.0" (highest dates > 41990.0));
   test "stardates have many decimal places @ task 3" (fun () ->
-    assert_bool false
-      (List.for_all has_one_decimal (repeat 100 random_stardate)));
+    assert_that "every stardate had at most one decimal place"
+      (not (List.for_all has_one_decimal (repeat 100 random_stardate))));
 
   test "rounded stardates have one decimal place @ task 4" (fun () ->
     assert_all ~print:print_float has_one_decimal
       (repeat 1000 random_rounded_stardate));
   test "rounded stardates are not all whole numbers @ task 4" (fun () ->
-    assert_bool false
-      (List.for_all Float.is_integer (repeat 100 random_rounded_stardate)));
+    assert_that "every rounded stardate was a whole number"
+      (not
+         (List.for_all Float.is_integer (repeat 100 random_rounded_stardate))));
   test "all rounded stardates are possible @ task 4" (fun () ->
     let dates = repeat 300_000 random_rounded_stardate in
     assert_equal ~printer:print_float 41000.0 (lowest dates);

@@ -13,3 +13,5 @@ let swap_top_and_bottom _ = failwith "'swap_top_and_bottom' is missing"
 let find_card _ _ = failwith "'find_card' is missing"
 
 let stack_total _ = failwith "'stack_total' is missing"
+
+let swap_cards _ _ _ = failwith "'swap_cards' is missing"

@@ -43,6 +43,7 @@ let reset () = score := 0
 ### One thing after another
 
 `;` stands between two expressions.
+Do not put one after the last expression, or the compiler reports a syntax error further down in the file.
 The first is evaluated for what it changes, and the value of the second is the value of the whole:
 
 ```ocaml
@@ -71,7 +72,7 @@ add_bonus 5 (* => "Bonus: 10" *)
 
 ### With `if`
 
-An `if` without an `else` is allowed if its branch has the type `unit`.
+An `if` without an `else` is allowed if its branch has the type `unit`, because its value is `()` when the condition is `false`.
 When there are two things to do in a branch, put them between `begin` and `end`:
 
 ```ocaml

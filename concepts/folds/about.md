@@ -1,6 +1,6 @@
 # About
 
-To *fold* a list is to combine all its elements into one result, step by step.
+To *fold* a [list][concept-lists] is to combine all its elements into one result, step by step.
 The sum of a list is the classic example.
 
 Compare these two functions, written with an accumulator, as in the [Tail Recursion concept][concept-tail-recursion]:
@@ -79,7 +79,7 @@ That is the accumulator.
 
 ### More than one thing to remember
 
-If you need to know several things, use a tuple.
+If you need to know several things, use a [tuple][concept-tuples].
 A function can take it apart in its parameter, and often the final result is only one part:
 
 ```ocaml
@@ -109,7 +109,7 @@ List.reduce [3; 9; 4] ~f:Int.max (* => Some 9 *)
 List.reduce [] ~f:Int.max (* => None *)
 ```
 
-It returns an option, since an empty list has no first element.
+It returns an [option][concept-options], since an empty list has no first element.
 The result has the same type as the elements.
 
 ## Keeping the steps
@@ -178,5 +178,8 @@ List.fold_result [1; -2; 3] ~init:0 ~f:add_positive (* => Error "negative" *)
 
 `List.fold_until` is a more general version.
 
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
 [concept-results]: https://exercism.org/tracks/ocaml/concepts/results
 [concept-tail-recursion]: https://exercism.org/tracks/ocaml/concepts/tail-recursion
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples

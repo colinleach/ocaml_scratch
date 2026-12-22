@@ -37,6 +37,8 @@ let tests = [
     assert_string "first_user_name" (camel_to_snake "firstUserName"));
   test "capital letters next to each other @ task 3" (fun () ->
     assert_string "user_i_d" (camel_to_snake "userID"));
+  test "capital letter at the start @ task 3" (fun () ->
+    assert_string "_user_name" (camel_to_snake "UserName"));
   test "no capital letters @ task 3" (fun () ->
     assert_string "user1" (camel_to_snake "user1"));
 

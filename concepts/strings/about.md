@@ -69,7 +69,7 @@ OCaml does not turn other values into text by itself, so convert them first:
 `Float.to_string` and `Bool.to_string` do the same for the other types, but a `float` such as `3.` becomes `"3."`.
 The [String Formatting concept][concept-string-formatting] gives more control.
 
-In the other direction, `Int.of_string "42"` is `42`, but it raises an exception when the text is not a number.
+In the other direction, `Int.of_string "42"` is `42`, but it raises an [exception][concept-exceptions] when the text is not a number.
 The [Options concept][concept-options] shows a safer way.
 
 ## Functions in the `String` module
@@ -180,6 +180,7 @@ So for text that is not in English, the length and the positions are not what a 
 `String.uppercase` and `String.lowercase` change only the letters from `a` to `z`.
 
 [concept-chars]: https://exercism.org/tracks/ocaml/concepts/chars
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
 [concept-labelled-arguments]: https://exercism.org/tracks/ocaml/concepts/labelled-arguments
 [concept-options]: https://exercism.org/tracks/ocaml/concepts/options
 [concept-string-formatting]: https://exercism.org/tracks/ocaml/concepts/string-formatting

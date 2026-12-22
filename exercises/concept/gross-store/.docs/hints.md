@@ -33,6 +33,7 @@
 
 - A hash table can be turned into a list of tuples, which is in no particular order.
 - The [Comparison concept][concept-comparison] shows how to sort a list.
+- Sort by the names of the items, before you make the lines.
 
 [concept-comparison]: https://exercism.org/tracks/ocaml/concepts/comparison
 [concept-hash-tables]: https://exercism.org/tracks/ocaml/concepts/hash-tables

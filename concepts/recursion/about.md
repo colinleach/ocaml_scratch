@@ -50,7 +50,7 @@ Assume that the call for the smaller problem gives the right result, and work ou
 
 ## Recursion over a list
 
-A list is either empty, or an element in front of a shorter list.
+A [list][concept-lists] is either empty, or an element in front of a shorter list.
 A function that goes through a list has the same shape: a case for `[]`, and a case for `first :: rest`, which calls the function with `rest`.
 
 ```ocaml
@@ -150,7 +150,7 @@ let rec count_down n = if n = 0 then 0 else count_down (n - 2)
 One of two things happens then:
 
 - the program runs forever, which on Exercism ends with a message that the tests took too long;
-- the program runs out of memory for unfinished calls, and raises the exception `Stack_overflow`.
+- the program runs out of memory for unfinished calls, and raises the [exception][concept-exceptions] `Stack_overflow`.
 
 `n <= 0` is a safer test than `n = 0`, if a negative number is possible.
 
@@ -179,7 +179,9 @@ They are shorter, and usually preferred.
 
 Recursion of your own is still needed when the problem has another shape, and it is the way to understand how those functions work.
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
 [concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
 [concept-higher-order-functions]: https://exercism.org/tracks/ocaml/concepts/higher-order-functions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-tail-recursion]: https://exercism.org/tracks/ocaml/concepts/tail-recursion
 [concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples

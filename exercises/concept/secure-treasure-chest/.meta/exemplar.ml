@@ -16,6 +16,6 @@ let replace_treasure chest attempt treasure =
   else None
 
 let change_password chest attempt text =
-  match (get_treasure chest attempt, create_password text) with
+  match get_treasure chest attempt, create_password text with
   | Some treasure, Some password -> Some (create_chest password treasure)
   | _ -> None

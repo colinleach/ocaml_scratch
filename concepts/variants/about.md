@@ -59,9 +59,10 @@ Error: The constructor Circle expects 1 argument(s),
 
 A `shape` is always one of the three, and it remembers which.
 Such a type is also called a *sum type* or a [*tagged union*][wiki-tagged-union].
-Together with tuples and records, variants are known as *algebraic data types*.
+Together with [tuples][concept-tuples] and [records][concept-records], variants are known as *algebraic data types*.
 
-An option is a variant too, defined in the same way:
+An option, from the [Options concept][concept-options], holds a value or nothing.
+It is a variant too, defined in the same way:
 
 ```text
 type 'a option = None | Some of 'a
@@ -126,7 +127,7 @@ So list the constructors when there are only a few of them.
 
 A variant can often say exactly what is allowed.
 Suppose that an order is waiting, sent with a tracking number, or cancelled for a reason.
-With strings and options, it would be possible to have an order that is waiting, but has a tracking number.
+With strings and [options][concept-options], it would be possible to have an order that is waiting, but has a tracking number.
 With this type, it is not:
 
 ```ocaml
@@ -161,6 +162,8 @@ In larger programs, a tool called [`ppx_deriving`][web-ppx-deriving], or `Base`'
 If two types in a file have a constructor with the same name, OCaml takes the last one defined, unless it knows which type to expect.
 A type annotation settles it, as in `(heading : direction)`.
 
+[Polymorphic variants][concept-polymorphic-variants] are a kind of variant whose constructors belong to no type, so that several types can share them.
+
 ## Printing
 
 OCaml cannot print a value of your own type by itself.
@@ -178,6 +181,9 @@ let direction_name = function
 direction_name heading (* => "east" *)
 ```
 
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-polymorphic-variants]: https://exercism.org/tracks/ocaml/concepts/polymorphic-variants
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records
 [concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
 [concept-type-parameters]: https://exercism.org/tracks/ocaml/concepts/type-parameters
 [web-ppx-deriving]: https://github.com/ocaml-ppx/ppx_deriving

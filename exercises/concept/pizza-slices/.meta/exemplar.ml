@@ -1,5 +1,9 @@
 open Base
 
+let round_to_int size = Int.of_float (Float.round_nearest size)
+
+let rounded_size size = Option.map size ~f:round_to_int
+
 let area diameter slices =
   let radius = diameter /. 2. in
   Float.pi *. radius *. radius /. Float.of_int slices
@@ -14,10 +18,6 @@ let slice_size diameter slices =
 
 let slice_size_from_text diameter slices =
   slice_size (Float.of_string_opt diameter) (Int.of_string_opt slices)
-
-let round_to_int size = Int.of_float (Float.round_nearest size)
-
-let rounded_size size = Option.map size ~f:round_to_int
 
 let bigger_slice size_a size_b =
   (* Every real size is larger than -1, even a size of 0. *)

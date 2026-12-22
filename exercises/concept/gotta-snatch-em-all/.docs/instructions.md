@@ -1,7 +1,6 @@
 # Instructions
 
-Your nostalgia for Blorkemon™️ cards shows no sign of slowing down.
-You have even started to collect them again, and you want your friends to join you.
+You have started to collect Blorkemon™️ cards again, as you did when you were a child, and you want your friends to join you.
 
 Having a card twice is not interesting when the goal is to get all of them, so a collection is a set.
 This type is already defined for you, in both files of the exercise:

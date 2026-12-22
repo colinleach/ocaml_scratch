@@ -12,7 +12,7 @@ It was started on 2026-12-21.
 - All 45 concepts are written, and marked with a ✅ in the roadmap, as of 2026-12-21.
   All concept exercises have the status `wip` in `config.json`.
 - The `review-syllabus` skill was run on 2026-12-21.
-  `syllabus-review.md` has its findings, and says which have been applied.
+  `syllabus-review.md` has its findings, which have been applied, and lists the few exceptions.
 - No person has read the docs or tried the exercises yet.
 
 ## Decisions
@@ -24,6 +24,7 @@ It was started on 2026-12-21.
 - **Docs and exercise together** (2026-12-21): each cycle writes a concept's docs and its exercise, rather than all the docs first, as on the other tracks.
 
 - **Prerequisites added while writing** (2026-12-21): `string-formatting` for `pipelines`, `folds` for `arrays`, and `comparison` for `hash-tables`, because their exercises need them.
+- **Prerequisites changed after the review** (2026-12-21): `references` needs `options` and `tuples` in place of `records`, and `mutable-fields` needs `records` as well as `references`.
 
 ## Conventions for concept exercises
 
@@ -57,6 +58,7 @@ Choices to make while writing one exercise are in that concept's **Note** in the
 
 ## Deferred work
 
-- The findings of `syllabus-review.md` that have not been applied, and its steps before a launch.
+- The steps before a launch in `syllabus-review.md`: the status of the exercises, and 14 icons.
+- Most practice stubs do not have `open Base`, and no practice exercise has `practices` or `prerequisites`.
 - Practice exercises show no per-test results while unfinished, because of escaped exceptions.
   Wrapping their tests means changing `templates/` and regenerating.

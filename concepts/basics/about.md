@@ -51,7 +51,7 @@ area 3 4 (* => 12 *)
 ```
 
 This is called *function application*.
-It binds more tightly than any operator, so parentheses are needed around an argument that is more than a name or a number:
+It binds more tightly than any operator, so parentheses are needed around an argument that is more than a name or a number, or that is negative:
 
 ```ocaml
 area 3 4 + 1 (* => 13 *)
@@ -148,7 +148,7 @@ A [comment][ref-manual-comments] goes between `(*` and `*)`, and may run over se
 ```ocaml
 (* The number of tiles along
    the longer wall. *)
-let tiles = 12 (* tiles, not metres *)
+let tiles = 12 (* tiles, not meters *)
 ```
 
 Comments can be nested, so you can put `(*` and `*)` around code that already has comments in it.

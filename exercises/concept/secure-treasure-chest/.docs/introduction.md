@@ -7,8 +7,9 @@ Everybody can use its values, but only its own module knows what is inside.
 
 ### Hiding a definition
 
-A module can have a signature, which lists what can be seen from outside.
-If the signature has only `type t`, without `=` and a definition, the type is abstract:
+A [module][concept-modules] can have a signature, which lists what can be seen from outside.
+If the signature has only `type t`, without `=` and a definition, the type is abstract.
+Here the signature stands between the name of the module and the `=`:
 
 ```ocaml
 module Percent : sig
@@ -47,7 +48,7 @@ Without an abstract type, anybody could write `120` where a percentage is expect
 ### Choosing a definition
 
 Since nobody outside can see the definition, it is your choice, and you can change it later.
-`Percent.t` could be a record as well, and no other part of the program would notice.
+`Percent.t` could be a [record][concept-records] as well, and no other part of the program would notice.
 
 ### Abstract types with parameters
 
@@ -73,4 +74,8 @@ end
 Basket.count (Basket.put (Basket.put Basket.empty "apple") "pear") (* => 2 *)
 ```
 
-Users see that a `string Basket.t` holds strings, but not that it is a list.
+Users see that a `string Basket.t` holds strings, but not that it is a [list][concept-lists].
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-modules]: https://exercism.org/tracks/ocaml/concepts/modules
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records

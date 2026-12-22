@@ -3,7 +3,7 @@
 ## Arrays
 
 An *array* holds a fixed number of values of the same type.
-It is written like a list, but with a bar inside each bracket:
+It is written like a [list][concept-lists], but with a bar inside each bracket:
 
 ```ocaml
 let primes = [|2; 3; 5; 7|]
@@ -58,7 +58,7 @@ Array.to_list [|1; 2; 3|] (* => [1; 2; 3] *)
 ```
 
 The function for `Array.findi` gets the position and the element.
-The result is a tuple of both, in an option.
+The result is a [tuple][concept-tuples] of both, in an [option][concept-options].
 
 Others change the array, and return `unit`.
 `Array.swap` exchanges the elements at two positions:
@@ -73,3 +73,7 @@ primes
 
 A function gets the array itself, not a copy, so it can change it for everybody.
 If your caller does not expect that, make a copy first, with `Array.copy`, or use a function that returns a new array.
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples

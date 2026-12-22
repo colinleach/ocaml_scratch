@@ -32,7 +32,8 @@ This is easy with `Base`, where most arguments have labels, apart from the value
 
 `List.filter ~f:...` waits for its list, and gets it from the pipe.
 
-If the value has to go somewhere else, use an anonymous function, in parentheses:
+`List.take list 2` returns the first two elements of a [list][concept-lists], and takes the list first.
+If the value has to go somewhere else than at the end, as here, use an anonymous function, in parentheses:
 
 ```ocaml
 [3; 8; 5; 12]
@@ -70,3 +71,5 @@ count_long_words "the quick brown fox jumps" (* => 3 *)
 ```ocaml
 ["red"; "green"] |> String.concat ~sep:" and " (* => "red and green" *)
 ```
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists

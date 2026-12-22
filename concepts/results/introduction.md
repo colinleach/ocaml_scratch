@@ -1,6 +1,6 @@
 # Introduction
 
-An option says that there is no answer, but not why.
+An [option][concept-options] says that there is no answer, but not why.
 A *result* has room for a reason.
 It is one of these:
 
@@ -23,7 +23,7 @@ The type of a result has two parts, one for each case.
 ## What went wrong
 
 A string is the simplest kind of error.
-If there are several errors, which the program has to tell apart, a variant is better:
+If there are several errors, which the program has to tell apart, a [variant][concept-variants] is better:
 
 ```ocaml
 type problem =
@@ -74,3 +74,6 @@ Result.map (Error "missing") ~f:Int.to_string (* => Error "missing" *)
 Result.map_error (Error "missing") ~f:String.uppercase (* => Error "MISSING" *)
 Result.map_error (Ok 21) ~f:String.uppercase (* => Ok 21 *)
 ```
+
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants

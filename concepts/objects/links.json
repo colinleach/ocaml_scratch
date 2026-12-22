@@ -6,5 +6,9 @@
   {
     "url": "https://dev.realworldocaml.org/objects.html",
     "description": "Objects, in Real World OCaml"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/classes.html",
+    "description": "Classes, in Real World OCaml"
   }
 ]

@@ -26,7 +26,8 @@ let check_password password =
     else if not (String.exists password ~f:is_symbol) then Error No_symbol
     else Ok password
 
-let hide_password result = Result.map result ~f:(String.map ~f:(fun _ -> '*'))
+let hide_password result =
+  Result.map result ~f:(fun password -> String.map password ~f:(fun _ -> '*'))
 
 let rule_text = function
   | Too_short -> "needs at least 12 characters"

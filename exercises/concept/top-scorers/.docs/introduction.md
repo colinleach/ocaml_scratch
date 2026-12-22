@@ -13,7 +13,7 @@ let empty_book = Map.empty (module String)
 let phones = Map.of_alist_exn (module String) [("Ada", 1815); ("Grace", 1906)]
 ```
 
-The list in the second line is called an *association list*, or *alist*: each element is a tuple with a key and a value.
+The list in the second line is called an *association list*, or *alist*: each element is a [tuple][concept-tuples] with a key and a value.
 The ending `_exn` means that the function can raise an exception.
 `Map.of_alist_exn` does so if a key is in the list twice.
 
@@ -48,7 +48,7 @@ String.concat ~sep:" and " (Map.keys phones) (* => "Ada and Grace" *)
 
 ### Changing a map
 
-Like a list, a map cannot be changed.
+Like a [list][concept-lists], a map cannot be changed.
 These functions return a new map, and leave the old one as it is:
 
 ```ocaml
@@ -64,7 +64,7 @@ Map.to_alist fewer_phones (* => [("Grace", 1906)] *)
 `Map.set` adds a key, or replaces the value of a key that is there already.
 
 When the new value depends on the old one, use `Map.update`.
-Its function gets the old value as an option, which is `None` if the key is not there yet:
+Its function gets the old value as an [option][concept-options], which is `None` if the key is not there yet:
 
 ```ocaml
 let add_visit visits page =
@@ -82,7 +82,7 @@ let visits = add_visit (add_visit (Map.empty (module String)) "home") "home"
 Map.to_alist visits (* => [("home", 2)] *)
 ```
 
-The accumulator of a fold can be a map, which is a common way to build one.
+The accumulator of a [fold][concept-folds] can be a map, which is a common way to build one.
 
 ### Functions for whole maps
 
@@ -112,3 +112,8 @@ let most = Map.merge_skewed monday tuesday ~combine:(fun ~key:_ a b -> Int.max a
 ```ocaml
 Map.to_alist most (* => [("coffee", 5); ("milk", 1); ("tea", 4)] *)
 ```
+
+[concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples

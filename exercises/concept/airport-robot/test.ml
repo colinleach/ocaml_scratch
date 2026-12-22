@@ -66,6 +66,10 @@ let tests = [
     assert_strings
       ["I can speak Swedish: Hej Astrid!"; "Hej då Astrid!"]
       (meet_and_part (module Swedish) "Astrid"));
+  test "meet and part in German @ task 6" (fun () ->
+    assert_strings
+      ["I can speak German: Hallo Dietrich!"; "Tschüss Dietrich!"]
+      (meet_and_part (module German) "Dietrich"));
 ]
 
 let () =

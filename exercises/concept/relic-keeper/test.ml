@@ -31,6 +31,8 @@ end
 
 module Mirror_keeper = Make_keeper (Mirror)
 
+module Lantern_keeper = Make_keeper (Lantern)
+
 let lantern lit : Lantern.t = { maker = "Sola"; facets = 50; lit }
 
 let chime room volume : Chime.t = { room; volume }
@@ -55,10 +57,15 @@ let tests = [
       (Mirror_keeper.total_draw [("Round", 30); ("Dark", 0); ("Tall", 12)]));
   test "total draw of no mirrors @ task 3" (fun () ->
     assert_int 0 (Mirror_keeper.total_draw []));
+  test "total draw of two lanterns @ task 3" (fun () ->
+    assert_int 101 (Lantern_keeper.total_draw [lantern true; lantern false]));
 
   test "status line of a mirror @ task 4" (fun () ->
     assert_string "Round mirror: 30 sparks"
       (Mirror_keeper.status_line ("Round", 30)));
+  test "status line of a lantern that is dark @ task 4" (fun () ->
+    assert_string "Sola lantern: 1 sparks"
+      (Lantern_keeper.status_line (lantern false)));
 
   test "most draw of three mirrors @ task 5" (fun () ->
     assert_option (Some "Tall mirror")
@@ -73,8 +80,8 @@ let tests = [
     assert_option None (Mirror_keeper.most_draw []));
 
   test "total draw of chimes @ task 6" (fun () ->
-    assert_int 12
-      (Chime_keeper.total_draw [chime "Gate" 25; chime "Hall" 0]));
+    assert_int 21
+      (Chime_keeper.total_draw [chime "Gate" 25; chime "Hall" 90]));
   test "status line of a chime @ task 6" (fun () ->
     assert_string "Hall chime: 14 sparks"
       (Chime_keeper.status_line (chime "Hall" 90)));

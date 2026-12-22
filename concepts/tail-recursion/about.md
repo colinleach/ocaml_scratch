@@ -11,7 +11,7 @@ let rec sum numbers =
 
 OCaml cannot add `first` until `sum rest` has given its result.
 Meanwhile, it has to remember `first`, and where to continue, on the [*stack*][wiki-call-stack].
-For a list of 1000 numbers, 1000 additions are waiting at the deepest point:
+For a [list][concept-lists] of 1000 numbers, 1000 additions are waiting at the deepest point:
 
 ```text
 sum [1; 2; 3]
@@ -138,7 +138,7 @@ The plain version is often easier to read, and just as fast.
 
 The stack is large, too.
 OCaml 5 allows it to grow to about a gigabyte, enough for millions of plain recursive calls.
-Only beyond that does a program stop with the exception `Stack_overflow`.
+Only beyond that does a program stop with the [exception][concept-exceptions] `Stack_overflow`.
 Older books and articles warn of much smaller limits, which came from the operating system.
 
 Tail recursion is a good choice when:
@@ -146,7 +146,7 @@ Tail recursion is a good choice when:
 - the number of steps can be very large, or has no limit, as in a program that waits for requests forever;
 - an accumulator is the natural way to think about the problem, as with `fibonacci`, where the plain version would do the same work over and over.
 
-For a tree, where a function calls itself for each branch, plain recursion is almost always the best choice.
+For a tree, from the [Recursive Variants concept][concept-recursive-variants], where a function calls itself for each branch, plain recursion is almost always the best choice.
 
 The functions in `List` take care of long lists themselves, so you do not have to think about this when you use them.
 
@@ -182,6 +182,9 @@ increment_all [1; 2; 3] (* => [2; 3; 4] *)
 The compiler then handles the last `::` in a special way, so that the plain version does not use the stack.
 See [the manual][ref-manual-tail-mod-cons] for the details.
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-recursive-variants]: https://exercism.org/tracks/ocaml/concepts/recursive-variants
 [ref-manual-tail-mod-cons]: https://ocaml.org/manual/5.5/tail_mod_cons.html
 [wiki-call-stack]: https://en.wikipedia.org/wiki/Call_stack
 [wiki-fibonacci]: https://en.wikipedia.org/wiki/Fibonacci_sequence

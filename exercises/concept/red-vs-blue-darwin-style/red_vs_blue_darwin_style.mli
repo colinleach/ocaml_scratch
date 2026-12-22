@@ -32,6 +32,7 @@ val leader : Red.t -> Blue.t -> string option
     one. *)
 
 module Purple : sig
+  (* The same type as [Blue.t], with its fields visible here too. *)
   type t = Blue.t = { battery : int; distance : int; speed : int }
 
   val make : unit -> t

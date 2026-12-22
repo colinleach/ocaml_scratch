@@ -21,7 +21,7 @@ let total_cards collections =
   Set.length (Set.union_list (module String) collections)
 
 let split_shiny_cards collection =
-  let shiny, others =
+  let (shiny, others) =
     Set.partition_tf collection ~f:(String.is_prefix ~prefix:"Shiny ")
   in
   (Set.to_list shiny, Set.to_list others)

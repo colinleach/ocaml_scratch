@@ -84,9 +84,11 @@ let spell_out character =
 String.concat_map "salt&pepper#1" ~f:spell_out (* => "salt and pepper1" *)
 ```
 
-You can also turn a string into a list of characters, and back again:
+You can also turn a string into a [list][concept-lists] of characters, and back again:
 
 ```ocaml
 String.to_list "abc" (* => ['a'; 'b'; 'c'] *)
 String.of_char_list ['a'; 'b'; 'c'] (* => "abc" *)
 ```
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists

@@ -90,3 +90,23 @@ It takes a stack, and returns the sum of all its cards.
 ```ocaml
 stack_total [|1; 2; 4; 1|] (* => 8 *)
 ```
+
+## 8. Swap two cards by their values
+
+For her last trick, Elyse asks the audience to name two cards, and makes them change places.
+
+Define the function `swap_cards`, of type `int array -> int -> int -> bool`.
+It takes a stack and two cards.
+If both cards are in the stack, it changes the stack, exchanges the two, and returns `true`.
+If a card is there more than once, the one at the lowest position counts.
+If one of the cards is not there, the stack stays as it is, and the result is `false`.
+
+```ocaml
+let magic_stack = [|5; 9; 7; 1|]
+```
+
+```ocaml
+swap_cards magic_stack 9 1 (* => true *)
+magic_stack (* => [|5; 1; 7; 9|] *)
+swap_cards magic_stack 9 10 (* => false *)
+```

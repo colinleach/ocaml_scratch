@@ -22,6 +22,7 @@
 ## 4. Try a move
 
 - Three of the rules return a result, and one returns a game, which makes a difference for the `let`.
+- If the compiler says that `try_move` does not match the interface, look at which kind of `let` you used for the capture rule.
 - The last step cannot fail, but the function has to return a result.
 
 ## 5. Play a move

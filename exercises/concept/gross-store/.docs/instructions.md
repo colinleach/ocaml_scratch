@@ -99,7 +99,7 @@ get_quantity other_bill "onion" (* => 0 *)
 
 Define the function `print_bill`, of type `table -> string list`.
 It takes a bill, and returns a line for each item, with its name and the number of pieces.
-The lines are in alphabetical order.
+The lines are in the alphabetical order of the items.
 
 ```ocaml
 print_bill other_bill (* => ["carrot: 12"; "grape: 3"] *)

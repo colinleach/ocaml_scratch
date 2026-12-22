@@ -1,7 +1,7 @@
 # About
 
 In OCaml, a function is a value, like a number or a string.
-It can have a name, be stored in a list, be given to another function, and be the result of one.
+It can have a name, be stored in a [list][concept-lists], be given to another function, and be the result of one.
 
 A *higher-order function* is one that takes a function as an argument, or returns one.
 
@@ -95,7 +95,7 @@ For the empty list, `List.for_all` returns `true`, whatever the function is, sin
 ### More of them
 
 `List.filter_map` does two things in one step.
-Its function returns an option: `Some` for a new element, and `None` to leave the element out:
+Its function returns an [option][concept-options]: `Some` for a new element, and `None` to leave the element out:
 
 ```ocaml
 List.filter_map ["3"; "x"; "5"] ~f:Int.of_string_opt (* => [3; 5] *)
@@ -168,5 +168,7 @@ Recursion is still the way for anything that does not fit, such as looking at tw
 
 [concept-currying]: https://exercism.org/tracks/ocaml/concepts/currying
 [concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
 [concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
 [ref-base-list]: https://ocaml.org/p/base/latest/doc/base/Base/List/index.html

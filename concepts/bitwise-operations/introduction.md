@@ -32,10 +32,20 @@ They are words, but they go between two values, like `+`:
 
 In binary, the results are `0b1000`, `0b1110` and `0b0110`.
 
-`lnot` is a function with one parameter, which turns over every bit of a number, from 0 to 1 or from 1 to 0.
+`lnot` is a function with one parameter, which turns over every bit of a number, from 0 to 1 or from 1 to 0:
+
+```ocaml
+lnot 5 (* => -6 *)
+```
+
+The result is negative because the leftmost bit, which shows the sign, is turned over too.
 
 A number that is used to choose some bits of another is called a *mask*.
-For example, `value land 0b1111` keeps the four rightmost bits of `value`, and clears the rest to 0.
+For example, `value land 0b1111` keeps the four rightmost bits of `value`, and clears the rest to 0:
+
+```ocaml
+0b110101 land 0b1111 (* => 5 *)
+```
 
 ## Shifting bits
 
@@ -50,7 +60,11 @@ For example, `value land 0b1111` keeps the four rightmost bits of `value`, and c
 
 In binary, the results are `0b1100` and `0b0011`.
 
-Bits are counted from the right, starting at 0, so `1 lsl n` has a single 1, at position `n`.
+Bits are counted from the right, starting at 0, so `1 lsl n` has a single 1, at position `n`:
+
+```ocaml
+1 lsl 3 (* => 8 *)
+```
 
 ## Order
 

@@ -16,7 +16,9 @@ let term k =
   Float.of_int (factorial k) /. Float.of_int (double_factorial ((2 * k) + 1))
 
 let pipers_pi limit =
-  let rec loop sum k = if k > limit then sum else loop (sum +. term k) (k + 1) in
+  let rec loop sum k =
+    if k > limit then sum else loop (sum +. term k) (k + 1)
+  in
   2. *. loop 0. 0
 
 let approximations limit =

@@ -8,7 +8,7 @@ So does the function that called it, and the one that called that, until one of 
 If none does, the program stops with a message:
 
 ```text
-Exception: Division_by_zero.
+Fatal error: exception Division_by_zero
 ```
 
 ## Raising an exception
@@ -42,20 +42,20 @@ That is why `letter_grade` can have a string in one branch, and `invalid_arg` in
 ## Exceptions of your own
 
 `exception` defines a new one.
-It looks like a constructor of a variant, and can hold data in the same way:
+It looks like a constructor of a [variant][concept-variants], and can hold data in the same way:
 
 ```ocaml
 exception Empty_cart
 exception Not_enough_money of int
 
-let pay ~wallet ~price =
+let pay wallet price =
   if price = 0 then raise Empty_cart
   else if wallet < price then raise (Not_enough_money (price - wallet))
   else wallet - price
 ```
 
 ```ocaml
-pay ~wallet:20 ~price:15 (* => 5 *)
+pay 20 15 (* => 5 *)
 ```
 
 An exception of your own is better than `Failure` if somebody may want to handle it, since it cannot be mistaken for another.
@@ -65,15 +65,15 @@ An exception of your own is better than `Failure` if somebody may want to handle
 `try ... with` calculates a value, and has cases for the exceptions that may come up:
 
 ```ocaml
-let pay_or_explain ~wallet ~price =
-  try "You have " ^ Int.to_string (pay ~wallet ~price) ^ " left" with
+let pay_or_explain wallet price =
+  try "You have " ^ Int.to_string (pay wallet price) ^ " left" with
   | Empty_cart -> "There is nothing to pay"
   | Not_enough_money missing -> "You need " ^ Int.to_string missing ^ " more"
 ```
 
 ```ocaml
-pay_or_explain ~wallet:20 ~price:15 (* => "You have 5 left" *)
-pay_or_explain ~wallet:20 ~price:25 (* => "You need 5 more" *)
+pay_or_explain 20 15 (* => "You have 5 left" *)
+pay_or_explain 20 25 (* => "You need 5 more" *)
 ```
 
 If there is no exception, the result is the value between `try` and `with`.
@@ -114,7 +114,7 @@ The difference from `try` is that only exceptions from `a / b` are handled, not 
 
 Division of `float` values does not raise an exception: `Float.(1. / 0.)` is `infinity`.
 
-In `Base`, the functions that raise an exception where another version returns an option have a name that ends in `_exn`, such as `List.hd_exn`.
+In `Base`, the functions that raise an exception where another version returns an [option][concept-options] have a name that ends in `_exn`, such as `List.hd_exn`.
 
 ## Exception, option or result?
 
@@ -153,4 +153,14 @@ It is used for things that have to be closed or put back, such as a file:
 Exn.protect ~f:(fun () -> 10 / 5) ~finally:(fun () -> ()) (* => 2 *)
 ```
 
+Here there is nothing to clean up, so the second function returns `()`, the value that holds no information.
+
+## Exceptions that go on
+
+An exception ends the function that raised it.
+[Effects][concept-effects] are similar, but let the function go on with an answer.
+
+[concept-effects]: https://exercism.org/tracks/ocaml/concepts/effects
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
 [concept-results]: https://exercism.org/tracks/ocaml/concepts/results
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants

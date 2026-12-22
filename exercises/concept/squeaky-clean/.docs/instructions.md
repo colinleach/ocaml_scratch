@@ -34,6 +34,7 @@ It takes a name, and returns it with each capital letter replaced by an undersco
 
 ```ocaml
 camel_to_snake "firstUserName" (* => "first_user_name" *)
+camel_to_snake "UserName" (* => "_user_name" *)
 ```
 
 ## 4. Check if a character is allowed

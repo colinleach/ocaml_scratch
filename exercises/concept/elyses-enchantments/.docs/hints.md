@@ -37,8 +37,16 @@
 - [`Array.fold`][ref-base-array-fold] works like the fold for lists, from the [Folds concept][concept-folds].
 - What is the total before the first card?
 
+## 8. Swap two cards by their values
+
+- The function from task 6 finds each of the positions, as an option.
+- You can match both options together, as in the [Tuples concept][concept-tuples].
+- After the swap, `;` can go on to the result, as in the [References concept][concept-references].
+
 [concept-arrays]: https://exercism.org/tracks/ocaml/concepts/arrays
 [concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
+[concept-references]: https://exercism.org/tracks/ocaml/concepts/references
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
 [ref-base-array]: https://ocaml.org/p/base/latest/doc/base/Base/Array/index.html
 [ref-base-array-create]: https://ocaml.org/p/base/latest/doc/base/Base/Array/index.html#val-create
 [ref-base-array-findi]: https://ocaml.org/p/base/latest/doc/base/Base/Array/index.html#val-findi

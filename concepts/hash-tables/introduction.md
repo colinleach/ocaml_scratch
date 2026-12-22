@@ -1,18 +1,19 @@
 # Introduction
 
-A *hash table* finds a value by its key, like a map.
+A *hash table* finds a value by its key, like a [map][concept-maps].
 The difference is that a hash table can be changed.
 
 ## Making a hash table
 
 ```ocaml
-let stock = Hashtbl.create (module String)
+let stock : (string, int) Hashtbl.t = Hashtbl.create (module String)
 let prices = Hashtbl.of_alist_exn (module String) [("apple", 30); ("pear", 45)]
 ```
 
 The first is empty, and the second starts with two keys.
-The ending `_exn` means that the function can raise an exception: here, if a key is in the list twice.
-The type of `prices` is `(string, int) Hashtbl.t`, with the type of the keys first, and then that of the values.
+The ending `_exn` means that the function can raise an exception: here, if a key is in the [list][concept-lists] twice.
+Both have the type `(string, int) Hashtbl.t`, with the type of the keys first, and then that of the values.
+For the empty one, the type is written out, because there is no value yet that shows it.
 
 ## Looking things up
 
@@ -45,7 +46,7 @@ Hashtbl.find stock "apple"
 A function gets the table itself, not a copy, so everybody who has the table sees the change.
 
 When the new value depends on the old one, use `Hashtbl.update`.
-As for maps, its function gets an option, which is `None` if the key is not there:
+As for [maps][concept-maps], its function gets an [option][concept-options], which is `None` if the key is not there:
 
 ```ocaml
 let count_visit visits page =
@@ -68,5 +69,9 @@ Hashtbl.find visits "home"
 
 ## Map or hash table?
 
-A map is the better choice most of the time, since nothing changes behind your back.
+A [map][concept-maps] is the better choice most of the time, since nothing changes behind your back.
 Use a hash table when a large collection changes all the time, and only the latest state matters.
+
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-maps]: https://exercism.org/tracks/ocaml/concepts/maps
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options

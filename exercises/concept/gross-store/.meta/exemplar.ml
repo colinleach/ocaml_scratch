@@ -24,7 +24,7 @@ let add_item bill item unit_name =
     true
 
 let remove_item bill item unit_name =
-  match (Hashtbl.find bill item, Hashtbl.find units unit_name) with
+  match Hashtbl.find bill item, Hashtbl.find units unit_name with
   | Some quantity, Some pieces when quantity > pieces ->
     Hashtbl.set bill ~key:item ~data:(quantity - pieces);
     true
@@ -36,8 +36,7 @@ let remove_item bill item unit_name =
 let get_quantity bill item = Option.value (Hashtbl.find bill item) ~default:0
 
 let print_bill bill =
-  let lines =
-    List.map (Hashtbl.to_alist bill) ~f:(fun (item, quantity) ->
-      item ^ ": " ^ Int.to_string quantity)
-  in
-  List.sort lines ~compare:String.compare
+  let compare_items (item1, _) (item2, _) = String.compare item1 item2 in
+  let items = List.sort (Hashtbl.to_alist bill) ~compare:compare_items in
+  List.map items ~f:(fun (item, quantity) ->
+    item ^ ": " ^ Int.to_string quantity)

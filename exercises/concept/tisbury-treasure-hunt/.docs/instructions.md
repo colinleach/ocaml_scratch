@@ -74,7 +74,7 @@ compare_entries spyglass docks (* => false *)
 
 ## 4. Combine two entries
 
-Define the function `combine_entries`.
+Define the function `combine_entries`, of type `string * string -> string * (string * string) * string -> string * string * string * string`.
 It takes an entry from Azara's list and an entry from Rui's list.
 If they have the same coordinate, it returns a single tuple of four strings:
 

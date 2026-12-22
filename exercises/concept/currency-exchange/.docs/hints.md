@@ -29,7 +29,7 @@
 
 - The leftover is the amount minus the value of the whole bills.
 - Your functions from tasks 3 and 4 can find that value, which then has to be [converted][ref-base-float-of-int].
-- `%` works only on `int` values, so it does not help here.
+- `%` by itself works only on `int` values, so use the whole bills instead.
 
 ## 6. Calculate the value after exchange
 

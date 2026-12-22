@@ -14,6 +14,8 @@ let assert_int = assert_equal ~printer:string_of_int
 
 let assert_bool = assert_equal ~printer:string_of_bool
 
+(* A number that starts with 0x is written in base 16, where each digit stands
+   for four bits. *)
 let tests = [
   test "shift back by two places @ task 1" (fun () ->
     assert_int 0b0010 (shift_back 0b1001 2));

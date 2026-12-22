@@ -28,7 +28,8 @@ The `|` before the first case is optional, but usual.
 - every case must have a result of the same type.
 
 The cases are tried from the top.
-Only the first one that fits is used, and there is no falling through to the next, as in a `switch` in C, Java or JavaScript.
+Only the first one that fits is used.
+Unlike a `switch` in C, Java or JavaScript, a case never falls through to the next.
 
 Patterns can compare strings directly, without `String.equal`:
 
@@ -116,7 +117,7 @@ If a `match` has nothing but guards, an `if` with `else if` is usually clearer.
 
 ## Every case must be covered
 
-If no pattern fits, the program raises an exception, `Match_failure`.
+If no pattern fits, the program raises an [exception][concept-exceptions], `Match_failure`.
 The compiler checks for this, and warns when some value has no case:
 
 ```text
@@ -198,6 +199,7 @@ Each kind of data in OCaml has its own: see the concepts about [options][concept
 Ranges, such as `'a' .. 'z'`, work only on characters, from the [Chars concept][concept-chars].
 
 [concept-chars]: https://exercism.org/tracks/ocaml/concepts/chars
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
 [concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-options]: https://exercism.org/tracks/ocaml/concepts/options
 [concept-records]: https://exercism.org/tracks/ocaml/concepts/records

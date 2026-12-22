@@ -23,6 +23,7 @@ Teach the `mutable-fields` concept: records whose fields can change.
 ## Prerequisites
 
 - `references`: `unit`, `;`, `begin ... end`, and sharing a value that changes.
+- `records`: defining a record and reading its fields.
 
 ## Notes for maintainers
 

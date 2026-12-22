@@ -55,7 +55,7 @@ The default value is not part of the type, so mention it in the documentation of
 
 ## When is an argument left out?
 
-OCaml functions can be partially applied, so there has to be a moment when OCaml decides that an optional argument will not come any more.
+OCaml functions can be partially applied, as the [Currying concept][concept-currying] explains, so there has to be a moment when OCaml decides that an optional argument will not come any more.
 This happens when the function gets the next *positional* argument, that is, one without a label.
 
 In `full_name "Ada Lovelace"`, the name comes after `?title` in the definition, so once it is given, `title` is `None`.
@@ -135,4 +135,5 @@ Optional arguments are convenient, but every one of them can be forgotten withou
 
 They are also a way to extend a function that is already in use, since the old calls keep working.
 
+[concept-currying]: https://exercism.org/tracks/ocaml/concepts/currying
 [concept-options]: https://exercism.org/tracks/ocaml/concepts/options

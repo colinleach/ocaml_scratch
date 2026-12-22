@@ -25,13 +25,21 @@ end
 module Lantern : sig
   type t = { maker : string; facets : int; lit : bool }
 
-  include Relic with type t := t
+  val label : t -> string
+  (** [label lantern] is the text on the label of this lantern. *)
+
+  val draw : t -> int
+  (** [draw lantern] is how many sparks this lantern draws now. *)
 end
 
 module Chime : sig
   type t = { room : string; volume : int }
 
-  include Relic with type t := t
+  val label : t -> string
+  (** [label chime] is the text on the label of this chime. *)
+
+  val draw : t -> int
+  (** [draw chime] is how many sparks this chime draws now. *)
 end
 
 module Make_keeper (R : Relic) : Keeper with type relic = R.t

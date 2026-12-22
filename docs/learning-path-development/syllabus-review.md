@@ -455,4 +455,24 @@ They are done, so the text above describes the syllabus as it was before.
 3. **The explanations under theme 2**, and from theme 3 the note on error messages in Basics, with the quotes in `basics` and `numbers`.
    Strings with several lines are explained in String Formatting and in the hints of `high-school-sweetheart`, instead of in Pipelines.
 
-Everything else is still open: themes 4 to 8, the rest of theme 3 (the exceptions quoted in `exceptions` and `arrays`), the other Suggestions and Nits, and the steps before a launch.
+The same day, the user chose to apply the remaining Suggestions and Nits as well, and these are done too.
+The choices made on the way:
+
+- **`pizza-slices`**: `rounded_size` is now task 1, and the other two tasks moved down.
+  `"nan"` is not mentioned to students; `design.md` explains it.
+- **`elyses-enchantments`** has a new task 8, `swap_cards`, which combines finding a card with changing the stack.
+- **Prerequisites**: `references` now needs `options` and `tuples`, and no longer `records`, so `mutable-fields` needs `records` itself.
+- **`blorkemon-cards`**: the test card with power 12 is now called Caterwaul.
+- **`as`** is now in the Pattern Matching introduction, since two exemplars use it.
+- **`gadts`**: the constructors are now `Number` and `Truth`.
+- **Links**: the first mention of another concept in each file is linked, and in introductions only if it is up the chain.
+  Later mentions in the same file often are not.
+
+Not applied:
+
+- `records` still needs `lists`.
+  The suggestion was optional, and the learning path opens up earlier only a little.
+- The message in *about* 52 of `currying` already is what `make` shows.
+- `airport-robot` is still easy for its place: the review suggested no change.
+
+Still open are the steps before a launch, and the practice exercises, under **Structure and readiness**.

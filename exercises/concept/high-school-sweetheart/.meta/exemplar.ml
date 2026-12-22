@@ -1,7 +1,7 @@
 open Base
 
 let first_letter name =
-  name |> String.strip |> fun stripped -> String.prefix stripped 1
+  name |> String.strip |> (fun stripped -> String.prefix stripped 1)
 
 let initial name =
   name |> first_letter |> String.uppercase |> Printf.sprintf "%s."

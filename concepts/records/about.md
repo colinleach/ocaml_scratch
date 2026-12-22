@@ -8,7 +8,7 @@ type book = { title : string; author : string; pages : int }
 ```
 
 A record type lists its *fields*, each with a name and a type.
-Unlike a tuple, a record needs a type definition before you can use it.
+Unlike a [tuple][concept-tuples], a record needs a type definition before you can use it.
 
 ## Making a record
 
@@ -18,7 +18,7 @@ Give a value for every field, with `=` this time, not `:`:
 let emma = { title = "Emma"; author = "Jane Austen"; pages = 474 }
 ```
 
-There are semicolons between the fields, as in a list.
+There are semicolons between the fields, as in a [list][concept-lists].
 The order of the fields does not matter.
 
 OCaml works out from the names of the fields that `emma` is a `book`.
@@ -171,9 +171,9 @@ Making a record is seldom a problem, since the other fields show which type it i
 
 ## Records, tuples and variants
 
-- A tuple is good for two or three values, used close to where they are made.
+- A [tuple][concept-tuples] is good for two or three values, used close to where they are made.
 - A record is better when there are more, when some have the same type, or when they are used all over a program.
-- A variant is for a value that is *one of* several things; a record holds *all* of them.
+- A variant, from the [Variants concept][concept-variants], is for a value that is *one of* several things; a record holds *all* of them.
 
 They work well together.
 A field can hold a variant, and a constructor can hold a record, which may be written right in the definition:
@@ -194,4 +194,7 @@ area (Rectangle { width = 2.; height = 3. }) (* => 6. *)
 ```
 
 [concept-comparison]: https://exercism.org/tracks/ocaml/concepts/comparison
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-mutable-fields]: https://exercism.org/tracks/ocaml/concepts/mutable-fields
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants

@@ -65,6 +65,8 @@ let tests = [
     assert_option (Some 14) (days_to_reach two_weeks 34));
   test "a goal that was not reached @ task 4" (fun () ->
     assert_option None (days_to_reach two_weeks 35));
+  test "a goal without any days @ task 4" (fun () ->
+    assert_option None (days_to_reach [||] 1));
 
   test "last day without birds @ task 5" (fun () ->
     assert_option (Some 10) (last_day_without_birds two_weeks));
@@ -74,6 +76,8 @@ let tests = [
     assert_option (Some 2) (last_day_without_birds [|0; 3; 0|]));
   test "birds on every day @ task 5" (fun () ->
     assert_option None (last_day_without_birds [|1; 3; 1|]));
+  test "last day without birds when there are no days @ task 5" (fun () ->
+    assert_option None (last_day_without_birds [||]));
 ]
 
 let () =

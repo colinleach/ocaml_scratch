@@ -60,7 +60,7 @@ The type of `double_area` is `< area : int; .. > -> int`.
 The two dots mean "and maybe more methods".
 This is similar to "duck typing" in Python, but the compiler checks it.
 
-A list needs elements of one type, so objects with different methods do not fit at once.
+A [list][concept-lists] needs elements of one type, so objects with different methods do not fit at once.
 A *coercion* with `:>` hides the methods that are too many:
 
 ```ocaml
@@ -121,7 +121,7 @@ bonus_account#describe
 ```
 
 If a method of the old class calls another one through `self`, it gets the new version.
-This is called *late binding*, and is the main difference from `include` for modules, where old functions go on using the old ones.
+This is called *late binding*, and is an important difference from `include` for modules, where old functions go on using the old ones.
 
 ## Why they are rare
 
@@ -141,6 +141,7 @@ Objects are a good choice when many kinds of things share a lot of behavior, and
 Libraries for graphical user interfaces are the best known example.
 
 [concept-abstract-types]: https://exercism.org/tracks/ocaml/concepts/abstract-types
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-module-types]: https://exercism.org/tracks/ocaml/concepts/module-types
 [concept-modules]: https://exercism.org/tracks/ocaml/concepts/modules
 [concept-mutable-fields]: https://exercism.org/tracks/ocaml/concepts/mutable-fields

@@ -1,6 +1,6 @@
 # About
 
-A *sequence* gives its elements one after the other, like a list.
+A *sequence* gives its elements one after the other, like a [list][concept-lists].
 But they are calculated only when somebody asks for them, which is called *lazy evaluation*.
 So a sequence can be infinite, as long as you use only a part of it.
 
@@ -32,7 +32,7 @@ Sequence.to_list (countdown 4) (* => [4; 3; 2; 1] *)
 ```
 
 The state does not have to be the element.
-When the next element depends on more than the last one, the state can be a tuple:
+When the next element depends on more than the last one, the state can be a [tuple][concept-tuples]:
 
 ```ocaml
 let triangular_numbers =
@@ -96,7 +96,7 @@ Sequence.find powers_of_two ~f:(fun n -> n > 1000) (* => Some 1024 *)
 ```
 
 Positions are counted from 0.
-`Sequence.nth` returns an option, because the sequence may be too short, and `Sequence.nth_exn` raises an exception in that case.
+`Sequence.nth` returns an [option][concept-options], because the sequence may be too short, and `Sequence.nth_exn` raises an [exception][concept-exceptions] in that case.
 
 ## Beware of infinity
 
@@ -145,4 +145,8 @@ A sequence is useful:
 
 The standard library has its own version, [`Seq`][ref-stdlib-seq], which works in a similar way.
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
 [ref-stdlib-seq]: https://ocaml.org/manual/5.5/api/Seq.html

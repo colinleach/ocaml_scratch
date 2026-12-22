@@ -32,8 +32,7 @@ An `int option` is not an `int`, and cannot be used as one:
 ```text
 1 | Some 3 + 1
     ^^^^^^
-Error: This constructor has type 'a option
-       but an expression was expected of type Base.Int.t = int
+Error: This expression should not be a constructor, the expected type is int
 ```
 
 This is the point of options.
@@ -139,7 +138,7 @@ A few more:
 
 ## Functions that raise an exception
 
-`Option.value_exn` gives the content, and raises an exception for `None`:
+`Option.value_exn` gives the content, and raises an [exception][concept-exceptions] for `None`:
 
 ```ocaml
 Option.value_exn (Some 3) (* => 3 *)
@@ -169,6 +168,7 @@ String.chop_prefix "Dr Jones" ~prefix:"Mr " (* => None *)
 When the reason matters, use a result, from the [Results concept][concept-results].
 
 [concept-binding-operators]: https://exercism.org/tracks/ocaml/concepts/binding-operators
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
 [concept-results]: https://exercism.org/tracks/ocaml/concepts/results
 [concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
 [ref-base-option]: https://ocaml.org/p/base/latest/doc/base/Base/Option/index.html

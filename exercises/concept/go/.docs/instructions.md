@@ -63,25 +63,54 @@ It takes a game and two rules.
 It applies the first rule to the game, and the second rule to the game that the first one returns.
 If a rule is broken, the result is its error, and no other rule is applied.
 
+The examples from here on use this game, and these simple rules:
+
+```ocaml
+let start =
+  { white_captured_stones = 0; black_captured_stones = 0; player = Black; error = "" }
+
+let pass game = Ok game
+let break_ko _ = Error "ko"
+let capture game = { game with black_captured_stones = 1 }
+```
+
+```ocaml
+apply_two_rules start pass break_ko (* => Error "ko" *)
+```
+
 ## 3. Change the player
 
 Define the function `change_player`, of type `game -> game`.
 It takes a game, and returns it with the other player: Black after White, and White after Black.
 
+```ocaml
+(change_player start).player (* => White *)
+```
+
 ## 4. Try a move
 
-Define the function `try_move`.
+Define the function `try_move`, of type `game -> rule -> (game -> game) -> rule -> rule -> (game, string) Result.t`.
 It takes a game, and then the four rules, in the order of the list above.
 It applies the rules in that order, each to the game that the one before returned.
 
 - If no rule is broken, the result is `Ok` with the game after all the rules, and with the other player.
 - Otherwise, the result is the error of the first broken rule.
 
+```ocaml
+try_move start pass capture pass break_ko (* => Error "ko" *)
+```
+
 ## 5. Play a move
 
-Define the function `play`, which takes the same arguments as `try_move`, but returns a game:
+Define the function `play`, of type `game -> rule -> (game -> game) -> rule -> rule -> game`.
+It takes the same arguments as `try_move`, but returns a game:
 
 - If no rule is broken, it is the game after the move, as in task 4.
 - Otherwise, it is the *original* game, with the message in the field `error`.
+
+```ocaml
+(play start pass capture pass pass).player (* => White *)
+(play start pass capture pass break_ko).error (* => "ko" *)
+```
 
 [wiki-go]: https://en.wikipedia.org/wiki/Go_(game)

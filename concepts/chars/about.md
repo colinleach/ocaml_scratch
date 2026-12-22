@@ -102,7 +102,7 @@ A string is a sequence of characters.
 "hello".[1] (* => 'e' *)
 ```
 
-If there is no such position, it raises the exception `Invalid_argument`.
+If there is no such position, it raises the [exception][concept-exceptions] `Invalid_argument`.
 
 Strings cannot be changed.
 To get another string, use a [higher-order function][concept-higher-order-functions] from the module `String`.
@@ -114,7 +114,7 @@ They are like those for lists, but the function gets a character:
 | `String.filter "a1b2" ~f:Char.is_alpha`                    | `"ab"`      |
 | `String.exists "a1b2" ~f:Char.is_digit`                    | `true`      |
 | `String.for_all "a1b2" ~f:Char.is_digit`                   | `false`     |
-| `String.count "banana" ~f:(Char.equal 'a')`                | `3`         |
+| `String.count "a1b2" ~f:Char.is_digit`                     | `2`         |
 
 `String.map` replaces each character with exactly one other.
 When the replacement can be longer or shorter, use `String.concat_map`, whose function returns a string:
@@ -131,7 +131,7 @@ let spell_out character =
 String.concat_map "salt&pepper#1" ~f:spell_out (* => "salt and pepper1" *)
 ```
 
-For anything else, turn the string into a list, and back again:
+For anything else, turn the string into a [list][concept-lists], and back again:
 
 ```ocaml
 String.to_list "abc" (* => ['a'; 'b'; 'c'] *)
@@ -159,7 +159,9 @@ For example, `String.uppercase` changes the letters from `a` to `z`, and nothing
 
 Recent versions of `Base` have a module `String.Utf8`, and there are libraries for more demanding work with [Unicode][wiki-unicode] text.
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
 [concept-higher-order-functions]: https://exercism.org/tracks/ocaml/concepts/higher-order-functions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [ref-base-char]: https://ocaml.org/p/base/latest/doc/base/Base/Char/index.html
 [wiki-ascii]: https://en.wikipedia.org/wiki/ASCII
 [wiki-unicode]: https://en.wikipedia.org/wiki/Unicode

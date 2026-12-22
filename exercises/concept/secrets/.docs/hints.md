@@ -8,7 +8,7 @@
 
 ## 1. Shift back the bits
 
-- There are two shifts to the right, and only one of them always brings in zeros.
+- The concept describes a shift in each direction: choose the one that moves the bits to the right.
 
 ## 2. Set some bits
 

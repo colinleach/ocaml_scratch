@@ -29,6 +29,8 @@ Each type has its own operators, and those for `float` end in a point:
 | power          | `**`  | `**.`   |
 | remainder      | `%`   |         |
 
+The `%` of `float` values has no operator like `+.`, but `Float.(7.5 % 2.)` calculates it.
+
 ```ocaml
 7 * 2 (* => 14 *)
 7.5 *. 2. (* => 15. *)
@@ -124,12 +126,12 @@ Float.of_int (7 / 2) (* => 3. *)
 
 These functions give a `float` with no fractional part:
 
-| Function                  | Rounds                         | `2.5` | `-2.5` |
-| ------------------------- | ------------------------------ | ----- | ------ |
-| `Float.round_down`        | towards negative infinity      | `2.`  | `-3.`  |
-| `Float.round_up`          | towards positive infinity      | `3.`  | `-2.`  |
-| `Float.round_towards_zero` | towards zero                  | `2.`  | `-2.`  |
-| `Float.round_nearest`     | to the nearest, halves upwards | `3.`  | `-2.`  |
+| Function                   | Rounds                         | `2.5` | `-2.5` |
+| -------------------------- | ------------------------------ | ----- | ------ |
+| `Float.round_down`         | towards negative infinity      | `2.`  | `-3.`  |
+| `Float.round_up`           | towards positive infinity      | `3.`  | `-2.`  |
+| `Float.round_towards_zero` | towards zero                   | `2.`  | `-2.`  |
+| `Float.round_nearest`      | to the nearest, halves upwards | `3.`  | `-2.`  |
 
 Follow one with `Int.of_float` to get an `int`:
 

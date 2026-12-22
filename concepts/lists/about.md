@@ -10,7 +10,7 @@ let nothing = []
 ```
 
 The values, or *elements*, go between square brackets, with **semicolons** between them.
-Commas are for tuples, so `[2, 3]` is a list with a single element, the tuple `(2, 3)`.
+Commas are for tuples, so `[2, 3]` is a list with a single element, the [tuple][concept-tuples] `(2, 3)`.
 The compiler does not complain about it where you write it, but only where you use it.
 
 ## Types
@@ -21,8 +21,8 @@ All elements must have the same type:
 ```text
 1 | [1; "a"]
         ^^^
-Error: This constant has type string but an expression was expected of type
-         int
+Error: This constant has type string/2 but an expression was expected of type
+         int/2
 ```
 
 To mix several kinds of value, define a [variant][concept-variants] for them.
@@ -91,13 +91,13 @@ When you need to jump to any position, use an array, from the [Arrays concept][c
 
 Patterns for lists look like the lists themselves:
 
-| Pattern         | Matches                                                   |
-| --------------- | --------------------------------------------------------- |
-| `[]`            | the empty list                                            |
-| `[x]`           | a list with exactly one element                           |
-| `[x; y]`        | a list with exactly two elements                          |
-| `x :: rest`     | a list with at least one element                          |
-| `x :: y :: rest` | a list with at least two elements                        |
+| Pattern          | Matches                                                   |
+| ---------------- | --------------------------------------------------------- |
+| `[]`             | the empty list                                            |
+| `[x]`            | a list with exactly one element                           |
+| `[x; y]`         | a list with exactly two elements                          |
+| `x :: rest`      | a list with at least one element                          |
+| `x :: y :: rest` | a list with at least two elements                         |
 
 ```ocaml
 let describe names =
@@ -118,10 +118,11 @@ describe ["Ada"; "Grace"; "Barbara"] (* => "Ada and others" *)
 The parts can be patterns too, so `0 :: _` is a list that starts with 0, and `[_; "b"]` is a list of two strings, the second of which is `"b"`.
 
 As always, the compiler warns when a list has no case.
-It shows an example, here of a list with two or more elements:
+It shows an example.
+Without its last two cases, `describe` has none for a list with two or more elements:
 
 ```text
-Here is an example of a case that is not matched: x::_::_
+Here is an example of a case that is not matched: name::_::_
 ```
 
 A pattern can look only at a fixed number of elements at the front.
@@ -157,7 +158,7 @@ List.hd (List.drop [5; 6; 7] 3) (* => None *)
 `hd` is short for head, and `tl` for tail.
 Positions are counted from 0.
 
-There are also `List.hd_exn` and others, which raise an exception, but a `match` is nearly always better.
+There are also `List.hd_exn` and others, which raise an [exception][concept-exceptions], but a `match` is nearly always better.
 
 ### Finding and comparing
 
@@ -188,9 +189,11 @@ Many more functions apply another function to every element.
 See the concepts about [higher-order functions][concept-higher-order-functions] and [folds][concept-folds].
 
 [concept-arrays]: https://exercism.org/tracks/ocaml/concepts/arrays
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
 [concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
 [concept-higher-order-functions]: https://exercism.org/tracks/ocaml/concepts/higher-order-functions
 [concept-recursion]: https://exercism.org/tracks/ocaml/concepts/recursion
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
 [concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants
 [ref-base-list]: https://ocaml.org/p/base/latest/doc/base/Base/List/index.html
 [wiki-linked-list]: https://en.wikipedia.org/wiki/Linked_list

@@ -51,7 +51,7 @@ double_shape [(0, 0); (4, 0); (0, 3)] (* => [(0, 0); (8, 0); (0, 6)] *)
 
 ## 4. Combine two transformations
 
-Define the function `combine`.
+Define the function `combine`, of type `(int * int -> int * int) -> (int * int -> int * int) -> int * int -> int * int`.
 It takes two transformations, and returns a transformation that applies the first to a point, and then the second to the result:
 
 ```ocaml
@@ -70,7 +70,7 @@ The canvas runs from 0 to its width along `x`, and from 0 to its height along `y
 The edges belong to it.
 A transformation should never move a point off the canvas.
 
-Define the function `keep_on_canvas`.
+Define the function `keep_on_canvas`, of type `int -> int -> (int * int -> int * int) -> int * int -> int * int`.
 It takes the width of the canvas, its height, and a transformation, in this order.
 It returns a new transformation, which applies the old one to a point.
 If the result is on the canvas, it returns the result, and otherwise the point it was given.

@@ -18,7 +18,7 @@ let letter_grade score =
 It can stand where a value of any type is expected, since it never returns one.
 
 You can also define exceptions of your own.
-They look like the constructors of a variant, and can hold data in the same way.
+They look like the constructors of a [variant][concept-variants], and can hold data in the same way.
 `raise` raises them:
 
 ```ocaml
@@ -77,5 +77,9 @@ divide 7 0 (* => Error "division by zero" *)
 
 The type of a function does not say which exceptions it can raise, so the compiler cannot remind the caller to handle them.
 
-- Use an option or a result for something that is to be expected, such as wrong input by a user.
+- Use an [option][concept-options] or a [result][concept-results] for something that is to be expected, such as wrong input by a user.
 - Use an exception for a mistake in the program, such as an argument that should never have been passed.
+
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-results]: https://exercism.org/tracks/ocaml/concepts/results
+[concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants

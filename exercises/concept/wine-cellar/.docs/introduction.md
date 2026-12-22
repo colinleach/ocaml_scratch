@@ -34,7 +34,7 @@ let children = 3
 ticket_price ~adults ~children (* => 39 *)
 ```
 
-Anything longer than a name or a literal needs parentheses after the label, as in `~adults:(2 + 1)`.
+Anything longer than a name or a simple value needs parentheses after the label, as in `~adults:(2 + 1)`, and so does a negative number.
 
 ### Defining
 
@@ -75,14 +75,11 @@ The labels in the `.ml` file have to be the same as in the `.mli` file, and in t
 A parameter that is a function can have a label too, and is used in the function like any other:
 
 ```ocaml
-let sum_if numbers ~condition =
-  let rec loop total remaining =
-    match remaining with
-    | [] -> total
-    | first :: rest when condition first -> loop (total + first) rest
-    | _ :: rest -> loop total rest
-  in
-  loop 0 numbers
+let rec sum_if numbers ~condition =
+  match numbers with
+  | [] -> 0
+  | first :: rest when condition first -> first + sum_if rest ~condition
+  | _ :: rest -> sum_if rest ~condition
 ```
 
 ```ocaml

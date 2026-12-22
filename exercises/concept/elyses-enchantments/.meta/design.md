@@ -10,6 +10,7 @@ Teach the `arrays` concept: a fixed number of values, which can be replaced.
 - Make an array.
 - Use functions that return a new array, and functions that change the array.
 - Find an element, and add up an array.
+- Combine these operations in one function.
 
 ## Out of scope
 
@@ -29,4 +30,5 @@ Teach the `arrays` concept: a fixed number of values, which can be replaced.
 ## Notes for maintainers
 
 - Adapted from the Scheme version of `julia/elyses-enchantments`, since Julia's tasks insert and remove cards, and an array in OCaml has a fixed length.
+- Task 8 is new, and combines finding with changing, since the other tasks are nearly all one call.
 - Each test that changes a stack makes its own.

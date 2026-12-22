@@ -4,7 +4,7 @@ A *functor* is a function for modules: it takes a module, and makes another one 
 
 ## Defining a functor
 
-Printing a list works in the same way for every type, as soon as you know how to print one element.
+Printing a [list][concept-lists] works in the same way for every type, as soon as you know how to print one element.
 This [module type][concept-module-types] says what is needed:
 
 ```ocaml
@@ -155,7 +155,7 @@ This pattern is common: an inner module `T` has the basic things, and `include` 
 `Base` could have had a functor for maps, and the standard library does: `Map.Make (String)` makes a module for maps with strings as keys.
 In `Base`, you pass `(module String)` to the function that makes a map, which is a *first-class module*.
 
-- A functor is used once, and makes a whole module of functions.
+- A functor is applied once for each type, and makes a whole module of functions.
   It is a good choice when there are many functions, or new types.
 - A function with a first-class module is lighter, and suits a single function.
   The choice of the module can even depend on something that is known only when the program runs.
@@ -173,6 +173,7 @@ If a function needs to know only one or two things about a type, pass functions 
 A functor is worth it when the same few things would have to be passed to many functions.
 
 [concept-abstract-types]: https://exercism.org/tracks/ocaml/concepts/abstract-types
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-maps]: https://exercism.org/tracks/ocaml/concepts/maps
 [concept-module-types]: https://exercism.org/tracks/ocaml/concepts/module-types
 [concept-sets]: https://exercism.org/tracks/ocaml/concepts/sets

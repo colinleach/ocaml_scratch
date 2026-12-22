@@ -39,6 +39,8 @@ It has to be defined first, and its name is written in parentheses, like that of
 let ( let* ) result f = Result.bind result ~f
 ```
 
+`f` is everything after the `in`, as a function of the name on the left of the `=`.
+
 This is called a *binding operator*.
 Now the steps can be written one below the other:
 

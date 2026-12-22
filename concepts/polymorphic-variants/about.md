@@ -92,7 +92,8 @@ This is called a *coercion*, and is always safe: it costs nothing, and cannot fa
   With [ordinary variants][concept-variants], a constructor belongs to one type.
 - Two libraries can use the same constructors, without depending on each other.
 - For an argument with two or three choices, no type definition is needed.
-  For example, `` `Ok `` and `` `Duplicate `` are results of a function in `Base`:
+  For example, `` `Ok `` and `` `Duplicate `` are results of a function in `Base`.
+  `Hashtbl.add`, for a [hash table][concept-hash-tables], reports a key that is already there:
 
 ```ocaml
 let table = Hashtbl.of_alist_exn (module String) [("a", 1)]
@@ -115,4 +116,5 @@ Then mistakes are found early.
 
 So start with an ordinary variant, and use a polymorphic one when you need what only they can do.
 
+[concept-hash-tables]: https://exercism.org/tracks/ocaml/concepts/hash-tables
 [concept-variants]: https://exercism.org/tracks/ocaml/concepts/variants

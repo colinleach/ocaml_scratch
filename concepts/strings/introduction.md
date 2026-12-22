@@ -47,6 +47,7 @@ String.is_suffix "OCaml" ~suffix:"ML" (* => false *)
 ```
 
 The label says what the argument is for.
+Always write it: if you leave it out, the compiler gives a warning.
 
 ## Parts of a string
 
@@ -57,7 +58,8 @@ Positions in a string are counted from 0.
 String.sub "functional" ~pos:4 ~len:3 (* => "tio" *)
 ```
 
-Other functions take characters from the start, or drop them from the start or the end:
+`String.prefix` keeps characters from the start.
+`String.drop_prefix` and `String.drop_suffix` remove them from the start or the end:
 
 ```ocaml
 String.prefix "functional" 3 (* => "fun" *)

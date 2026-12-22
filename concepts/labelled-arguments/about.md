@@ -26,7 +26,7 @@ ticket_price ~children:1 ~adults:3 (* => 41 *)
 ```
 
 If a variable has the same name as the label, `~name` alone is enough.
-This is called *punning*, as with the fields of a record:
+This is called *punning*, as with the fields of a [record][concept-records]:
 
 ```ocaml
 let adults = 2
@@ -94,6 +94,7 @@ When a function is described in an `.mli` file, the labels in the `.ml` file hav
 
 ## Partial application
 
+A function can get only some of its arguments, as the [Currying concept][concept-currying] explains.
 Labelled arguments can be filled in in any order, and the others stay open:
 
 ```ocaml
@@ -106,12 +107,13 @@ price_for_couple ~children:3 (* => 39 *)
 price_with_baby ~adults:1 (* => 12 *)
 ```
 
-This is why functions with labels work so well with `|>`.
+This is why functions with labels work so well with `|>`, from the [Pipelines concept][concept-pipelines].
 
 ## Functions with labels as arguments
 
 A parameter that is a function can have a label too.
-The functions of `Base` use `~f` for it, so that the function can come last, however long it is:
+The functions of `Base` use `~f` for it, so that the function can come last, however long it is.
+`List.fold`, from the [Folds concept][concept-folds], has such a label:
 
 ```ocaml
 let sum_of numbers ~f = List.fold numbers ~init:0 ~f:(fun total n -> total + f n)
@@ -146,4 +148,8 @@ Labels help most when two arguments have the same type, and for a `bool`: `rende
 An argument that the caller may leave out is an *optional argument*.
 See the [Optional Arguments concept][concept-optional-arguments].
 
+[concept-currying]: https://exercism.org/tracks/ocaml/concepts/currying
+[concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
 [concept-optional-arguments]: https://exercism.org/tracks/ocaml/concepts/optional-arguments
+[concept-pipelines]: https://exercism.org/tracks/ocaml/concepts/pipelines
+[concept-records]: https://exercism.org/tracks/ocaml/concepts/records

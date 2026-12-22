@@ -29,7 +29,7 @@ probability () (* => 0.334, for example *)
 | `Random.bool ()`              | `true` or `false`                                   |
 
 - `Random.int n` never returns `n` itself, and `n` must be at least 1.
-- `Random.int_incl` raises an exception if `low` is larger than `high`.
+- `Random.int_incl` raises an [exception][concept-exceptions] if `low` is larger than `high`.
 
 All the values are equally likely.
 But the sum of two dice is not the same as `Random.int_incl 2 12`, since there are more ways to make 7 than to make 12.
@@ -63,8 +63,8 @@ any_color () (* => "green", for example *)
 mixed () (* => ["blue"; "red"; "green"], for example *)
 ```
 
-- `List.random_element_exn` returns one of the elements, and raises an exception if the list is empty.
-- `List.random_element` returns an option, which is `None` for an empty list.
+- `List.random_element_exn` returns one of the elements, and raises an exception if the [list][concept-lists] is empty.
+- `List.random_element` returns an [option][concept-options], which is `None` for an empty list.
 - `List.permute` returns a list with the same elements in a random order.
 
 Calling `List.random_element_exn` twice can return the same element twice.
@@ -93,7 +93,8 @@ let roll_twice seed =
   (first, second)
 ```
 
-`roll_twice 42` always returns the same tuple.
+`;` does the first thing, and then goes on to the next.
+The result is a [tuple][concept-tuples] with both numbers, and `roll_twice 42` always returns the same one.
 
 - If a program does not choose a seed, `Base` uses another one in every run, so the numbers are different each time.
 - With `Random.init 42`, you choose the seed yourself.
@@ -107,9 +108,13 @@ Such programs need a library for cryptography.
 
 ## The order of evaluation
 
-OCaml does not promise to calculate the elements of a tuple from left to right.
+OCaml does not promise to calculate the elements of a [tuple][concept-tuples] from left to right.
 In `(die (), die ())`, the second call may happen first.
 Usually this does not matter for random numbers, but it does if you want the same results with the same seed.
 The `let` expressions in `roll_twice` fix the order.
 
+[concept-exceptions]: https://exercism.org/tracks/ocaml/concepts/exceptions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
+[concept-options]: https://exercism.org/tracks/ocaml/concepts/options
+[concept-tuples]: https://exercism.org/tracks/ocaml/concepts/tuples
 [ref-base-random]: https://ocaml.org/p/base/latest/doc/base/Base/Random/index.html

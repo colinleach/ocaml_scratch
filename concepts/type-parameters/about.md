@@ -44,7 +44,7 @@ A function of type `'a list -> 'a option` knows nothing about the elements, so w
 
 ## Types with a parameter
 
-You know several types with a parameter: `int list`, `string option` and `float array`.
+You know several types with a parameter: `int list` and `string option`.
 The parameter comes before the name.
 `list` alone is not a type, but `int list` is.
 
@@ -52,15 +52,15 @@ You can define your own.
 The parameter goes before the name here too:
 
 ```ocaml
-type 'a labelled = { label : string; content : 'a }
+type 'a tagged = { tag : string; content : 'a }
 ```
 
 ```ocaml
-let age = { label = "age"; content = 42 }
-let colors = { label = "colors"; content = ["red"; "blue"] }
+let age = { tag = "age"; content = 42 }
+let colors = { tag = "colors"; content = ["red"; "blue"] }
 ```
 
-`age` has the type `int labelled`, and `colors` has the type `string list labelled`.
+`age` has the type `int tagged`, and `colors` has the type `string list tagged`.
 
 Variants can have parameters too.
 This is how `option` is defined:
@@ -80,7 +80,7 @@ let choices = [First_one 1; Second_one "two"; Both (3, "three")]
 ```
 
 `choices` has the type `(int, string) choice list`.
-`Result.t` is another example: `(int, string) Result.t` has integers for success, and strings for errors.
+`Result.t`, from the [Results concept][concept-results], is another example: `(int, string) Result.t` has integers for success, and strings for errors.
 
 A type with a parameter can refer to itself, as in the [Recursive Variants concept][concept-recursive-variants]:
 
@@ -100,21 +100,20 @@ size (Node (Leaf, "root", Node (Leaf, "branch", Leaf))) (* => 2 *)
 ## Functions for your own types
 
 ```ocaml
-let change_content labelled f =
-  { label = labelled.label; content = f labelled.content }
+let change_content item f = { tag = item.tag; content = f item.content }
 ```
 
 ```ocaml
 (change_content colors List.length).content (* => 2 *)
 ```
 
-The type is `'a labelled -> ('a -> 'b) -> 'b labelled`: the content can get another type.
+The type is `'a tagged -> ('a -> 'b) -> 'b tagged`: the content can get another type.
 
 A `with` can do this too, but only if it replaces *every* field that has the type `'a`.
 Otherwise some fields would have the old type, and others the new one.
 
 Functions in the standard modules follow the same pattern.
-Compare `List.map`, `Option.map` and `Array.map`:
+Compare `List.map`, `Option.map` and `Array.map`, which is for [arrays][concept-arrays]:
 
 ```text
 'a list -> f:('a -> 'b) -> 'b list
@@ -137,7 +136,7 @@ let count_equal list wanted equal =
 count_equal ["a"; "b"; "a"] "a" String.equal (* => 2 *)
 ```
 
-Its type is `'a list -> 'a -> ('a -> 'a -> bool) -> int`.
+It can be used with the type `'a list -> 'a -> ('a -> 'a -> bool) -> int`.
 Many functions of `Base` do the same, such as `List.mem`, with its argument `~equal`.
 
 ## Writing types yourself
@@ -171,6 +170,7 @@ Sometimes the compiler shows a strange type variable:
 let log = ref []
 ```
 
+`ref` makes a value that can change, as the [References concept][concept-references] explains.
 The type of `log` is `'_weak1 list ref`.
 It does not mean "any type", but "one type, which is not known yet".
 The first use decides:
@@ -180,13 +180,15 @@ log := ["started"]
 ```
 
 From now on, the type is `string list ref`.
-If this were not so, you could put a string into the list, and take it out as an integer.
+If this were not so, you could put a string into the [list][concept-lists], and take it out as an integer.
 
 You may also see a weak type when a function is the result of calling another one:
 
 ```ocaml
 let same_list = Fn.compose List.rev List.rev
 ```
+
+`Fn.compose` joins two functions into one, which calls both.
 
 The type is `'_weak1 list -> '_weak1 list`.
 Give the function a parameter of its own, and it is polymorphic again:
@@ -195,5 +197,9 @@ Give the function a parameter of its own, and it is polymorphic again:
 let same_list list = Fn.compose List.rev List.rev list
 ```
 
+[concept-arrays]: https://exercism.org/tracks/ocaml/concepts/arrays
 [concept-gadts]: https://exercism.org/tracks/ocaml/concepts/gadts
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-recursive-variants]: https://exercism.org/tracks/ocaml/concepts/recursive-variants
+[concept-references]: https://exercism.org/tracks/ocaml/concepts/references
+[concept-results]: https://exercism.org/tracks/ocaml/concepts/results

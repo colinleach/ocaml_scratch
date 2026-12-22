@@ -71,7 +71,7 @@ The one before it should have the type `unit`, or the compiler warns that a valu
 If that is what you want, use `ignore`, as in `ignore (add_and_show 5);`.
 
 Because `add_and_show` has a side effect, the same call gives different results.
-This never happens in a program without mutable values.
+This never happens with a function that has no side effects, and uses no values that change.
 
 ## With `if`
 
@@ -140,7 +140,8 @@ To compare the contents, write `!a = !b`.
 
 ## Hiding a reference
 
-A reference can be local to a function that is returned, so that nobody else can change it:
+A function can return another function, as the [Higher-Order Functions concept][concept-higher-order-functions] shows.
+A reference can be local to the one that is returned, so that nobody else can change it:
 
 ```ocaml
 let make_counter () =
@@ -164,7 +165,7 @@ Each call of `make_counter` makes a counter of its own.
 ## Mostly without
 
 In OCaml, references are the exception, not the rule.
-To add up a list, you do not need a variable that changes, since recursion or a fold does it.
+To add up a [list][concept-lists], you do not need a variable that changes, since [recursion][concept-recursion] or a [fold][concept-folds] does it.
 A function without side effects is easier to understand and to test, because its result depends only on its arguments.
 
 References are useful:
@@ -177,4 +178,8 @@ Then nobody outside notices the difference.
 Two other values that can change are described in the concepts about [mutable fields][concept-mutable-fields] and [arrays][concept-arrays].
 
 [concept-arrays]: https://exercism.org/tracks/ocaml/concepts/arrays
+[concept-folds]: https://exercism.org/tracks/ocaml/concepts/folds
+[concept-higher-order-functions]: https://exercism.org/tracks/ocaml/concepts/higher-order-functions
+[concept-lists]: https://exercism.org/tracks/ocaml/concepts/lists
 [concept-mutable-fields]: https://exercism.org/tracks/ocaml/concepts/mutable-fields
+[concept-recursion]: https://exercism.org/tracks/ocaml/concepts/recursion
