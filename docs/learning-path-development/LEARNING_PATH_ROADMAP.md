@@ -269,9 +269,9 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Jedlik's Toys* (`jedliks-toys`, existing story, from `go/jedliks-toys`): drive a remote-controlled car, display its distance and battery, and check whether it can finish a track.
 - **Note**: The stub declares the `car` type, with its mutable fields, since the tests read them.
 
-### `arrays`
+### `arrays` ✅
 
-- **Prerequisites**: `references`
+- **Prerequisites**: `references`, `folds`
 - **Teaches**: Array literals `[|1; 2|]`, `a.(i)` and `a.(i) <- x`, `Array.create ~len`, `Array.init`, `Array.length`, fixed length, `Invalid_argument` for an index out of bounds, `Array.map`, `Array.fold`, `Array.find`, `Array.swap`, `Array.copy`, and choosing between a list and an array.
   `about.md` also covers arrays of arrays, and `Array.create` with a mutable element sharing it.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from the Scheme fork's adaptation of `julia/elyses-enchantments`): manipulate a stack of cards held in an array.

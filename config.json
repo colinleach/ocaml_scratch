@@ -392,6 +392,19 @@
           "references"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "64436308-a83f-4e0c-ad86-9cc10e6e8bd1",
+        "concepts": [
+          "arrays"
+        ],
+        "prerequisites": [
+          "references",
+          "folds"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1176,6 +1189,11 @@
       "uuid": "805c8670-9108-4465-bfe4-4ee9ad258dda",
       "slug": "mutable-fields",
       "name": "Mutable Fields"
+    },
+    {
+      "uuid": "3ae6461b-db50-43f8-a6b0-fc0ec9071d11",
+      "slug": "arrays",
+      "name": "Arrays"
     }
   ],
   "key_features": [

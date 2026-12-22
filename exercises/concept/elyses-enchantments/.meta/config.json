@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "elyses_enchantments.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "elyses_enchantments.mli"
+    ]
+  },
+  "forked_from": [
+    "julia/elyses-enchantments"
+  ],
+  "blurb": "Learn about arrays by helping Elyse to practice her card tricks."
+}

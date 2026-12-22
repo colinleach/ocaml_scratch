@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Array/index.html",
+    "description": "The Array module of Base"
+  },
+  {
+    "url": "https://ocaml.org/docs/arrays",
+    "description": "Arrays, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/mut/arrays.html",
+    "description": "Arrays and Loops, in OCaml Programming: Correct + Efficient + Beautiful"
+  }
+]
