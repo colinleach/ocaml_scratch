@@ -368,6 +368,18 @@
           "string-formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "election-day",
+        "name": "Election Day",
+        "uuid": "411c8a4c-0700-47c6-afa9-dfbe8bb29566",
+        "concepts": [
+          "references"
+        ],
+        "prerequisites": [
+          "records"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1142,6 +1154,11 @@
       "uuid": "70f1e122-9d82-45e2-88d1-a2bffd93b1d0",
       "slug": "exceptions",
       "name": "Exceptions"
+    },
+    {
+      "uuid": "14bbce23-89fb-4d9a-b25f-2d42dbea22aa",
+      "slug": "references",
+      "name": "References"
     }
   ],
   "key_features": [

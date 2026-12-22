@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "election_day.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "election_day.mli"
+    ]
+  },
+  "forked_from": [
+    "go/election-day"
+  ],
+  "blurb": "Learn about references by counting the votes in a school election."
+}

@@ -106,6 +106,7 @@ string-formatting -->|exceptions| exceptions["calculator-conundrum"]
 style exceptions fill:#0f0
 
 records -->|references| references["election-day"]
+style references fill:#0f0
 
 references -->|mutable-fields| mutable-fields["jedliks-toys"]
 

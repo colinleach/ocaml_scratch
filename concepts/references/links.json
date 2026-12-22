@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/mut/refs.html",
+    "description": "Refs, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/imperative-programming.html",
+    "description": "Imperative Programming, in Real World OCaml"
+  },
+  {
+    "url": "https://ocaml.org/manual/5.5/coreexamples.html#s:imperative-features",
+    "description": "Imperative features, in the OCaml manual"
+  }
+]

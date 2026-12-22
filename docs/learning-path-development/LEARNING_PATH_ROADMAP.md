@@ -253,7 +253,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Calculator Conundrum* (`calculator-conundrum`, existing story, from `csharp/calculator-conundrum`): calculate, and handle bad operations and division by zero.
 - **Note**: The usual `test` wrapper does not catch an exception that the exercise defines, and one that escapes would discard every result, so this exercise's wrapper must list its own exceptions too.
 
-### `references`
+### `references` ✅
 
 - **Prerequisites**: `records`
 - **Teaches**: `ref`, `!` and `:=`, the type `int ref`, the `unit` type and `()`, sequencing with `;`, `begin ... end`, aliasing, `Int.incr` and `Int.decr`, and when mutation is worth it.
