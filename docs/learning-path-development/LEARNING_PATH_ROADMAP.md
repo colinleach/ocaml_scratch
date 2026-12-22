@@ -63,7 +63,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The exercise must not need `if` or comparisons, since `conditionals` is not one of its prerequisites.
   `%` and `Int.rem` differ for negative numbers, so tests that use a remainder keep to non-negative ones.
 
-### `conditionals`
+### `conditionals` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: The comparison operators `=`, `<>`, `<`, `>`, `<=` and `>=` on `int`, comparing floats with `Float.( < )` or `Float.(a < b)`, `if ... then ... else` as an expression, both branches having the same type, and `else if`.

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/expr.html#sss:expr-conditional",
+    "description": "Conditional expressions, in the OCaml manual"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/expressions.html#if-expressions",
+    "description": "If expressions, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Float/index.html",
+    "description": "The Float module of Base, with its comparisons"
+  }
+]
