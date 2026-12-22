@@ -1399,6 +1399,11 @@
       "uuid": "7323388c-de70-4560-a12d-ea8feec900cd",
       "slug": "gadts",
       "name": "GADTs"
+    },
+    {
+      "uuid": "3e05d1e9-1c4e-411e-b482-d92b58b43034",
+      "slug": "objects",
+      "name": "Objects"
     }
   ],
   "key_features": [

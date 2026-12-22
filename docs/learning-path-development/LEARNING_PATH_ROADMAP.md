@@ -374,7 +374,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: Variant types whose constructors choose the type parameter, a typed expression evaluator, `type a.` annotations, and when a GADT is worth its cost.
 - **Concept Exercise**: None: docs only
 
-### `objects`
+### `objects` ✅
 
 - **Prerequisites**: `mutable-fields`, `module-types`
 - **Teaches**: `object ... end`, method calls with `#`, classes, `inherit`, structural object types, and why most OCaml code uses records and modules instead.

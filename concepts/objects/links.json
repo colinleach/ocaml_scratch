@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/objectexamples.html",
+    "description": "Objects in OCaml, in the OCaml manual"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/objects.html",
+    "description": "Objects, in Real World OCaml"
+  }
+]
