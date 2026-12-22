@@ -380,6 +380,18 @@
           "records"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "jedliks-toys",
+        "name": "Jedlik's Toys",
+        "uuid": "972687db-6991-42b1-bb0b-601b52ddea0d",
+        "concepts": [
+          "mutable-fields"
+        ],
+        "prerequisites": [
+          "references"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1159,6 +1171,11 @@
       "uuid": "14bbce23-89fb-4d9a-b25f-2d42dbea22aa",
       "slug": "references",
       "name": "References"
+    },
+    {
+      "uuid": "805c8670-9108-4465-bfe4-4ee9ad258dda",
+      "slug": "mutable-fields",
+      "name": "Mutable Fields"
     }
   ],
   "key_features": [

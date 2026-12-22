@@ -78,6 +78,7 @@ FEATURES = {
     "binding-operators": r"let\*|\blet\+|>>=|\bbind\b",
     "exceptions": r"\btry\b|\braise\b|\bexception\b",
     "references": r"\\bref\\b|:=|\\bInt\\.(?:incr|decr)\\b",
+    "mutable-fields": r"\\bmutable\\b|<-",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

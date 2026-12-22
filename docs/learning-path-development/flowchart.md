@@ -109,6 +109,7 @@ records -->|references| references["election-day"]
 style references fill:#0f0
 
 references -->|mutable-fields| mutable-fields["jedliks-toys"]
+style mutable-fields fill:#0f0
 
 references -->|arrays| arrays["elyses-enchantments"]
 

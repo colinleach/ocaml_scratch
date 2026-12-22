@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/mut/mutable_fields.html",
+    "description": "Mutable Fields, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/records.html",
+    "description": "Records, in Real World OCaml"
+  },
+  {
+    "url": "https://ocaml.org/manual/5.5/coreexamples.html#s:imperative-features",
+    "description": "Imperative features, in the OCaml manual"
+  }
+]

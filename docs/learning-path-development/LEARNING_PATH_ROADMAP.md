@@ -262,7 +262,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Go's nil counter becomes an `int ref option`.
   Its last task decrements a vote through a map, which is not up the chain, so it needs another task.
 
-### `mutable-fields`
+### `mutable-fields` ✅
 
 - **Prerequisites**: `references`
 - **Teaches**: `mutable` record fields, `<-`, a record of mutable state compared with `{ r with ... }`, and `'a ref` being a record with one mutable field.

@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "jedliks_toys.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "jedliks_toys.mli"
+    ]
+  },
+  "forked_from": [
+    "go/jedliks-toys"
+  ],
+  "blurb": "Learn about mutable fields by driving remote-controlled toy cars."
+}

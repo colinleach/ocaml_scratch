@@ -1,0 +1,7 @@
+{
+  "blurb": "Records whose fields can change: the word mutable, and changing a field with <-.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
