@@ -1,0 +1,7 @@
+{
+  "blurb": "Combining the elements of a list into one result, with List.fold, List.reduce and List.folding_map.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

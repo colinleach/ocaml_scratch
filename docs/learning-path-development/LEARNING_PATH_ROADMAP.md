@@ -196,7 +196,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *High School Sweetheart* (`high-school-sweetheart`, existing story, from `gleam/high-school-sweetheart`): turn two names into initials in a heart.
 - **Note**: The tests cannot check that a solution uses `|>`.
 
-### `folds`
+### `folds` ✅
 
 - **Prerequisites**: `currying`
 - **Teaches**: `List.fold` with `~init` and `~f`, choosing the accumulator, a tuple as the accumulator, `List.reduce` returning an option, `List.sum`, `List.folding_map`, and replacing accumulator recursion with a fold.

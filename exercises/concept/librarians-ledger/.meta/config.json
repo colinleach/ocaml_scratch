@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "librarians_ledger.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "librarians_ledger.mli"
+    ]
+  },
+  "forked_from": [
+    "factor/librarians-ledger"
+  ],
+  "blurb": "Learn about folds by looking after the accounts of a library."
+}

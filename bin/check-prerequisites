@@ -70,6 +70,7 @@ FEATURES = {
     "chars": r"\bChar\.|'.' \.\. '",
     "currying": r"\( [-+*/^<>=]+\.? \)|\bFn\.",
     "pipelines": r"\|>",
+    "folds": r"\bfold\b|\breduce\b|\bfolding_map\b",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

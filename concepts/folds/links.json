@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/List/index.html#val-fold",
+    "description": "List.fold, in the List module of Base"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/hop/fold.html",
+    "description": "Fold, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/docs/lists#folds",
+    "description": "Folds, in Lists, on ocaml.org"
+  }
+]

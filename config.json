@@ -278,6 +278,18 @@
           "string-formatting"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "librarians-ledger",
+        "name": "Librarian's Ledger",
+        "uuid": "efff6806-07e6-4fb2-bb58-03f5866c9c95",
+        "concepts": [
+          "folds"
+        ],
+        "prerequisites": [
+          "currying"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1017,6 +1029,11 @@
       "uuid": "ab9593e7-b065-4c3a-adb2-52abfabef1dc",
       "slug": "pipelines",
       "name": "Pipelines"
+    },
+    {
+      "uuid": "a259b038-ecba-45ca-a866-a65c8a69904d",
+      "slug": "folds",
+      "name": "Folds"
     }
   ],
   "key_features": [

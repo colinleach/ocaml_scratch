@@ -79,6 +79,7 @@ string-formatting -->|pipelines| pipelines["high-school-sweetheart"]
 style pipelines fill:#0f0
 
 currying -->|folds| folds["librarians-ledger"]
+style folds fill:#0f0
 
 records -->|comparison| comparison["blorkemon-cards"]
 higher-order-functions -->|comparison| comparison["blorkemon-cards"]
