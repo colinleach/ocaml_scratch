@@ -118,6 +118,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "blackjack",
+        "name": "Blackjack",
+        "uuid": "54e9acec-b2d0-4f64-8b04-c5a34e0220fd",
+        "concepts": [
+          "pattern-matching"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -792,6 +804,11 @@
       "uuid": "5868575a-5e76-4acf-9c99-4b0e626d01fe",
       "slug": "string-formatting",
       "name": "String Formatting"
+    },
+    {
+      "uuid": "8305102e-097c-44a7-a8d3-6dc27b4f8998",
+      "slug": "pattern-matching",
+      "name": "Pattern Matching"
     }
   ],
   "key_features": [

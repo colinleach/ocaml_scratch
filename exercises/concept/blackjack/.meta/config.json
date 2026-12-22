@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "blackjack.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "blackjack.mli"
+    ]
+  },
+  "forked_from": [
+    "r/blackjack"
+  ],
+  "blurb": "Learn about pattern matching by playing the first turn of a game of Blackjack."
+}

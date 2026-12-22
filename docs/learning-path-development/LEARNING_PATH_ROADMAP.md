@@ -93,7 +93,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   `about.md` also covers `Printf.failwithf`, and `Base` having no `Printf.printf`.
 - **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions with formatted strings.
 
-### `pattern-matching`
+### `pattern-matching` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `match ... with` as an expression, constant patterns, or-patterns with `|`, the wildcard `_`, patterns that bind a name, guards with `when`, cases being tried in order, `function`, and the compiler's warning for a match that is not exhaustive.

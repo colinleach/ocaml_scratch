@@ -36,6 +36,7 @@ strings -->|string-formatting| string-formatting["party-robot"]
 style string-formatting fill:#0f0
 
 strings -->|pattern-matching| pattern-matching["blackjack"]
+style pattern-matching fill:#0f0
 
 pattern-matching -->|options| options["pizza-slices"]
 

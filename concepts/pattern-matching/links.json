@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/patterns.html",
+    "description": "Patterns, in the OCaml manual"
+  },
+  {
+    "url": "https://ocaml.org/docs/basic-data-types",
+    "description": "Basic Data Types and Pattern Matching, on ocaml.org"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/lists-and-patterns.html",
+    "description": "Lists and Patterns, in Real World OCaml"
+  }
+]
