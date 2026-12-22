@@ -236,7 +236,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: `chars` is a prerequisite for `String.exists` with `Char.is_uppercase` and the like.
   F# has only two tasks, so add at least one.
 
-### `binding-operators`
+### `binding-operators` ✅
 
 - **Prerequisites**: `results`, `records`
 - **Teaches**: Chaining steps that can fail with `Result.bind` and `Option.bind`, the operators `>>=` and `>>|`, and defining and using `let*` and `let+`.

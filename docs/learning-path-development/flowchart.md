@@ -99,6 +99,7 @@ style results fill:#0f0
 
 results -->|binding-operators| binding-operators["go"]
 records -->|binding-operators| binding-operators["go"]
+style binding-operators fill:#0f0
 
 results -->|exceptions| exceptions["calculator-conundrum"]
 string-formatting -->|exceptions| exceptions["calculator-conundrum"]

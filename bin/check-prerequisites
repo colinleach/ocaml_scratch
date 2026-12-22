@@ -75,6 +75,7 @@ FEATURES = {
     "labelled-arguments": r"^let (?:rec )?\w+[^=\n]* ~\w",
     "optional-arguments": r"[ (]\?\(?\w",
     "results": r"\bOk\b|\bError\b|\bResult\.",
+    "binding-operators": r"let\*|\blet\+|>>=|\bbind\b",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "go.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "go.mli"
+    ]
+  },
+  "forked_from": [
+    "gleam/go",
+    "elm/go"
+  ],
+  "blurb": "Learn about binding operators by applying the rules of the game of Go."
+}

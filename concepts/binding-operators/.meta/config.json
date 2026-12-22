@@ -1,0 +1,7 @@
+{
+  "blurb": "Chains of steps that can fail: Result.bind, and defining and using let*.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

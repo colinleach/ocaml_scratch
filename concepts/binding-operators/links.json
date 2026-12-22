@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/bindingops.html",
+    "description": "Binding operators, in the OCaml manual"
+  },
+  {
+    "url": "https://ocaml.org/docs/error-handling",
+    "description": "Error Handling, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/conc/monads.html",
+    "description": "Monads, in OCaml Programming: Correct + Efficient + Beautiful"
+  }
+]

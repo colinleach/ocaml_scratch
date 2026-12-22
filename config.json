@@ -342,6 +342,19 @@
           "chars"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "go",
+        "name": "Go",
+        "uuid": "69e485fd-46c2-428b-b2a4-5aead2b13311",
+        "concepts": [
+          "binding-operators"
+        ],
+        "prerequisites": [
+          "results",
+          "records"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1106,6 +1119,11 @@
       "uuid": "cbfed62b-25f9-4611-9578-bd311e9565b0",
       "slug": "results",
       "name": "Results"
+    },
+    {
+      "uuid": "da119953-ea15-49fa-bd7d-d49d3f817caa",
+      "slug": "binding-operators",
+      "name": "Binding Operators"
     }
   ],
   "key_features": [
