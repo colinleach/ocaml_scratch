@@ -39,6 +39,7 @@ strings -->|pattern-matching| pattern-matching["blackjack"]
 style pattern-matching fill:#0f0
 
 pattern-matching -->|options| options["pizza-slices"]
+style options fill:#0f0
 
 pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
 

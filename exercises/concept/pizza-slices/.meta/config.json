@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "pizza_slices.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "pizza_slices.mli"
+    ]
+  },
+  "forked_from": [
+    "swift/pizza-slices"
+  ],
+  "blurb": "Learn about options by comparing the size of slices from different pizzas."
+}

@@ -130,6 +130,18 @@
           "strings"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "pizza-slices",
+        "name": "Pizza Slices",
+        "uuid": "3d57835b-0e93-4a92-906b-8b04f771f941",
+        "concepts": [
+          "options"
+        ],
+        "prerequisites": [
+          "pattern-matching"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -809,6 +821,11 @@
       "uuid": "8305102e-097c-44a7-a8d3-6dc27b4f8998",
       "slug": "pattern-matching",
       "name": "Pattern Matching"
+    },
+    {
+      "uuid": "e0c31186-d02d-4225-9f39-c21f83fc649a",
+      "slug": "options",
+      "name": "Options"
     }
   ],
   "key_features": [

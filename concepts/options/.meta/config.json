@@ -1,0 +1,7 @@
+{
+  "blurb": "Values that may be missing: Some and None, matching them, and the functions Option.map and Option.value.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

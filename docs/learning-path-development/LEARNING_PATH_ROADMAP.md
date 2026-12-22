@@ -102,7 +102,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   A variable name in a pattern binds a new name and does not compare; the introduction must say so.
   The track's `dune` file stops warnings from failing a build, so the tests must cover every case.
 
-### `options`
+### `options` ✅
 
 - **Prerequisites**: `pattern-matching`
 - **Teaches**: The type `'a option`, `Some` and `None`, matching on an option, `Option.value ~default`, `Option.map`, functions that return options, such as `Int.of_string_opt` and `Float.of_string_opt`, and why OCaml has no null.

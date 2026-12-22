@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Option/index.html",
+    "description": "The Option module of Base"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/data/options.html",
+    "description": "Options, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/docs/error-handling",
+    "description": "Error Handling, on ocaml.org, with a part about options"
+  }
+]
