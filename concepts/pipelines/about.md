@@ -62,13 +62,13 @@ Here it goes from a string to a list of strings, then to a list of integers, and
 (* => 3 *)
 ```
 
-If one step does not fit the next, the compiler reports the error at the later one:
+If one step does not fit the next, the compiler marks everything before the step that does not fit:
 
 ```text
-2 | |> List.length
-       ^^^^^^^^^^^
-Error: This expression has type 'a list -> int
-       but an expression was expected of type string -> 'b
+1 | "3,8" |> String.strip |> List.length
+    ^^^^^^^^^^^^^^^^^^^^^
+Error: This expression has type string but an expression was expected of type
+         'a list
 ```
 
 `|>` has the type `'a -> ('a -> 'b) -> 'b`.
