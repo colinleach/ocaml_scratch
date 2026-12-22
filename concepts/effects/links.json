@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/effects.html",
+    "description": "Effect handlers, in the OCaml manual"
+  },
+  {
+    "url": "https://ocaml.org/manual/5.5/api/Effect.html",
+    "description": "The Effect module of the standard library"
+  },
+  {
+    "url": "https://github.com/ocaml-multicore/ocaml-effects-tutorial",
+    "description": "Concurrent Programming with Effect Handlers, a tutorial"
+  }
+]

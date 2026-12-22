@@ -380,7 +380,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: `object ... end`, method calls with `#`, classes, `inherit`, structural object types, and why most OCaml code uses records and modules instead.
 - **Concept Exercise**: None: docs only
 
-### `effects`
+### `effects` ✅
 
 - **Prerequisites**: `exceptions`, `references`
 - **Teaches**: Declaring an effect, `Effect.perform`, handling it with `effect` in a `match`, continuations and `continue`, and effects compared with exceptions.

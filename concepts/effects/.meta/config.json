@@ -1,0 +1,7 @@
+{
+  "blurb": "Requests from a function to its caller, which can answer and let the function go on.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

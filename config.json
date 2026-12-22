@@ -1404,6 +1404,11 @@
       "uuid": "3e05d1e9-1c4e-411e-b482-d92b58b43034",
       "slug": "objects",
       "name": "Objects"
+    },
+    {
+      "uuid": "f377c695-4895-4095-9959-57b15b30dd70",
+      "slug": "effects",
+      "name": "Effects"
     }
   ],
   "key_features": [
