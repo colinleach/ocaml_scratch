@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Int/index.html",
+    "description": "The Int module of Base"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Float/index.html",
+    "description": "The Float module of Base"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/expressions.html",
+    "description": "Expressions, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/docs/tour-of-ocaml#type-conversion-and-type-inference",
+    "description": "Type conversion, in A Tour of OCaml"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "currency_exchange.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "currency_exchange.mli"
+    ]
+  },
+  "forked_from": [
+    "julia/currency-exchange"
+  ],
+  "blurb": "Learn about numbers by helping Chandler exchange money on a trip."
+}

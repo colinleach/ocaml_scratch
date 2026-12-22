@@ -54,7 +54,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Teaches**: The `bool` type, `true` and `false`, `&&`, `||` and `not`, short-circuit evaluation, precedence, and when `not` needs parentheses.
 - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): decide which rescue actions are possible from boolean flags.
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `booleans`
 - **Teaches**: `int` (63-bit) and `float`, their literals, separate operators for each (`+` and `+.`), no implicit conversion, `Float.of_int`, and `Int.of_float`, which truncates; integer division truncating towards zero, `%` and `Int.rem`, `Float.round_down` and related functions, `**` for `int` and `**.` for `float`, negative arguments needing parentheses, and calling a function from a module.
