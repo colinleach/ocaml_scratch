@@ -48,7 +48,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lasagna* (`lasagna`, existing story, from `julia/lasagna`): compute preparation, remaining and total cooking times with simple functions.
 - **Note**: The expected oven time is a constant, whose stub cannot be `failwith`; it gets a wrong placeholder value and a comment (see `STATUS.md`).
 
-### `booleans`
+### `booleans` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: The `bool` type, `true` and `false`, `&&`, `||` and `not`, short-circuit evaluation, precedence, and when `not` needs parentheses.

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/expr.html#sss:expr-boolean-operators",
+    "description": "Boolean operators, in the OCaml manual"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Bool/index.html",
+    "description": "The Bool module of Base"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/expressions.html",
+    "description": "Expressions, in OCaml Programming: Correct + Efficient + Beautiful"
+  }
+]
