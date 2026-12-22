@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "airport_robot.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "airport_robot.mli"
+    ]
+  },
+  "forked_from": [
+    "go/airport-robot"
+  ],
+  "blurb": "Learn about module types by teaching a robot to greet visitors in many languages."
+}

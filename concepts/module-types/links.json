@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/modules/modules.html",
+    "description": "Modules, in OCaml Programming: Correct + Efficient + Beautiful, which covers module types"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/first-class-modules.html",
+    "description": "First-Class Modules, in Real World OCaml"
+  },
+  {
+    "url": "https://ocaml.org/docs/first-class-modules",
+    "description": "First-Class Modules, on ocaml.org"
+  }
+]

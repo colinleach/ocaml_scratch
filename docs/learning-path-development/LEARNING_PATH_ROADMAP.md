@@ -344,7 +344,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The `.mli` declares the types without their definitions, and the stub defines them with a placeholder, such as `type 'a t = unit`, which the student replaces with a representation of their own.
   A stub like this was tried on 2026-12-21: it compiles, and only the unwritten functions' tests fail.
 
-### `module-types`
+### `module-types` ✅
 
 - **Prerequisites**: `abstract-types`
 - **Teaches**: `module type S = sig ... end`, several modules that satisfy one signature, `include` in a signature, sharing constraints with `with type t = ...`, and passing a module to a function with `(module S)`.

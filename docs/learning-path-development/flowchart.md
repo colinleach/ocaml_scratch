@@ -150,6 +150,7 @@ type-parameters -->|abstract-types| abstract-types["secure-treasure-chest"]
 style abstract-types fill:#0f0
 
 abstract-types -->|module-types| module-types["airport-robot"]
+style module-types fill:#0f0
 
 module-types -->|functors| functors["relic-keeper"]
 folds -->|functors| functors["relic-keeper"]

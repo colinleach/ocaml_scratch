@@ -520,6 +520,18 @@
           "type-parameters"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "airport-robot",
+        "name": "Airport Robot",
+        "uuid": "ddeeb37d-f17f-41d7-b0e0-787f7da0995b",
+        "concepts": [
+          "module-types"
+        ],
+        "prerequisites": [
+          "abstract-types"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1354,6 +1366,11 @@
       "uuid": "8a67f7be-ad90-4821-9510-cefc0076bbd7",
       "slug": "abstract-types",
       "name": "Abstract Types"
+    },
+    {
+      "uuid": "1aa5a4cb-ce97-4aa8-a9a0-7011067ddbf6",
+      "slug": "module-types",
+      "name": "Module Types"
     }
   ],
   "key_features": [

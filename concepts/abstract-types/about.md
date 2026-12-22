@@ -49,7 +49,7 @@ It is enough to look at the module to be sure of it:
 Without an abstract type, anybody could write `120` where a percentage is expected.
 
 A function like `of_int` turns an unchecked value into a checked one, and the type remembers that this was done.
-People call this "parse, don't validate".
+People call this "parse, do not validate".
 
 ## What is hidden, and what is not
 
