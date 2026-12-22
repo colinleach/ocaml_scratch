@@ -1,0 +1,7 @@
+{
+  "blurb": "Passing a value through several functions in order, with the operator |> and partial application.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

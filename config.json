@@ -265,6 +265,19 @@
           "tuples"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "high-school-sweetheart",
+        "name": "High School Sweetheart",
+        "uuid": "5724d9fb-af82-415f-ab1d-19ae327d7fd8",
+        "concepts": [
+          "pipelines"
+        ],
+        "prerequisites": [
+          "currying",
+          "string-formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -999,6 +1012,11 @@
       "uuid": "6627a1f1-7aa3-457f-8f8a-9c5da5a3686f",
       "slug": "currying",
       "name": "Currying"
+    },
+    {
+      "uuid": "ab9593e7-b065-4c3a-adb2-52abfabef1dc",
+      "slug": "pipelines",
+      "name": "Pipelines"
     }
   ],
   "key_features": [

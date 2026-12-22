@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/hop/pipelining.html",
+    "description": "Pipelining, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/basics/functions.html#pipeline",
+    "description": "Pipeline, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/docs/operators",
+    "description": "Operators, on ocaml.org"
+  }
+]

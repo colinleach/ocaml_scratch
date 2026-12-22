@@ -189,9 +189,9 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Coordinate Transformation* (`coordinate-transformation`, existing story, from the Scheme fork's adaptation of `clojure/coordinate-transformation`): build, compose and bound transformation functions.
 - **Note**: Points are tuples, in place of Scheme's lists.
 
-### `pipelines`
+### `pipelines` ✅
 
-- **Prerequisites**: `currying`
+- **Prerequisites**: `currying`, `string-formatting`
 - **Teaches**: `|>`, pipelines of partially applied functions, labelled arguments making `Base` functions easy to pipe into, and `@@`.
 - **Concept Exercise**: *High School Sweetheart* (`high-school-sweetheart`, existing story, from `gleam/high-school-sweetheart`): turn two names into initials in a heart.
 - **Note**: The tests cannot check that a solution uses `|>`.

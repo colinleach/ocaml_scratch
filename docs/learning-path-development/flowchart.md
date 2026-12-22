@@ -75,6 +75,8 @@ tuples -->|currying| currying["coordinate-transformation"]
 style currying fill:#0f0
 
 currying -->|pipelines| pipelines["high-school-sweetheart"]
+string-formatting -->|pipelines| pipelines["high-school-sweetheart"]
+style pipelines fill:#0f0
 
 currying -->|folds| folds["librarians-ledger"]
 

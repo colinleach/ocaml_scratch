@@ -69,6 +69,7 @@ FEATURES = {
     "higher-order-functions": r"\bfun\b|\bList\.\w+[^\n]*~f\b",
     "chars": r"\bChar\.|'.' \.\. '",
     "currying": r"\( [-+*/^<>=]+\.? \)|\bFn\.",
+    "pipelines": r"\|>",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

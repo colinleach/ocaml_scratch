@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "high_school_sweetheart.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "high_school_sweetheart.mli"
+    ]
+  },
+  "forked_from": [
+    "gleam/high-school-sweetheart"
+  ],
+  "blurb": "Learn about pipelines by making a heart with the initials of two sweethearts."
+}
