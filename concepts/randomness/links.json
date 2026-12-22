@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/Random/index.html",
+    "description": "The Random module of Base"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/List/index.html#val-permute",
+    "description": "List.permute and List.random_element, in the List module of Base"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Pseudorandom_number_generator",
+    "description": "Pseudorandom number generator, on Wikipedia"
+  }
+]

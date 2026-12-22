@@ -135,6 +135,7 @@ style sequences fill:#0f0
 
 lists -->|randomness| randomness["captains-log"]
 string-formatting -->|randomness| randomness["captains-log"]
+style randomness fill:#0f0
 
 records -->|type-parameters| type-parameters["treasure-chest"]
 variants -->|type-parameters| type-parameters["treasure-chest"]

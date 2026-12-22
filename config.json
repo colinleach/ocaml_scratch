@@ -468,6 +468,19 @@
           "tuples"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "captains-log",
+        "name": "Captain's Log",
+        "uuid": "2e209dd3-1f12-4c15-a346-797d22f83602",
+        "concepts": [
+          "randomness"
+        ],
+        "prerequisites": [
+          "lists",
+          "string-formatting"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1282,6 +1295,11 @@
       "uuid": "958ff479-0de2-448e-ab70-5796c9c50a90",
       "slug": "sequences",
       "name": "Sequences"
+    },
+    {
+      "uuid": "6fe201c6-bf2b-4575-a289-19cb67c8387a",
+      "slug": "randomness",
+      "name": "Randomness"
     }
   ],
   "key_features": [

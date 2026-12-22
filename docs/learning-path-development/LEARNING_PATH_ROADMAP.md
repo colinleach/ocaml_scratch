@@ -312,7 +312,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Lucas Numbers* (`lucas-numbers`, existing story, from `elixir/lucas-numbers`): generate a sequence like the Fibonacci numbers, as far as it is needed.
 - **Note**: The Elixir exercise is a single function, and its first task raises an error, which needs `exceptions`; so drop that task, and add ones that build and query an infinite sequence.
 
-### `randomness`
+### `randomness` ✅
 
 - **Prerequisites**: `lists`, `string-formatting`
 - **Teaches**: `Random.int`, `Random.int_incl`, `Random.float` and `Random.float_range`, `Random.bool`, `List.random_element_exn`, functions that take `()`, and seeding with `Random.init` and `Random.self_init`.
