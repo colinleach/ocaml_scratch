@@ -149,7 +149,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The tests cannot tell a tail-recursive solution from a plain recursive one.
   OCaml 5 has a large stack: a plain recursion one million calls deep ran without trouble (checked on 2026-12-21), so the docs must not say that it overflows after a few thousand calls.
 
-### `recursive-variants`
+### `recursive-variants` ✅
 
 - **Prerequisites**: `variants`, `recursion`
 - **Teaches**: Variant types that refer to themselves, recursive functions that follow the shape of the type, and simple trees and expressions as examples.

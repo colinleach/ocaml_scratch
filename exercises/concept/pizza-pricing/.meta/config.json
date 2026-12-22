@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "pizza_pricing.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "pizza_pricing.mli"
+    ]
+  },
+  "forked_from": [
+    "fsharp/pizza-pricing"
+  ],
+  "blurb": "Learn about recursive variants by calculating the prices of pizzas with any number of extras."
+}

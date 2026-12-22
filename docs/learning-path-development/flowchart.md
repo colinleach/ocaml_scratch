@@ -58,6 +58,7 @@ style tail-recursion fill:#0f0
 
 variants -->|recursive-variants| recursive-variants["pizza-pricing"]
 recursion -->|recursive-variants| recursive-variants["pizza-pricing"]
+style recursive-variants fill:#0f0
 
 lists -->|records| records["bandwagoner"]
 tuples -->|records| records["bandwagoner"]
