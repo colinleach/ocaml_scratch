@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/manual/5.5/polyvariant.html",
+    "description": "Polymorphic variants, in the OCaml manual"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/variants.html",
+    "description": "Variants, in Real World OCaml, which has a section about polymorphic variants"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/data/algebraic_data_types.html",
+    "description": "Algebraic Data Types, in OCaml Programming: Correct + Efficient + Beautiful"
+  }
+]

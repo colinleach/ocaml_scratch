@@ -362,7 +362,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
   A stub with a functor was tried on 2026-12-21, and works with the `test` wrapper.
   `maps` is not up the chain, so the introduction must not rely on it.
 
-### `polymorphic-variants`
+### `polymorphic-variants` ✅
 
 - **Prerequisites**: `recursive-variants`, `type-parameters`
 - **Teaches**: Constructors with a backtick, which need no type definition, open and closed types such as `` [> `A ] `` and `` [< `A | `B ] ``, combining types, and why ordinary variants are usually better.

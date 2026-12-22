@@ -1389,6 +1389,11 @@
       "uuid": "9b57c8d1-1679-4d31-9536-87b8bbde81bc",
       "slug": "functors",
       "name": "Functors"
+    },
+    {
+      "uuid": "107c6733-10a1-4491-8088-a17236d600c0",
+      "slug": "polymorphic-variants",
+      "name": "Polymorphic Variants"
     }
   ],
   "key_features": [
