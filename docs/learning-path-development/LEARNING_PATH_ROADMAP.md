@@ -165,7 +165,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: The stub declares the types, which is F#'s task 1.
   Checking for the same team is a good exercise in `String.equal` and field-by-field comparison; `comparison` goes further.
 
-### `higher-order-functions`
+### `higher-order-functions` ✅
 
 - **Prerequisites**: `recursion`
 - **Teaches**: Functions as values, function types such as `(int -> bool) -> int list -> int list`, anonymous functions with `fun`, closures, and `List.map`, `List.filter`, `List.filter_map`, `List.for_all`, `List.exists`, `List.count` and `List.find`, with their `~f` argument.

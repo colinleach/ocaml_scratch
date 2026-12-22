@@ -65,6 +65,7 @@ tuples -->|records| records["bandwagoner"]
 style records fill:#0f0
 
 recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
+style higher-order-functions fill:#0f0
 
 higher-order-functions -->|chars| chars["squeaky-clean"]
 

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/docs/higher-order-functions",
+    "description": "Higher Order Functions, on ocaml.org"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/hop/higher_order.html",
+    "description": "Higher-Order Functions, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/List/index.html",
+    "description": "The List module of Base"
+  }
+]

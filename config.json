@@ -228,6 +228,18 @@
           "tuples"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cheese-club",
+        "name": "Cheese Club",
+        "uuid": "00bc03ee-1f4a-46c9-8cf7-098fc64ee811",
+        "concepts": [
+          "higher-order-functions"
+        ],
+        "prerequisites": [
+          "recursion"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -947,6 +959,11 @@
       "uuid": "4e6c4bb4-c909-4220-9299-5018a8058703",
       "slug": "records",
       "name": "Records"
+    },
+    {
+      "uuid": "5e5d6f88-cd39-493e-bf4d-0b1a192a55d2",
+      "slug": "higher-order-functions",
+      "name": "Higher-Order Functions"
     }
   ],
   "key_features": [
