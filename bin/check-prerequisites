@@ -90,6 +90,7 @@ FEATURES = {
     "modules": r"^module \w+ = struct|\binclude\b",
     "abstract-types": r"\bprivate\b|^module \w+ : sig",
     "module-types": r"^module type\b|\(module \w+ :",
+    "functors": r"^module \w+ \(",
     "lists": r"\bList\.|::|\[\]",
     "recursion": r"\blet rec\b",
 }

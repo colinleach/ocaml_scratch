@@ -532,6 +532,19 @@
           "abstract-types"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "relic-keeper",
+        "name": "Relic Keeper",
+        "uuid": "9e4a65a7-216d-464a-bc0d-5a54ebe784b7",
+        "concepts": [
+          "functors"
+        ],
+        "prerequisites": [
+          "module-types",
+          "folds"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -1371,6 +1384,11 @@
       "uuid": "1aa5a4cb-ce97-4aa8-a9a0-7011067ddbf6",
       "slug": "module-types",
       "name": "Module Types"
+    },
+    {
+      "uuid": "9b57c8d1-1679-4d31-9536-87b8bbde81bc",
+      "slug": "functors",
+      "name": "Functors"
     }
   ],
   "key_features": [

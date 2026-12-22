@@ -154,4 +154,5 @@ style module-types fill:#0f0
 
 module-types -->|functors| functors["relic-keeper"]
 folds -->|functors| functors["relic-keeper"]
+style functors fill:#0f0
 ```

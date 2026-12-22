@@ -1,0 +1,23 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "relic_keeper.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "relic_keeper.mli"
+    ]
+  },
+  "forked_from": [
+    "lean/relic-keeper"
+  ],
+  "blurb": "Learn about functors by keeping account of the sparks that old relics draw."
+}

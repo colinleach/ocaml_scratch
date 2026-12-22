@@ -352,7 +352,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Concept Exercise**: *Airport Robot* (`airport-robot`, existing story, from `go/airport-robot`): greet travellers in different languages through one module type.
 - **Note**: The stub declares the module type and the language modules, since the tests use them.
 
-### `functors`
+### `functors` ✅
 
 - **Prerequisites**: `module-types`, `folds`
 - **Teaches**: Modules that take modules as parameters, applying a functor, a functor's signature and its sharing constraints, and why a functor suits code that works for any module of one type.
