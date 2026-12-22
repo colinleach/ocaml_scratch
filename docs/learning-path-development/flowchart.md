@@ -48,6 +48,7 @@ pattern-matching -->|variants| variants["valentines-day"]
 style variants fill:#0f0
 
 options -->|lists| lists["tracks-on-tracks-on-tracks"]
+style lists fill:#0f0
 
 lists -->|recursion| recursion["bird-count"]
 

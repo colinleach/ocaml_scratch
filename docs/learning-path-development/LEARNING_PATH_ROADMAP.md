@@ -127,7 +127,7 @@ A ✅ marks a concept whose docs and exercise both exist, or whose docs exist fo
 - **Note**: Four of F#'s five tasks define types, which the stub declares, so only rating the activity stays; the exercise needs new tasks on the same types, such as describing an activity.
   Its introduction must show how a variant type is written.
 
-### `lists`
+### `lists` ✅
 
 - **Prerequisites**: `options`
 - **Teaches**: List literals with `;`, the type `'a list`, all elements having one type, `[]` and `::`, `@`, `List.length`, `List.rev`, `List.is_empty`, `List.mem ~equal`, `List.hd` returning an option, matching with `[]`, `[x]` and `x :: rest`, and lists being immutable and linked.

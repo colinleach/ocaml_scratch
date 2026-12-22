@@ -1,0 +1,24 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "tracks_on_tracks_on_tracks.ml"
+    ],
+    "test": [
+      "test.ml"
+    ],
+    "exemplar": [
+      ".meta/exemplar.ml"
+    ],
+    "editor": [
+      "tracks_on_tracks_on_tracks.mli"
+    ]
+  },
+  "forked_from": [
+    "fsharp/tracks-on-tracks-on-tracks",
+    "elm/tracks-on-tracks-on-tracks"
+  ],
+  "blurb": "Learn about lists by keeping track of the programming languages you are learning."
+}

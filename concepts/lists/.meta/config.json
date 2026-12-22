@@ -1,0 +1,7 @@
+{
+  "blurb": "Any number of values of the same type, in order: list literals, adding to the front with ::, the List module, and list patterns.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

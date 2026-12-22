@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ocaml.org/p/base/latest/doc/base/Base/List/index.html",
+    "description": "The List module of Base"
+  },
+  {
+    "url": "https://cs3110.github.io/textbook/chapters/data/lists.html",
+    "description": "Lists, in OCaml Programming: Correct + Efficient + Beautiful"
+  },
+  {
+    "url": "https://dev.realworldocaml.org/lists-and-patterns.html",
+    "description": "Lists and Patterns, in Real World OCaml"
+  }
+]

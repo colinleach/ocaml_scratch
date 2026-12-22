@@ -166,6 +166,18 @@
           "pattern-matching"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tracks-on-tracks-on-tracks",
+        "name": "Tracks on Tracks on Tracks",
+        "uuid": "3cdc9e58-1884-48ad-89c6-65e760d353b6",
+        "concepts": [
+          "lists"
+        ],
+        "prerequisites": [
+          "options"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [
@@ -860,6 +872,11 @@
       "uuid": "33c3419f-ff63-46e9-ba86-1c60b5554436",
       "slug": "variants",
       "name": "Variants"
+    },
+    {
+      "uuid": "7863ecdf-dbc9-4c0c-a647-772fd0f7ff73",
+      "slug": "lists",
+      "name": "Lists"
     }
   ],
   "key_features": [
